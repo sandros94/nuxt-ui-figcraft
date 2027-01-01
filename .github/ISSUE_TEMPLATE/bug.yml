@@ -1,0 +1,32 @@
+name: Report a bug
+description: Report a problem with the library or the optional plugin.
+body:
+  - type: markdown
+    attributes:
+      value: Use invented data. Keep client files, private links and credentials out of reports. Report vulnerabilities through the Security tab.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Affected product
+      options: [Library, Project brand plugin, Both, Tooling]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Product versions, FigCraft version and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this in a blank document?
+      description: Include the component, theme, variant and whether the plugin panel was open.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true

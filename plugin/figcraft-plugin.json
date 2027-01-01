@@ -1,0 +1,43 @@
+{
+  "id": "io.github.sandros94.nuxt-ui-brand",
+  "name": "Nuxt UI · Project brand",
+  "version": "0.1.0",
+  "description": "Apply local palettes to linked Nuxt UI components while the panel is open.",
+  "api": 16,
+  "main": "nuxt_ui_brand.wasm",
+  "permissions": {
+    "access": "write",
+    "commands": [
+      "variable.list",
+      "variable.createCollection",
+      "variable.create",
+      "variable.bind",
+      "variable.set",
+      "variable.setMode",
+      "library.setVariableMode",
+      "node.get",
+      "node.find",
+      "page.list",
+      "document.pluginData",
+      "document.setPluginData"
+    ]
+  },
+  "commands": [
+    {
+      "id": "brand",
+      "label": "Project brand…"
+    },
+    {
+      "id": "import",
+      "label": "Import brand JSON",
+      "params": [
+        {
+          "type": "text",
+          "name": "config",
+          "label": "Brand JSON",
+          "default": ""
+        }
+      ]
+    }
+  ]
+}

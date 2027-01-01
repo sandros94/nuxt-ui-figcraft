@@ -1,0 +1,10 @@
+.work/
+*.figcraft.bak
+node_modules/
+dist/
+plugin/target/
+plugin/nuxt_ui_brand.wasm
+.DS_Store
+Thumbs.db
+.env
+.env.*

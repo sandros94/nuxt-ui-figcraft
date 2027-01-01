@@ -1,0 +1,26 @@
+name: Install release tools
+description: Install the pinned pnpm dependencies and FigCraft CLI on Ubuntu x64
+inputs:
+  figcraft:
+    description: Install FigCraft for design and plugin checks
+    default: 'true'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: '24.22.1'
+        package-manager-cache: false
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+    - run: pnpm install --frozen-lockfile
+      shell: bash
+    - name: Install FigCraft CLI
+      if: inputs.figcraft == 'true'
+      shell: bash
+      run: |
+        cd "$RUNNER_TEMP"
+        curl -fsSL --retry 3 https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-x86_64.tar.gz -o figcraft.tgz
+        echo '89efe1ee3cfdd1db99afe319428045041509a1dec1e64addcdd3e06662e567b7  figcraft.tgz' | sha256sum --check
+        cli=figcraft-0.21.0-linux-x86_64/bin/figcraft-cli
+        tar -xzf figcraft.tgz "$cli"
+        echo "FIGCRAFT_CLI=$RUNNER_TEMP/$cli" >> "$GITHUB_ENV"

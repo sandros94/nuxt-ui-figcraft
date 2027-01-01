@@ -1,0 +1,9393 @@
+{
+  "components": [
+    {
+      "name": "UAccordion",
+      "id": 31473,
+      "category": "data",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UAlert",
+      "id": 33412,
+      "category": "element",
+      "props": [
+        "color",
+        "variant"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "success",
+          "info",
+          "warning",
+          "error",
+          "secondary",
+          "neutral"
+        ],
+        "variant": [
+          "solid",
+          "outline",
+          "soft",
+          "subtle"
+        ],
+        "leadingSlot": [
+          "Icon",
+          "Avatar"
+        ],
+        "description": [
+          "True",
+          "False"
+        ],
+        "action": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "UApp",
+      "id": 756191,
+      "category": "layout",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UAuthForm",
+      "id": 40968,
+      "category": "page",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UAvatar",
+      "id": 42554,
+      "category": "element",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "3xs",
+          "2xs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl",
+          "3xl"
+        ],
+        "variant": [
+          "image",
+          "icon",
+          "alt"
+        ],
+        "chipPosition": [
+          "None",
+          "Top-right",
+          "Top-left",
+          "Bottom-left",
+          "Bottom-right"
+        ]
+      }
+    },
+    {
+      "name": "UAvatarGroup",
+      "id": 43700,
+      "category": "element",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "3xs",
+          "2xs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl",
+          "3xl"
+        ]
+      }
+    },
+    {
+      "name": "UBadge",
+      "id": 46492,
+      "category": "element",
+      "props": [
+        "color",
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error",
+          "neutral"
+        ],
+        "variant": [
+          "solid",
+          "soft",
+          "subtle",
+          "outline"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "roundedFull": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UBanner",
+      "id": 50047,
+      "category": "element",
+      "props": [
+        "color"
+      ],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error"
+        ],
+        "device": [
+          "Desktop",
+          "Mobile"
+        ],
+        "state": [
+          "default",
+          "hover"
+        ]
+      }
+    },
+    {
+      "name": "UBlogPost",
+      "id": 53314,
+      "category": "page",
+      "props": [
+        "variant"
+      ],
+      "axes": {
+        "variant": [
+          "outline",
+          "soft",
+          "subtle",
+          "ghost",
+          "naked"
+        ],
+        "state": [
+          "default",
+          "hover"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "author": [
+          "Multiple",
+          "One"
+        ]
+      }
+    },
+    {
+      "name": "UBlogPosts",
+      "id": 58714,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "name": "UBreadcrumb",
+      "id": 62014,
+      "category": "navigation",
+      "props": [],
+      "axes": {
+        "leadingSlot": [
+          "None",
+          "Icon",
+          "Span"
+        ],
+        "divider": [
+          "Icon",
+          "Span"
+        ],
+        "background": [
+          "False",
+          "True"
+        ],
+        "dropdownMenu": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "UButton",
+      "id": 73811,
+      "category": "element",
+      "props": [
+        "color",
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "neutral",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error"
+        ],
+        "variant": [
+          "solid",
+          "soft",
+          "subtle",
+          "ghost",
+          "link",
+          "outline"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "focus",
+          "hover"
+        ],
+        "slot": [
+          "Icon",
+          "Avatar"
+        ],
+        "square": [
+          "false",
+          "true"
+        ]
+      }
+    },
+    {
+      "name": "UCalendar",
+      "id": 93833,
+      "category": "element",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "neutral",
+          "secondary"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "numberOfMonths": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "name": "UCard",
+      "id": 108140,
+      "category": "element",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UCarousel",
+      "id": 110102,
+      "category": "data",
+      "props": [],
+      "axes": {
+        "variant": [
+          "default",
+          "single",
+          "fade"
+        ],
+        "dotsPosition": [
+          "Bottom",
+          "Top"
+        ],
+        "prev/Next Position": [
+          "Center",
+          "Top",
+          "Bottom"
+        ]
+      }
+    },
+    {
+      "name": "UChangelogVersion",
+      "id": 111649,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "indicator": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "UChangelogVersions",
+      "id": 113385,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "indicator": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "UChart",
+      "id": 756207,
+      "category": "data",
+      "props": [],
+      "axes": {},
+      "representation": "static",
+      "note": "Sample bar series. Bind chart data and axes in Vue."
+    },
+    {
+      "name": "UChatAttachment",
+      "id": 756227,
+      "category": "chat",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UChatMessage",
+      "id": 114997,
+      "category": "chat",
+      "props": [
+        "variant"
+      ],
+      "axes": {
+        "variant": [
+          "soft",
+          "solid",
+          "subtle",
+          "outline",
+          "naked"
+        ],
+        "compact": [
+          "False",
+          "True"
+        ],
+        "slot": [
+          "Avatar",
+          "Icon"
+        ]
+      }
+    },
+    {
+      "name": "UChatMessages",
+      "id": 117436,
+      "category": "chat",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UChatPalette",
+      "id": 118889,
+      "category": "chat",
+      "props": [],
+      "axes": {
+        "background": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UChatPrompt",
+      "id": 122459,
+      "category": "chat",
+      "props": [
+        "variant"
+      ],
+      "axes": {
+        "variant": [
+          "outline",
+          "soft",
+          "subtle",
+          "naked"
+        ]
+      }
+    },
+    {
+      "name": "UChatPromptSubmit",
+      "id": 756234,
+      "category": "chat",
+      "props": [
+        "status"
+      ],
+      "axes": {
+        "status": [
+          "ready",
+          "streaming"
+        ]
+      },
+      "representation": "static"
+    },
+    {
+      "name": "UChatReasoning",
+      "id": 756243,
+      "category": "chat",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UChatShimmer",
+      "id": 756249,
+      "category": "chat",
+      "props": [],
+      "axes": {},
+      "representation": "static",
+      "note": "Static text. Shimmer motion is provided by Vue."
+    },
+    {
+      "name": "UChatTool",
+      "id": 756251,
+      "category": "chat",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UCheckbox",
+      "id": 125352,
+      "category": "form",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary",
+          "error"
+        ],
+        "size": [
+          "md",
+          "lg",
+          "xl",
+          "sm",
+          "xs"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "checked",
+          "focus"
+        ]
+      }
+    },
+    {
+      "name": "UCheckboxGroup",
+      "id": 756260,
+      "category": "form",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UChip",
+      "id": 127123,
+      "category": "element",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error"
+        ],
+        "size": [
+          "3xs",
+          "2xs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl",
+          "3xl"
+        ],
+        "isLabel": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UCollapsible",
+      "id": 128400,
+      "category": "element",
+      "props": [],
+      "axes": {
+        "size": [
+          "md",
+          "lg",
+          "xl",
+          "sm",
+          "xs"
+        ]
+      }
+    },
+    {
+      "name": "UColorModeAvatar",
+      "id": 756528,
+      "category": "color-mode",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UColorModeButton",
+      "id": 756531,
+      "category": "color-mode",
+      "props": [],
+      "axes": {
+        "preview": [
+          "light",
+          "dark"
+        ]
+      },
+      "representation": "static"
+    },
+    {
+      "name": "UColorModeImage",
+      "id": 756540,
+      "category": "color-mode",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Image placeholder. Set both light and dark sources in Vue."
+    },
+    {
+      "name": "UColorModeSelect",
+      "id": 130649,
+      "category": "color-mode",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UColorModeSwitch",
+      "id": 131399,
+      "category": "color-mode",
+      "props": [],
+      "axes": {
+        "colorMode": [
+          "Light",
+          "Dark"
+        ]
+      }
+    },
+    {
+      "name": "UColorPicker",
+      "id": 132815,
+      "category": "form",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xl",
+          "lg",
+          "md",
+          "sm",
+          "xs"
+        ],
+        "state": [
+          "default",
+          "disabled"
+        ]
+      }
+    },
+    {
+      "name": "UCommandPalette",
+      "id": 133867,
+      "category": "navigation",
+      "props": [],
+      "axes": {
+        "open": [
+          "Drawer",
+          "Modal",
+          "Default"
+        ]
+      }
+    },
+    {
+      "name": "UContainer",
+      "id": 756197,
+      "category": "layout",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UContentNavigation",
+      "id": 155266,
+      "category": "content",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UContentSearch",
+      "id": 158354,
+      "category": "content",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UContentSearchButton",
+      "id": 158897,
+      "category": "content",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UContentSurround",
+      "id": 160570,
+      "category": "content",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UContentToc",
+      "id": 164993,
+      "category": "content",
+      "props": [],
+      "axes": {
+        "breakpoint": [
+          "Desktop",
+          "Mobile"
+        ]
+      }
+    },
+    {
+      "name": "UContextMenu",
+      "id": 756268,
+      "category": "overlay",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UDashboardGroup",
+      "id": 756205,
+      "category": "dashboard",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UDashboardNavbar",
+      "id": 167237,
+      "category": "dashboard",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UDashboardPanel",
+      "id": 168410,
+      "category": "dashboard",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UDashboardResizeHandle",
+      "id": 756280,
+      "category": "dashboard",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UDashboardSearch",
+      "id": 169328,
+      "category": "dashboard",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UDashboardSearchButton",
+      "id": 169963,
+      "category": "dashboard",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UDashboardSidebar",
+      "id": 173074,
+      "category": "dashboard",
+      "props": [],
+      "axes": {
+        "mode": [
+          "Sidebar",
+          "Modal",
+          "Slideover",
+          "Drawer"
+        ],
+        "collapsible": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UDashboardSidebarCollapse",
+      "id": 756283,
+      "category": "dashboard",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UDashboardSidebarToggle",
+      "id": 756286,
+      "category": "dashboard",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UDashboardToolbar",
+      "id": 176259,
+      "category": "dashboard",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UDrawer",
+      "id": 177487,
+      "category": "overlay",
+      "props": [],
+      "axes": {
+        "direction": [
+          "Bottom",
+          "Right",
+          "Left",
+          "Top"
+        ],
+        "overlay": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "UDropdownMenu",
+      "id": 181065,
+      "category": "overlay",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "variant": [
+          "button",
+          "avatar"
+        ],
+        "alignment": [
+          "Bottom-start",
+          "Top-start",
+          "Right",
+          "Left",
+          "Bottom-end"
+        ],
+        "arrow": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "UEditor",
+      "id": 756295,
+      "category": "editor",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UEditorDragHandle",
+      "id": 756289,
+      "category": "editor",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UEditorEmojiMenu",
+      "id": 756301,
+      "category": "editor",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UEditorMentionMenu",
+      "id": 756313,
+      "category": "editor",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UEditorSuggestionMenu",
+      "id": 756325,
+      "category": "editor",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UEditorToolbar",
+      "id": 756340,
+      "category": "editor",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UEmpty",
+      "id": 756355,
+      "category": "data",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UError",
+      "id": 192993,
+      "category": "layout",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UFieldGroup",
+      "id": 89270,
+      "category": "element",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "variant": [
+          "buttons",
+          "input + button"
+        ],
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "name": "UFileUpload",
+      "id": 740510,
+      "category": "form",
+      "props": [
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "variant": [
+          "area",
+          "button"
+        ],
+        "layout": [
+          "List"
+        ],
+        "position": [
+          "Outside",
+          "Inside"
+        ],
+        "color": [
+          "default",
+          "primary",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error",
+          "neutral"
+        ],
+        "highlight": [
+          "false",
+          "true"
+        ],
+        "files": [
+          "True",
+          "False"
+        ],
+        "size": [
+          "md",
+          "lg",
+          "xl",
+          "sm",
+          "xs"
+        ]
+      }
+    },
+    {
+      "name": "UFooter",
+      "id": 200903,
+      "category": "layout",
+      "props": [],
+      "axes": {
+        "device": [
+          "Desktop",
+          "Mobile"
+        ]
+      }
+    },
+    {
+      "name": "UFooterColumns",
+      "id": 206313,
+      "category": "navigation",
+      "props": [],
+      "axes": {
+        "device": [
+          "Desktop",
+          "Mobile"
+        ]
+      }
+    },
+    {
+      "name": "UForm",
+      "id": 756195,
+      "category": "form",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UFormField",
+      "id": 209643,
+      "category": "form",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "input": [
+          "Input",
+          "Textarea",
+          "PinInput",
+          "InputNumber"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "error": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UHeader",
+      "id": 216747,
+      "category": "layout",
+      "props": [],
+      "axes": {
+        "mode": [
+          "Desktop",
+          "Slideover",
+          "Mobile",
+          "Drawer",
+          "Modal"
+        ],
+        "variant": [
+          "title",
+          "logo"
+        ]
+      }
+    },
+    {
+      "name": "UIcon",
+      "id": 756292,
+      "category": "element",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UInput",
+      "id": 232706,
+      "category": "form",
+      "props": [
+        "color",
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "variant": [
+          "outline",
+          "subtle",
+          "ghost",
+          "none",
+          "soft"
+        ],
+        "color": [
+          "neutral",
+          "error",
+          "primary"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "focus",
+          "hover (focus)"
+        ],
+        "leadingSlot": [
+          "Icon",
+          "Span",
+          "Avatar",
+          "None"
+        ],
+        "trailingSlot": [
+          "Icon",
+          "Span",
+          "None"
+        ]
+      }
+    },
+    {
+      "name": "UInputDate",
+      "id": 756361,
+      "category": "form",
+      "props": [],
+      "axes": {
+        "state": [
+          "default",
+          "focus"
+        ]
+      },
+      "representation": "static"
+    },
+    {
+      "name": "UInputMenu",
+      "id": 237453,
+      "category": "form",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ]
+      }
+    },
+    {
+      "name": "UInputNumber",
+      "id": 242532,
+      "category": "form",
+      "props": [
+        "color",
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary",
+          "error"
+        ],
+        "variant": [
+          "outline",
+          "soft",
+          "ghost",
+          "none",
+          "subtle"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "focus (or hover)"
+        ],
+        "highlight": [
+          "false",
+          "true"
+        ]
+      }
+    },
+    {
+      "name": "UInputRating",
+      "id": 756383,
+      "category": "form",
+      "props": [],
+      "axes": {
+        "rating": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "representation": "static"
+    },
+    {
+      "name": "UInputTags",
+      "id": 255079,
+      "category": "form",
+      "props": [
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "variant": [
+          "outline",
+          "soft",
+          "subtle",
+          "ghost",
+          "none"
+        ],
+        "size": [
+          "md",
+          "lg",
+          "xl",
+          "sm",
+          "xs"
+        ],
+        "leadingSlot": [
+          "Icon",
+          "False",
+          "Avatar"
+        ],
+        "trailingSlot": [
+          "Icon",
+          "False"
+        ],
+        "highlight": [
+          "false",
+          "true"
+        ],
+        "color": [
+          "default",
+          "primary",
+          "error",
+          "neutral"
+        ]
+      }
+    },
+    {
+      "name": "UInputTime",
+      "id": 756372,
+      "category": "form",
+      "props": [],
+      "axes": {
+        "state": [
+          "default",
+          "focus"
+        ]
+      },
+      "representation": "static"
+    },
+    {
+      "name": "UKbd",
+      "id": 267665,
+      "category": "element",
+      "props": [
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "variant": [
+          "outline",
+          "subtle",
+          "solid"
+        ],
+        "label": [
+          "⌘",
+          "⇧",
+          "⌃",
+          "⌥",
+          "⎇",
+          "⌦",
+          "⌫",
+          "⎋",
+          "⇪",
+          "↑",
+          "→",
+          "↓",
+          "←",
+          "↖",
+          "↘"
+        ]
+      }
+    },
+    {
+      "name": "ULink",
+      "id": 269293,
+      "category": "navigation",
+      "props": [],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "hover"
+        ]
+      }
+    },
+    {
+      "name": "UListbox",
+      "id": 756450,
+      "category": "form",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "ULocaleSelect",
+      "id": 270256,
+      "category": "i18n",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UMain",
+      "id": 756199,
+      "category": "layout",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UMarquee",
+      "id": 756458,
+      "category": "data",
+      "props": [],
+      "axes": {},
+      "representation": "static",
+      "note": "One static interval of a scrolling row. Animate in Vue."
+    },
+    {
+      "name": "UModal",
+      "id": 271164,
+      "category": "overlay",
+      "props": [],
+      "axes": {
+        "background": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UNavigationMenu",
+      "id": 273729,
+      "category": "navigation",
+      "props": [],
+      "axes": {
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "highlight": [
+          "false",
+          "true"
+        ]
+      }
+    },
+    {
+      "name": "UPage",
+      "id": 756201,
+      "category": "page",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UPageAnchors",
+      "id": 279850,
+      "category": "page",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UPageAside",
+      "id": 295732,
+      "category": "page",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UPageBody",
+      "id": 756203,
+      "category": "page",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UPageCard",
+      "id": 300860,
+      "category": "page",
+      "props": [
+        "variant"
+      ],
+      "axes": {
+        "variant": [
+          "outline",
+          "soft",
+          "subtle",
+          "ghost",
+          "naked",
+          "solid"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "state": [
+          "default",
+          "hover"
+        ],
+        "reverse": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UPageColumns",
+      "id": 302914,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "device": [
+          "Desktop",
+          "Mobile"
+        ]
+      }
+    },
+    {
+      "name": "UPageCTA",
+      "id": 306297,
+      "category": "page",
+      "props": [
+        "variant"
+      ],
+      "axes": {
+        "device": [
+          "Desktop",
+          "Mobile"
+        ],
+        "variant": [
+          "naked",
+          "outline",
+          "solid",
+          "soft",
+          "subtle"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "reverse": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UPageFeature",
+      "id": 308627,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "name": "UPageGrid",
+      "id": 310302,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "variant": [
+          "card",
+          "feature"
+        ]
+      }
+    },
+    {
+      "name": "UPageHeader",
+      "id": 313152,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "device": [
+          "Desktop",
+          "Mobile"
+        ]
+      }
+    },
+    {
+      "name": "UPageHero",
+      "id": 315468,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "device": [
+          "Desktop",
+          "Mobile"
+        ]
+      }
+    },
+    {
+      "name": "UPageLinks",
+      "id": 318008,
+      "category": "page",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UPageList",
+      "id": 756468,
+      "category": "page",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UPageLogos",
+      "id": 320115,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "variant": [
+          "icons",
+          "logos"
+        ],
+        "overlay": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UPageSection",
+      "id": 324743,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "device": [
+          "Desktop",
+          "Mobile"
+        ],
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "reverse": [
+          "False",
+          "True"
+        ]
+      }
+    },
+    {
+      "name": "UPagination",
+      "id": 326320,
+      "category": "navigation",
+      "props": [],
+      "axes": {
+        "size": [
+          "sm",
+          "xs",
+          "md",
+          "lg",
+          "xl"
+        ]
+      }
+    },
+    {
+      "name": "UPinInput",
+      "id": 329814,
+      "category": "form",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ]
+      }
+    },
+    {
+      "name": "UPopover",
+      "id": 333733,
+      "category": "overlay",
+      "props": [],
+      "axes": {
+        "size": [
+          "md",
+          "lg",
+          "xl",
+          "sm",
+          "xs"
+        ],
+        "position": [
+          "Right",
+          "Left",
+          "Bottom",
+          "Top"
+        ],
+        "arrow": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "UPricingPlan",
+      "id": 340027,
+      "category": "page",
+      "props": [
+        "variant"
+      ],
+      "axes": {
+        "variant": [
+          "outline",
+          "soft",
+          "subtle",
+          "solid"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal",
+          "horizontal (mobile"
+        ],
+        "highlight": [
+          "false",
+          "true"
+        ]
+      }
+    },
+    {
+      "name": "UPricingPlans",
+      "id": 348056,
+      "category": "page",
+      "props": [],
+      "axes": {
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "compact": [
+          "false",
+          "true"
+        ]
+      }
+    },
+    {
+      "name": "UPricingTable",
+      "id": 349854,
+      "category": "page",
+      "props": [],
+      "axes": {}
+    },
+    {
+      "name": "UProgress",
+      "id": 354435,
+      "category": "element",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error",
+          "neutral"
+        ],
+        "size": [
+          "2xs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ],
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "value": [
+          "0%",
+          "25%",
+          "50%",
+          "75%",
+          "100%"
+        ]
+      }
+    },
+    {
+      "name": "UProgressGroup",
+      "id": 756480,
+      "category": "element",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "URadioGroup",
+      "id": 359659,
+      "category": "form",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "align": [
+          "Vertical",
+          "Horizontal"
+        ]
+      }
+    },
+    {
+      "name": "UScrollArea",
+      "id": 756484,
+      "category": "data",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "USelect",
+      "id": 368278,
+      "category": "form",
+      "props": [
+        "color",
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "variant": [
+          "outline",
+          "ghost",
+          "none",
+          "subtle",
+          "soft"
+        ],
+        "color": [
+          "neutral",
+          "error",
+          "primary"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "focus",
+          "hover (focus)"
+        ],
+        "leadingSlot": [
+          "Icon",
+          "Span",
+          "Avatar",
+          "None"
+        ]
+      }
+    },
+    {
+      "name": "USelectMenu",
+      "id": 371670,
+      "category": "form",
+      "props": [],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ]
+      }
+    },
+    {
+      "name": "USeparator",
+      "id": 374123,
+      "category": "element",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "separator": [
+          "Solid",
+          "Dashed",
+          "Dotted"
+        ],
+        "slot": [
+          "Avatar",
+          "Icon",
+          "Span"
+        ]
+      }
+    },
+    {
+      "name": "USidebar",
+      "id": 756492,
+      "category": "layout",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "USkeleton",
+      "id": 375929,
+      "category": "element",
+      "props": [],
+      "axes": {
+        "loadingState": [
+          "50%",
+          "100%"
+        ]
+      }
+    },
+    {
+      "name": "USlideover",
+      "id": 376891,
+      "category": "overlay",
+      "props": [],
+      "axes": {
+        "variant": [
+          "right",
+          "left",
+          "top",
+          "bottom"
+        ],
+        "overlay": [
+          "True",
+          "False"
+        ]
+      }
+    },
+    {
+      "name": "USlider",
+      "id": 379401,
+      "category": "form",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "error",
+          "neutral"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "state": [
+          "default",
+          "disabled"
+        ],
+        "indicatorPosition": [
+          "0",
+          "25",
+          "50",
+          "75",
+          "100"
+        ]
+      }
+    },
+    {
+      "name": "USplitter",
+      "id": 756505,
+      "category": "layout",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UStepper",
+      "id": 384426,
+      "category": "navigation",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "neutral",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "step": [
+          "1",
+          "2",
+          "3"
+        ],
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ]
+      }
+    },
+    {
+      "name": "USwitch",
+      "id": 390765,
+      "category": "form",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error"
+        ],
+        "size": [
+          "md",
+          "lg",
+          "xl",
+          "sm",
+          "xs"
+        ],
+        "state": [
+          "default",
+          "disabled",
+          "active",
+          "focus"
+        ]
+      }
+    },
+    {
+      "name": "UTable",
+      "id": 478383,
+      "category": "data",
+      "props": [],
+      "axes": {
+        "variant": [
+          "default",
+          "empty state 1",
+          "empty state 2"
+        ]
+      }
+    },
+    {
+      "name": "UTabs",
+      "id": 511909,
+      "category": "navigation",
+      "props": [
+        "color",
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "variant": [
+          "pill",
+          "link"
+        ],
+        "align": [
+          "Horizontal",
+          "Vertical"
+        ]
+      }
+    },
+    {
+      "name": "UTextarea",
+      "id": 517161,
+      "category": "form",
+      "props": [
+        "color",
+        "variant",
+        "size"
+      ],
+      "axes": {
+        "color": [
+          "neutral",
+          "primary",
+          "error"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "variant": [
+          "outline",
+          "subtle",
+          "soft",
+          "ghost",
+          "none"
+        ],
+        "state": [
+          "default",
+          "hover",
+          "disabled",
+          "focus"
+        ]
+      }
+    },
+    {
+      "name": "UTheme",
+      "id": 756193,
+      "category": "layout",
+      "props": [],
+      "axes": {},
+      "representation": "slot",
+      "note": "Replace Content with a linked instance. The wrapper supplies no example UI. Configure layout, context or form state in Vue."
+    },
+    {
+      "name": "UTimeline",
+      "id": 521345,
+      "category": "data",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "orientation": [
+          "vertical",
+          "horizontal"
+        ],
+        "size": [
+          "md",
+          "sm",
+          "xs",
+          "lg",
+          "xl"
+        ],
+        "color": [
+          "primary",
+          "secondary",
+          "error",
+          "neutral"
+        ]
+      }
+    },
+    {
+      "name": "UToast",
+      "id": 524523,
+      "category": "overlay",
+      "props": [
+        "color"
+      ],
+      "axes": {
+        "color": [
+          "primary",
+          "secondary",
+          "success",
+          "info",
+          "warning",
+          "error",
+          "neutral"
+        ],
+        "leadingSlot": [
+          "Icon",
+          "None",
+          "Avatar"
+        ],
+        "description": [
+          "True",
+          "False"
+        ],
+        "actions": [
+          "False",
+          "True"
+        ],
+        "progress": [
+          "100",
+          "0"
+        ]
+      }
+    },
+    {
+      "name": "UToggle",
+      "id": 756510,
+      "category": "element",
+      "props": [],
+      "axes": {
+        "state": [
+          "off",
+          "on"
+        ]
+      },
+      "representation": "static"
+    },
+    {
+      "name": "UToggleGroup",
+      "id": 756519,
+      "category": "element",
+      "props": [],
+      "axes": {},
+      "representation": "static"
+    },
+    {
+      "name": "UTooltip",
+      "id": 529249,
+      "category": "overlay",
+      "props": [],
+      "axes": {
+        "arrowPlacement": [
+          "None",
+          "Left",
+          "Right",
+          "Bottom",
+          "Top"
+        ]
+      }
+    },
+    {
+      "name": "UTree",
+      "id": 607779,
+      "category": "data",
+      "props": [
+        "color",
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "color": [
+          "neutral",
+          "primary",
+          "secondary"
+        ]
+      }
+    },
+    {
+      "name": "UUser",
+      "id": 714301,
+      "category": "data",
+      "props": [
+        "size"
+      ],
+      "axes": {
+        "size": [
+          "3xs",
+          "2xs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl",
+          "3xl"
+        ],
+        "orientation": [
+          "horizontal",
+          "vertical"
+        ],
+        "chip": [
+          "False",
+          "True"
+        ]
+      }
+    }
+  ],
+  "icons": [
+    {
+      "id": 21692,
+      "name": "Icons/zoom-out"
+    },
+    {
+      "id": 21694,
+      "name": "Icons/zoom-in"
+    },
+    {
+      "id": 21696,
+      "name": "Icons/zap-off"
+    },
+    {
+      "id": 21698,
+      "name": "Icons/zap"
+    },
+    {
+      "id": 21700,
+      "name": "Icons/youtube"
+    },
+    {
+      "id": 21702,
+      "name": "Icons/x"
+    },
+    {
+      "id": 21704,
+      "name": "Icons/wrench"
+    },
+    {
+      "id": 21706,
+      "name": "Icons/wrap-text"
+    },
+    {
+      "id": 21708,
+      "name": "Icons/worm"
+    },
+    {
+      "id": 21710,
+      "name": "Icons/workflow"
+    },
+    {
+      "id": 21712,
+      "name": "Icons/wine-off"
+    },
+    {
+      "id": 21714,
+      "name": "Icons/wine"
+    },
+    {
+      "id": 21716,
+      "name": "Icons/wind"
+    },
+    {
+      "id": 21718,
+      "name": "Icons/wifi-zero"
+    },
+    {
+      "id": 21720,
+      "name": "Icons/wifi-off"
+    },
+    {
+      "id": 21722,
+      "name": "Icons/wifi-low"
+    },
+    {
+      "id": 21724,
+      "name": "Icons/wifi-high"
+    },
+    {
+      "id": 21726,
+      "name": "Icons/wifi"
+    },
+    {
+      "id": 21728,
+      "name": "Icons/whole-word"
+    },
+    {
+      "id": 21730,
+      "name": "Icons/wheat-off"
+    },
+    {
+      "id": 21732,
+      "name": "Icons/wheat"
+    },
+    {
+      "id": 21734,
+      "name": "Icons/weight"
+    },
+    {
+      "id": 21736,
+      "name": "Icons/webhook-off"
+    },
+    {
+      "id": 21738,
+      "name": "Icons/webhook"
+    },
+    {
+      "id": 21740,
+      "name": "Icons/webcam"
+    },
+    {
+      "id": 21742,
+      "name": "Icons/waypoints"
+    },
+    {
+      "id": 21744,
+      "name": "Icons/waves"
+    },
+    {
+      "id": 21746,
+      "name": "Icons/watch"
+    },
+    {
+      "id": 21748,
+      "name": "Icons/washing-machine"
+    },
+    {
+      "id": 21750,
+      "name": "Icons/warehouse"
+    },
+    {
+      "id": 21752,
+      "name": "Icons/wand-sparkles"
+    },
+    {
+      "id": 21754,
+      "name": "Icons/wand"
+    },
+    {
+      "id": 21756,
+      "name": "Icons/wallpaper"
+    },
+    {
+      "id": 21758,
+      "name": "Icons/wallet-minimal"
+    },
+    {
+      "id": 21760,
+      "name": "Icons/wallet-cards"
+    },
+    {
+      "id": 21762,
+      "name": "Icons/wallet"
+    },
+    {
+      "id": 21764,
+      "name": "Icons/vote"
+    },
+    {
+      "id": 21766,
+      "name": "Icons/volume-x"
+    },
+    {
+      "id": 21768,
+      "name": "Icons/volume-off"
+    },
+    {
+      "id": 21770,
+      "name": "Icons/volume-2"
+    },
+    {
+      "id": 21772,
+      "name": "Icons/volume-1"
+    },
+    {
+      "id": 21774,
+      "name": "Icons/volume"
+    },
+    {
+      "id": 21776,
+      "name": "Icons/volleyball"
+    },
+    {
+      "id": 21778,
+      "name": "Icons/voicemail"
+    },
+    {
+      "id": 21780,
+      "name": "Icons/view"
+    },
+    {
+      "id": 21782,
+      "name": "Icons/videotape"
+    },
+    {
+      "id": 21784,
+      "name": "Icons/video-off"
+    },
+    {
+      "id": 21786,
+      "name": "Icons/video"
+    },
+    {
+      "id": 21788,
+      "name": "Icons/vibrate-off"
+    },
+    {
+      "id": 21790,
+      "name": "Icons/vibrate"
+    },
+    {
+      "id": 21792,
+      "name": "Icons/venetian-mask"
+    },
+    {
+      "id": 21794,
+      "name": "Icons/vegan"
+    },
+    {
+      "id": 21796,
+      "name": "Icons/vault"
+    },
+    {
+      "id": 21798,
+      "name": "Icons/variable"
+    },
+    {
+      "id": 21800,
+      "name": "Icons/utility-pole"
+    },
+    {
+      "id": 21802,
+      "name": "Icons/utensils-crossed"
+    },
+    {
+      "id": 21804,
+      "name": "Icons/utensils"
+    },
+    {
+      "id": 21806,
+      "name": "Icons/users-round"
+    },
+    {
+      "id": 21808,
+      "name": "Icons/users"
+    },
+    {
+      "id": 21810,
+      "name": "Icons/user-x"
+    },
+    {
+      "id": 21812,
+      "name": "Icons/user-search"
+    },
+    {
+      "id": 21814,
+      "name": "Icons/user-round-x"
+    },
+    {
+      "id": 21816,
+      "name": "Icons/user-round-search"
+    },
+    {
+      "id": 21818,
+      "name": "Icons/user-round-plus"
+    },
+    {
+      "id": 21820,
+      "name": "Icons/user-round-pen"
+    },
+    {
+      "id": 21822,
+      "name": "Icons/user-round-minus"
+    },
+    {
+      "id": 21824,
+      "name": "Icons/user-round-cog"
+    },
+    {
+      "id": 21826,
+      "name": "Icons/user-round-check"
+    },
+    {
+      "id": 21828,
+      "name": "Icons/user-round"
+    },
+    {
+      "id": 21830,
+      "name": "Icons/user-plus"
+    },
+    {
+      "id": 21832,
+      "name": "Icons/user-pen"
+    },
+    {
+      "id": 21834,
+      "name": "Icons/user-minus"
+    },
+    {
+      "id": 21836,
+      "name": "Icons/user-cog"
+    },
+    {
+      "id": 21838,
+      "name": "Icons/user-check"
+    },
+    {
+      "id": 21840,
+      "name": "Icons/user"
+    },
+    {
+      "id": 21842,
+      "name": "Icons/usb"
+    },
+    {
+      "id": 21844,
+      "name": "Icons/upload"
+    },
+    {
+      "id": 21846,
+      "name": "Icons/unplug"
+    },
+    {
+      "id": 21848,
+      "name": "Icons/unlink-2"
+    },
+    {
+      "id": 21850,
+      "name": "Icons/unlink"
+    },
+    {
+      "id": 21852,
+      "name": "Icons/university"
+    },
+    {
+      "id": 21854,
+      "name": "Icons/ungroup"
+    },
+    {
+      "id": 21856,
+      "name": "Icons/unfold-vertical"
+    },
+    {
+      "id": 21858,
+      "name": "Icons/unfold-horizontal"
+    },
+    {
+      "id": 21860,
+      "name": "Icons/undo-dot"
+    },
+    {
+      "id": 21862,
+      "name": "Icons/undo-2"
+    },
+    {
+      "id": 21864,
+      "name": "Icons/undo"
+    },
+    {
+      "id": 21866,
+      "name": "Icons/underline"
+    },
+    {
+      "id": 21868,
+      "name": "Icons/umbrella-off"
+    },
+    {
+      "id": 21870,
+      "name": "Icons/umbrella"
+    },
+    {
+      "id": 21872,
+      "name": "Icons/type-outline"
+    },
+    {
+      "id": 21874,
+      "name": "Icons/type"
+    },
+    {
+      "id": 21876,
+      "name": "Icons/twitter"
+    },
+    {
+      "id": 21878,
+      "name": "Icons/twitch"
+    },
+    {
+      "id": 21880,
+      "name": "Icons/tv-minimal-play"
+    },
+    {
+      "id": 21882,
+      "name": "Icons/tv-minimal"
+    },
+    {
+      "id": 21884,
+      "name": "Icons/tv"
+    },
+    {
+      "id": 21886,
+      "name": "Icons/turtle"
+    },
+    {
+      "id": 21888,
+      "name": "Icons/truck"
+    },
+    {
+      "id": 21890,
+      "name": "Icons/trophy"
+    },
+    {
+      "id": 21892,
+      "name": "Icons/triangle-right"
+    },
+    {
+      "id": 21894,
+      "name": "Icons/triangle-alert"
+    },
+    {
+      "id": 21896,
+      "name": "Icons/triangle"
+    },
+    {
+      "id": 21898,
+      "name": "Icons/trending-up-down"
+    },
+    {
+      "id": 21900,
+      "name": "Icons/trending-up"
+    },
+    {
+      "id": 21902,
+      "name": "Icons/trending-down"
+    },
+    {
+      "id": 21904,
+      "name": "Icons/trello"
+    },
+    {
+      "id": 21906,
+      "name": "Icons/trees"
+    },
+    {
+      "id": 21908,
+      "name": "Icons/tree-pine"
+    },
+    {
+      "id": 21910,
+      "name": "Icons/tree-palm"
+    },
+    {
+      "id": 21912,
+      "name": "Icons/tree-deciduous"
+    },
+    {
+      "id": 21914,
+      "name": "Icons/trash-2"
+    },
+    {
+      "id": 21916,
+      "name": "Icons/trash"
+    },
+    {
+      "id": 21918,
+      "name": "Icons/tram-front"
+    },
+    {
+      "id": 21920,
+      "name": "Icons/train-track"
+    },
+    {
+      "id": 21922,
+      "name": "Icons/train-front-tunnel"
+    },
+    {
+      "id": 21924,
+      "name": "Icons/train-front"
+    },
+    {
+      "id": 21926,
+      "name": "Icons/traffic-cone"
+    },
+    {
+      "id": 21928,
+      "name": "Icons/tractor"
+    },
+    {
+      "id": 21930,
+      "name": "Icons/toy-brick"
+    },
+    {
+      "id": 21932,
+      "name": "Icons/tower-control"
+    },
+    {
+      "id": 21934,
+      "name": "Icons/touchpad-off"
+    },
+    {
+      "id": 21936,
+      "name": "Icons/touchpad"
+    },
+    {
+      "id": 21938,
+      "name": "Icons/torus"
+    },
+    {
+      "id": 21940,
+      "name": "Icons/tornado"
+    },
+    {
+      "id": 21942,
+      "name": "Icons/toggle-right"
+    },
+    {
+      "id": 21944,
+      "name": "Icons/toggle-left"
+    },
+    {
+      "id": 21946,
+      "name": "Icons/timer-reset"
+    },
+    {
+      "id": 21948,
+      "name": "Icons/timer-off"
+    },
+    {
+      "id": 21950,
+      "name": "Icons/timer"
+    },
+    {
+      "id": 21952,
+      "name": "Icons/tickets-plane"
+    },
+    {
+      "id": 21954,
+      "name": "Icons/tickets"
+    },
+    {
+      "id": 21956,
+      "name": "Icons/ticket-x"
+    },
+    {
+      "id": 21958,
+      "name": "Icons/ticket-slash"
+    },
+    {
+      "id": 21960,
+      "name": "Icons/ticket-plus"
+    },
+    {
+      "id": 21962,
+      "name": "Icons/ticket-percent"
+    },
+    {
+      "id": 21964,
+      "name": "Icons/ticket-minus"
+    },
+    {
+      "id": 21966,
+      "name": "Icons/ticket-check"
+    },
+    {
+      "id": 21968,
+      "name": "Icons/ticket"
+    },
+    {
+      "id": 21970,
+      "name": "Icons/thumbs-up"
+    },
+    {
+      "id": 21972,
+      "name": "Icons/thumbs-down"
+    },
+    {
+      "id": 21974,
+      "name": "Icons/thermometer-sun"
+    },
+    {
+      "id": 21976,
+      "name": "Icons/thermometer-snowflake"
+    },
+    {
+      "id": 21978,
+      "name": "Icons/thermometer"
+    },
+    {
+      "id": 21980,
+      "name": "Icons/theater"
+    },
+    {
+      "id": 21982,
+      "name": "Icons/text-select"
+    },
+    {
+      "id": 21984,
+      "name": "Icons/text-search"
+    },
+    {
+      "id": 21986,
+      "name": "Icons/text-quote"
+    },
+    {
+      "id": 21988,
+      "name": "Icons/text-cursor-input"
+    },
+    {
+      "id": 21990,
+      "name": "Icons/text-cursor"
+    },
+    {
+      "id": 21992,
+      "name": "Icons/text"
+    },
+    {
+      "id": 21994,
+      "name": "Icons/test-tubes"
+    },
+    {
+      "id": 21996,
+      "name": "Icons/test-tube-diagonal"
+    },
+    {
+      "id": 21998,
+      "name": "Icons/test-tube"
+    },
+    {
+      "id": 22000,
+      "name": "Icons/terminal"
+    },
+    {
+      "id": 22002,
+      "name": "Icons/tent-tree"
+    },
+    {
+      "id": 22004,
+      "name": "Icons/tent"
+    },
+    {
+      "id": 22006,
+      "name": "Icons/telescope"
+    },
+    {
+      "id": 22008,
+      "name": "Icons/target"
+    },
+    {
+      "id": 22010,
+      "name": "Icons/tangent"
+    },
+    {
+      "id": 22012,
+      "name": "Icons/tally-5"
+    },
+    {
+      "id": 22014,
+      "name": "Icons/tally-4"
+    },
+    {
+      "id": 22016,
+      "name": "Icons/tally-3"
+    },
+    {
+      "id": 22018,
+      "name": "Icons/tally-2"
+    },
+    {
+      "id": 22020,
+      "name": "Icons/tally-1"
+    },
+    {
+      "id": 22022,
+      "name": "Icons/tags"
+    },
+    {
+      "id": 22024,
+      "name": "Icons/tag"
+    },
+    {
+      "id": 22026,
+      "name": "Icons/tablets"
+    },
+    {
+      "id": 22028,
+      "name": "Icons/tablet-smartphone"
+    },
+    {
+      "id": 22030,
+      "name": "Icons/tablet"
+    },
+    {
+      "id": 22032,
+      "name": "Icons/table-rows-split"
+    },
+    {
+      "id": 22034,
+      "name": "Icons/table-properties"
+    },
+    {
+      "id": 22036,
+      "name": "Icons/table-of-contents"
+    },
+    {
+      "id": 22038,
+      "name": "Icons/table-columns-split"
+    },
+    {
+      "id": 22040,
+      "name": "Icons/table-cells-split"
+    },
+    {
+      "id": 22042,
+      "name": "Icons/table-cells-merge"
+    },
+    {
+      "id": 22044,
+      "name": "Icons/table-2"
+    },
+    {
+      "id": 22046,
+      "name": "Icons/table"
+    },
+    {
+      "id": 22048,
+      "name": "Icons/syringe"
+    },
+    {
+      "id": 22050,
+      "name": "Icons/swords"
+    },
+    {
+      "id": 22052,
+      "name": "Icons/sword"
+    },
+    {
+      "id": 22054,
+      "name": "Icons/switch-camera"
+    },
+    {
+      "id": 22056,
+      "name": "Icons/swiss-franc"
+    },
+    {
+      "id": 22058,
+      "name": "Icons/swatch-book"
+    },
+    {
+      "id": 22060,
+      "name": "Icons/superscript"
+    },
+    {
+      "id": 22062,
+      "name": "Icons/sunset"
+    },
+    {
+      "id": 22064,
+      "name": "Icons/sunrise"
+    },
+    {
+      "id": 22066,
+      "name": "Icons/sun-snow"
+    },
+    {
+      "id": 22068,
+      "name": "Icons/sun-moon"
+    },
+    {
+      "id": 22070,
+      "name": "Icons/sun-medium"
+    },
+    {
+      "id": 22072,
+      "name": "Icons/sun-dim"
+    },
+    {
+      "id": 22074,
+      "name": "Icons/sun"
+    },
+    {
+      "id": 22076,
+      "name": "Icons/subscript"
+    },
+    {
+      "id": 22078,
+      "name": "Icons/strikethrough"
+    },
+    {
+      "id": 22080,
+      "name": "Icons/stretch-vertical"
+    },
+    {
+      "id": 22082,
+      "name": "Icons/stretch-horizontal"
+    },
+    {
+      "id": 22084,
+      "name": "Icons/store"
+    },
+    {
+      "id": 22086,
+      "name": "Icons/sticky-note"
+    },
+    {
+      "id": 22088,
+      "name": "Icons/sticker"
+    },
+    {
+      "id": 22090,
+      "name": "Icons/stethoscope"
+    },
+    {
+      "id": 22092,
+      "name": "Icons/step-forward"
+    },
+    {
+      "id": 22094,
+      "name": "Icons/step-back"
+    },
+    {
+      "id": 22096,
+      "name": "Icons/star-off"
+    },
+    {
+      "id": 22098,
+      "name": "Icons/star-half"
+    },
+    {
+      "id": 22100,
+      "name": "Icons/star"
+    },
+    {
+      "id": 22102,
+      "name": "Icons/stamp"
+    },
+    {
+      "id": 22104,
+      "name": "Icons/squirrel"
+    },
+    {
+      "id": 22106,
+      "name": "Icons/squircle"
+    },
+    {
+      "id": 22108,
+      "name": "Icons/square-x"
+    },
+    {
+      "id": 22110,
+      "name": "Icons/square-user-round"
+    },
+    {
+      "id": 22112,
+      "name": "Icons/square-user"
+    },
+    {
+      "id": 22114,
+      "name": "Icons/square-terminal"
+    },
+    {
+      "id": 22116,
+      "name": "Icons/square-stack"
+    },
+    {
+      "id": 22118,
+      "name": "Icons/square-square"
+    },
+    {
+      "id": 22120,
+      "name": "Icons/square-split-vertical"
+    },
+    {
+      "id": 22122,
+      "name": "Icons/square-split-horizontal"
+    },
+    {
+      "id": 22124,
+      "name": "Icons/square-slash"
+    },
+    {
+      "id": 22126,
+      "name": "Icons/square-sigma"
+    },
+    {
+      "id": 22128,
+      "name": "Icons/square-scissors"
+    },
+    {
+      "id": 22130,
+      "name": "Icons/square-radical"
+    },
+    {
+      "id": 22132,
+      "name": "Icons/square-power"
+    },
+    {
+      "id": 22134,
+      "name": "Icons/square-plus"
+    },
+    {
+      "id": 22136,
+      "name": "Icons/square-play"
+    },
+    {
+      "id": 22138,
+      "name": "Icons/square-pilcrow"
+    },
+    {
+      "id": 22140,
+      "name": "Icons/square-pi"
+    },
+    {
+      "id": 22142,
+      "name": "Icons/square-percent"
+    },
+    {
+      "id": 22144,
+      "name": "Icons/square-pen"
+    },
+    {
+      "id": 22146,
+      "name": "Icons/square-parking-off"
+    },
+    {
+      "id": 22148,
+      "name": "Icons/square-parking"
+    },
+    {
+      "id": 22150,
+      "name": "Icons/square-mouse-pointer"
+    },
+    {
+      "id": 22152,
+      "name": "Icons/square-minus"
+    },
+    {
+      "id": 22154,
+      "name": "Icons/square-menu"
+    },
+    {
+      "id": 22156,
+      "name": "Icons/square-m"
+    },
+    {
+      "id": 22158,
+      "name": "Icons/square-library"
+    },
+    {
+      "id": 22160,
+      "name": "Icons/square-kanban"
+    },
+    {
+      "id": 22162,
+      "name": "Icons/square-function"
+    },
+    {
+      "id": 22164,
+      "name": "Icons/square-equal"
+    },
+    {
+      "id": 22166,
+      "name": "Icons/square-dot"
+    },
+    {
+      "id": 22168,
+      "name": "Icons/square-divide"
+    },
+    {
+      "id": 22170,
+      "name": "Icons/square-dashed-mouse-pointer"
+    },
+    {
+      "id": 22172,
+      "name": "Icons/square-dashed-kanban"
+    },
+    {
+      "id": 22174,
+      "name": "Icons/square-dashed-bottom-code"
+    },
+    {
+      "id": 22176,
+      "name": "Icons/square-dashed-bottom"
+    },
+    {
+      "id": 22178,
+      "name": "Icons/square-dashed"
+    },
+    {
+      "id": 22180,
+      "name": "Icons/square-code"
+    },
+    {
+      "id": 22182,
+      "name": "Icons/square-chevron-up"
+    },
+    {
+      "id": 22184,
+      "name": "Icons/square-chevron-right"
+    },
+    {
+      "id": 22186,
+      "name": "Icons/square-chevron-left"
+    },
+    {
+      "id": 22188,
+      "name": "Icons/square-chevron-down"
+    },
+    {
+      "id": 22190,
+      "name": "Icons/square-check-big"
+    },
+    {
+      "id": 22192,
+      "name": "Icons/square-check"
+    },
+    {
+      "id": 22194,
+      "name": "Icons/square-chart-gantt"
+    },
+    {
+      "id": 22196,
+      "name": "Icons/square-bottom-dashed-scissors"
+    },
+    {
+      "id": 22198,
+      "name": "Icons/square-asterisk"
+    },
+    {
+      "id": 22200,
+      "name": "Icons/square-arrow-up-right"
+    },
+    {
+      "id": 22202,
+      "name": "Icons/square-arrow-up-left"
+    },
+    {
+      "id": 22204,
+      "name": "Icons/square-arrow-up"
+    },
+    {
+      "id": 22206,
+      "name": "Icons/square-arrow-right"
+    },
+    {
+      "id": 22208,
+      "name": "Icons/square-arrow-out-up-right"
+    },
+    {
+      "id": 22210,
+      "name": "Icons/square-arrow-out-up-left"
+    },
+    {
+      "id": 22212,
+      "name": "Icons/square-arrow-out-down-right"
+    },
+    {
+      "id": 22214,
+      "name": "Icons/square-arrow-out-down-left"
+    },
+    {
+      "id": 22216,
+      "name": "Icons/square-arrow-left"
+    },
+    {
+      "id": 22218,
+      "name": "Icons/square-arrow-down-right"
+    },
+    {
+      "id": 22220,
+      "name": "Icons/square-arrow-down-left"
+    },
+    {
+      "id": 22222,
+      "name": "Icons/square-arrow-down"
+    },
+    {
+      "id": 22224,
+      "name": "Icons/square-activity"
+    },
+    {
+      "id": 22226,
+      "name": "Icons/square"
+    },
+    {
+      "id": 22228,
+      "name": "Icons/sprout"
+    },
+    {
+      "id": 22230,
+      "name": "Icons/spray-can"
+    },
+    {
+      "id": 22232,
+      "name": "Icons/split"
+    },
+    {
+      "id": 22234,
+      "name": "Icons/spline"
+    },
+    {
+      "id": 22236,
+      "name": "Icons/spell-check-2"
+    },
+    {
+      "id": 22238,
+      "name": "Icons/spell-check"
+    },
+    {
+      "id": 22240,
+      "name": "Icons/speech"
+    },
+    {
+      "id": 22242,
+      "name": "Icons/speaker"
+    },
+    {
+      "id": 22244,
+      "name": "Icons/sparkles"
+    },
+    {
+      "id": 22246,
+      "name": "Icons/sparkle"
+    },
+    {
+      "id": 22248,
+      "name": "Icons/spade"
+    },
+    {
+      "id": 22250,
+      "name": "Icons/space"
+    },
+    {
+      "id": 22252,
+      "name": "Icons/soup"
+    },
+    {
+      "id": 22254,
+      "name": "Icons/sofa"
+    },
+    {
+      "id": 22256,
+      "name": "Icons/snowflake"
+    },
+    {
+      "id": 22258,
+      "name": "Icons/snail"
+    },
+    {
+      "id": 22260,
+      "name": "Icons/smile-plus"
+    },
+    {
+      "id": 22262,
+      "name": "Icons/smile"
+    },
+    {
+      "id": 22264,
+      "name": "Icons/smartphone-nfc"
+    },
+    {
+      "id": 22266,
+      "name": "Icons/smartphone-charging"
+    },
+    {
+      "id": 22268,
+      "name": "Icons/smartphone"
+    },
+    {
+      "id": 22270,
+      "name": "Icons/sliders-vertical"
+    },
+    {
+      "id": 22272,
+      "name": "Icons/sliders-horizontal"
+    },
+    {
+      "id": 22274,
+      "name": "Icons/slice"
+    },
+    {
+      "id": 22276,
+      "name": "Icons/slash"
+    },
+    {
+      "id": 22278,
+      "name": "Icons/slack"
+    },
+    {
+      "id": 22280,
+      "name": "Icons/skull"
+    },
+    {
+      "id": 22282,
+      "name": "Icons/skip-forward"
+    },
+    {
+      "id": 22284,
+      "name": "Icons/skip-back"
+    },
+    {
+      "id": 22286,
+      "name": "Icons/siren"
+    },
+    {
+      "id": 22288,
+      "name": "Icons/signpost-big"
+    },
+    {
+      "id": 22290,
+      "name": "Icons/signpost"
+    },
+    {
+      "id": 22292,
+      "name": "Icons/signature"
+    },
+    {
+      "id": 22294,
+      "name": "Icons/signal-zero"
+    },
+    {
+      "id": 22296,
+      "name": "Icons/signal-medium"
+    },
+    {
+      "id": 22298,
+      "name": "Icons/signal-low"
+    },
+    {
+      "id": 22300,
+      "name": "Icons/signal-high"
+    },
+    {
+      "id": 22302,
+      "name": "Icons/signal"
+    },
+    {
+      "id": 22304,
+      "name": "Icons/sigma"
+    },
+    {
+      "id": 22306,
+      "name": "Icons/shuffle"
+    },
+    {
+      "id": 22308,
+      "name": "Icons/shrub"
+    },
+    {
+      "id": 22310,
+      "name": "Icons/shrink"
+    },
+    {
+      "id": 22312,
+      "name": "Icons/shower-head"
+    },
+    {
+      "id": 22314,
+      "name": "Icons/shovel"
+    },
+    {
+      "id": 22316,
+      "name": "Icons/shopping-cart"
+    },
+    {
+      "id": 22318,
+      "name": "Icons/shopping-basket"
+    },
+    {
+      "id": 22320,
+      "name": "Icons/shopping-bag"
+    },
+    {
+      "id": 22322,
+      "name": "Icons/shirt"
+    },
+    {
+      "id": 22324,
+      "name": "Icons/ship-wheel"
+    },
+    {
+      "id": 22326,
+      "name": "Icons/ship"
+    },
+    {
+      "id": 22328,
+      "name": "Icons/shield-x"
+    },
+    {
+      "id": 22330,
+      "name": "Icons/shield-question"
+    },
+    {
+      "id": 22332,
+      "name": "Icons/shield-plus"
+    },
+    {
+      "id": 22334,
+      "name": "Icons/shield-off"
+    },
+    {
+      "id": 22336,
+      "name": "Icons/shield-minus"
+    },
+    {
+      "id": 22338,
+      "name": "Icons/shield-half"
+    },
+    {
+      "id": 22340,
+      "name": "Icons/shield-ellipsis"
+    },
+    {
+      "id": 22342,
+      "name": "Icons/shield-check"
+    },
+    {
+      "id": 22344,
+      "name": "Icons/shield-ban"
+    },
+    {
+      "id": 22346,
+      "name": "Icons/shield-alert"
+    },
+    {
+      "id": 22348,
+      "name": "Icons/shield"
+    },
+    {
+      "id": 22350,
+      "name": "Icons/shell"
+    },
+    {
+      "id": 22352,
+      "name": "Icons/sheet"
+    },
+    {
+      "id": 22354,
+      "name": "Icons/share-2"
+    },
+    {
+      "id": 22356,
+      "name": "Icons/share"
+    },
+    {
+      "id": 22358,
+      "name": "Icons/shapes"
+    },
+    {
+      "id": 22360,
+      "name": "Icons/settings-2"
+    },
+    {
+      "id": 22362,
+      "name": "Icons/settings"
+    },
+    {
+      "id": 22364,
+      "name": "Icons/server-off"
+    },
+    {
+      "id": 22366,
+      "name": "Icons/server-crash"
+    },
+    {
+      "id": 22368,
+      "name": "Icons/server-cog"
+    },
+    {
+      "id": 22370,
+      "name": "Icons/server"
+    },
+    {
+      "id": 22372,
+      "name": "Icons/separator-vertical"
+    },
+    {
+      "id": 22374,
+      "name": "Icons/separator-horizontal"
+    },
+    {
+      "id": 22376,
+      "name": "Icons/send-to-back"
+    },
+    {
+      "id": 22378,
+      "name": "Icons/send-horizontal"
+    },
+    {
+      "id": 22380,
+      "name": "Icons/send"
+    },
+    {
+      "id": 22382,
+      "name": "Icons/section"
+    },
+    {
+      "id": 22384,
+      "name": "Icons/search-x"
+    },
+    {
+      "id": 22386,
+      "name": "Icons/search-slash"
+    },
+    {
+      "id": 22388,
+      "name": "Icons/search-code"
+    },
+    {
+      "id": 22390,
+      "name": "Icons/search-check"
+    },
+    {
+      "id": 22392,
+      "name": "Icons/search"
+    },
+    {
+      "id": 22394,
+      "name": "Icons/scroll-text"
+    },
+    {
+      "id": 22396,
+      "name": "Icons/scroll"
+    },
+    {
+      "id": 22398,
+      "name": "Icons/screen-share-off"
+    },
+    {
+      "id": 22400,
+      "name": "Icons/screen-share"
+    },
+    {
+      "id": 22402,
+      "name": "Icons/scissors-line-dashed"
+    },
+    {
+      "id": 22404,
+      "name": "Icons/scissors"
+    },
+    {
+      "id": 22406,
+      "name": "Icons/school"
+    },
+    {
+      "id": 22408,
+      "name": "Icons/scan-text"
+    },
+    {
+      "id": 22410,
+      "name": "Icons/scan-search"
+    },
+    {
+      "id": 22412,
+      "name": "Icons/scan-qr-code"
+    },
+    {
+      "id": 22414,
+      "name": "Icons/scan-line"
+    },
+    {
+      "id": 22416,
+      "name": "Icons/scan-face"
+    },
+    {
+      "id": 22418,
+      "name": "Icons/scan-eye"
+    },
+    {
+      "id": 22420,
+      "name": "Icons/scan-barcode"
+    },
+    {
+      "id": 22422,
+      "name": "Icons/scan"
+    },
+    {
+      "id": 22424,
+      "name": "Icons/scaling"
+    },
+    {
+      "id": 22426,
+      "name": "Icons/scale-3d"
+    },
+    {
+      "id": 22428,
+      "name": "Icons/scale"
+    },
+    {
+      "id": 22430,
+      "name": "Icons/save-off"
+    },
+    {
+      "id": 22432,
+      "name": "Icons/save-all"
+    },
+    {
+      "id": 22434,
+      "name": "Icons/save"
+    },
+    {
+      "id": 22436,
+      "name": "Icons/satellite-dish"
+    },
+    {
+      "id": 22438,
+      "name": "Icons/satellite"
+    },
+    {
+      "id": 22440,
+      "name": "Icons/sandwich"
+    },
+    {
+      "id": 22442,
+      "name": "Icons/salad"
+    },
+    {
+      "id": 22444,
+      "name": "Icons/sailboat"
+    },
+    {
+      "id": 22446,
+      "name": "Icons/russian-ruble"
+    },
+    {
+      "id": 22448,
+      "name": "Icons/ruler"
+    },
+    {
+      "id": 22450,
+      "name": "Icons/rss"
+    },
+    {
+      "id": 22452,
+      "name": "Icons/rows-4"
+    },
+    {
+      "id": 22454,
+      "name": "Icons/rows-3"
+    },
+    {
+      "id": 22456,
+      "name": "Icons/rows-2"
+    },
+    {
+      "id": 22458,
+      "name": "Icons/router"
+    },
+    {
+      "id": 22460,
+      "name": "Icons/route-off"
+    },
+    {
+      "id": 22462,
+      "name": "Icons/route"
+    },
+    {
+      "id": 22464,
+      "name": "Icons/rotate-cw-square"
+    },
+    {
+      "id": 22466,
+      "name": "Icons/rotate-cw"
+    },
+    {
+      "id": 22468,
+      "name": "Icons/rotate-ccw-square"
+    },
+    {
+      "id": 22470,
+      "name": "Icons/rotate-ccw"
+    },
+    {
+      "id": 22472,
+      "name": "Icons/rotate-3d"
+    },
+    {
+      "id": 22474,
+      "name": "Icons/roller-coaster"
+    },
+    {
+      "id": 22476,
+      "name": "Icons/rocking-chair"
+    },
+    {
+      "id": 22478,
+      "name": "Icons/rocket"
+    },
+    {
+      "id": 22480,
+      "name": "Icons/ribbon"
+    },
+    {
+      "id": 22482,
+      "name": "Icons/rewind"
+    },
+    {
+      "id": 22484,
+      "name": "Icons/reply-all"
+    },
+    {
+      "id": 22486,
+      "name": "Icons/reply"
+    },
+    {
+      "id": 22488,
+      "name": "Icons/replace-all"
+    },
+    {
+      "id": 22490,
+      "name": "Icons/replace"
+    },
+    {
+      "id": 22492,
+      "name": "Icons/repeat-2"
+    },
+    {
+      "id": 22494,
+      "name": "Icons/repeat-1"
+    },
+    {
+      "id": 22496,
+      "name": "Icons/repeat"
+    },
+    {
+      "id": 22498,
+      "name": "Icons/remove-formatting"
+    },
+    {
+      "id": 22500,
+      "name": "Icons/regex"
+    },
+    {
+      "id": 22502,
+      "name": "Icons/refrigerator"
+    },
+    {
+      "id": 22504,
+      "name": "Icons/refresh-cw-off"
+    },
+    {
+      "id": 22506,
+      "name": "Icons/refresh-cw"
+    },
+    {
+      "id": 22508,
+      "name": "Icons/refresh-ccw-dot"
+    },
+    {
+      "id": 22510,
+      "name": "Icons/refresh-ccw"
+    },
+    {
+      "id": 22512,
+      "name": "Icons/redo-dot"
+    },
+    {
+      "id": 22514,
+      "name": "Icons/redo-2"
+    },
+    {
+      "id": 22516,
+      "name": "Icons/redo"
+    },
+    {
+      "id": 22518,
+      "name": "Icons/recycle"
+    },
+    {
+      "id": 22520,
+      "name": "Icons/rectangle-vertical"
+    },
+    {
+      "id": 22522,
+      "name": "Icons/rectangle-horizontal"
+    },
+    {
+      "id": 22524,
+      "name": "Icons/rectangle-ellipsis"
+    },
+    {
+      "id": 22526,
+      "name": "Icons/receipt-text"
+    },
+    {
+      "id": 22528,
+      "name": "Icons/receipt-swiss-franc"
+    },
+    {
+      "id": 22530,
+      "name": "Icons/receipt-russian-ruble"
+    },
+    {
+      "id": 22532,
+      "name": "Icons/receipt-pound-sterling"
+    },
+    {
+      "id": 22534,
+      "name": "Icons/receipt-japanese-yen"
+    },
+    {
+      "id": 22536,
+      "name": "Icons/receipt-indian-rupee"
+    },
+    {
+      "id": 22538,
+      "name": "Icons/receipt-euro"
+    },
+    {
+      "id": 22540,
+      "name": "Icons/receipt-cent"
+    },
+    {
+      "id": 22542,
+      "name": "Icons/receipt"
+    },
+    {
+      "id": 22544,
+      "name": "Icons/ratio"
+    },
+    {
+      "id": 22546,
+      "name": "Icons/rat"
+    },
+    {
+      "id": 22548,
+      "name": "Icons/rainbow"
+    },
+    {
+      "id": 22550,
+      "name": "Icons/rail-symbol"
+    },
+    {
+      "id": 22552,
+      "name": "Icons/radius"
+    },
+    {
+      "id": 22554,
+      "name": "Icons/radio-tower"
+    },
+    {
+      "id": 22556,
+      "name": "Icons/radio-receiver"
+    },
+    {
+      "id": 22558,
+      "name": "Icons/radio"
+    },
+    {
+      "id": 22560,
+      "name": "Icons/radical"
+    },
+    {
+      "id": 22562,
+      "name": "Icons/radiation"
+    },
+    {
+      "id": 22564,
+      "name": "Icons/radar"
+    },
+    {
+      "id": 22566,
+      "name": "Icons/rabbit"
+    },
+    {
+      "id": 22568,
+      "name": "Icons/quote"
+    },
+    {
+      "id": 22570,
+      "name": "Icons/qr-code"
+    },
+    {
+      "id": 22572,
+      "name": "Icons/pyramid"
+    },
+    {
+      "id": 22574,
+      "name": "Icons/puzzle"
+    },
+    {
+      "id": 22576,
+      "name": "Icons/proportions"
+    },
+    {
+      "id": 22578,
+      "name": "Icons/projector"
+    },
+    {
+      "id": 22580,
+      "name": "Icons/printer-check"
+    },
+    {
+      "id": 22582,
+      "name": "Icons/printer"
+    },
+    {
+      "id": 22584,
+      "name": "Icons/presentation"
+    },
+    {
+      "id": 22586,
+      "name": "Icons/power-off"
+    },
+    {
+      "id": 22588,
+      "name": "Icons/power"
+    },
+    {
+      "id": 22590,
+      "name": "Icons/pound-sterling"
+    },
+    {
+      "id": 22592,
+      "name": "Icons/popsicle"
+    },
+    {
+      "id": 22594,
+      "name": "Icons/popcorn"
+    },
+    {
+      "id": 22596,
+      "name": "Icons/pointer-off"
+    },
+    {
+      "id": 22598,
+      "name": "Icons/pointer"
+    },
+    {
+      "id": 22600,
+      "name": "Icons/podcast"
+    },
+    {
+      "id": 22602,
+      "name": "Icons/pocket-knife"
+    },
+    {
+      "id": 22604,
+      "name": "Icons/pocket"
+    },
+    {
+      "id": 22606,
+      "name": "Icons/plus"
+    },
+    {
+      "id": 22608,
+      "name": "Icons/plug-zap"
+    },
+    {
+      "id": 22610,
+      "name": "Icons/plug-2"
+    },
+    {
+      "id": 22612,
+      "name": "Icons/plug"
+    },
+    {
+      "id": 22614,
+      "name": "Icons/play"
+    },
+    {
+      "id": 22616,
+      "name": "Icons/plane-takeoff"
+    },
+    {
+      "id": 22618,
+      "name": "Icons/plane-landing"
+    },
+    {
+      "id": 22620,
+      "name": "Icons/plane"
+    },
+    {
+      "id": 22622,
+      "name": "Icons/pizza"
+    },
+    {
+      "id": 22624,
+      "name": "Icons/pipette"
+    },
+    {
+      "id": 22626,
+      "name": "Icons/pin-off"
+    },
+    {
+      "id": 22628,
+      "name": "Icons/pin"
+    },
+    {
+      "id": 22630,
+      "name": "Icons/pill-bottle"
+    },
+    {
+      "id": 22632,
+      "name": "Icons/pill"
+    },
+    {
+      "id": 22634,
+      "name": "Icons/pilcrow-right"
+    },
+    {
+      "id": 22636,
+      "name": "Icons/pilcrow-left"
+    },
+    {
+      "id": 22638,
+      "name": "Icons/pilcrow"
+    },
+    {
+      "id": 22640,
+      "name": "Icons/piggy-bank"
+    },
+    {
+      "id": 22642,
+      "name": "Icons/picture-in-picture-2"
+    },
+    {
+      "id": 22644,
+      "name": "Icons/picture-in-picture"
+    },
+    {
+      "id": 22646,
+      "name": "Icons/pickaxe"
+    },
+    {
+      "id": 22648,
+      "name": "Icons/piano"
+    },
+    {
+      "id": 22650,
+      "name": "Icons/pi"
+    },
+    {
+      "id": 22652,
+      "name": "Icons/phone-outgoing"
+    },
+    {
+      "id": 22654,
+      "name": "Icons/phone-off"
+    },
+    {
+      "id": 22656,
+      "name": "Icons/phone-missed"
+    },
+    {
+      "id": 22658,
+      "name": "Icons/phone-incoming"
+    },
+    {
+      "id": 22660,
+      "name": "Icons/phone-forwarded"
+    },
+    {
+      "id": 22662,
+      "name": "Icons/phone-call"
+    },
+    {
+      "id": 22664,
+      "name": "Icons/phone"
+    },
+    {
+      "id": 22666,
+      "name": "Icons/philippine-peso"
+    },
+    {
+      "id": 22668,
+      "name": "Icons/person-standing"
+    },
+    {
+      "id": 22670,
+      "name": "Icons/percent"
+    },
+    {
+      "id": 22672,
+      "name": "Icons/pentagon"
+    },
+    {
+      "id": 22674,
+      "name": "Icons/pencil-ruler"
+    },
+    {
+      "id": 22676,
+      "name": "Icons/pencil-off"
+    },
+    {
+      "id": 22678,
+      "name": "Icons/pencil-line"
+    },
+    {
+      "id": 22680,
+      "name": "Icons/pencil"
+    },
+    {
+      "id": 22682,
+      "name": "Icons/pen-tool"
+    },
+    {
+      "id": 22684,
+      "name": "Icons/pen-off"
+    },
+    {
+      "id": 22686,
+      "name": "Icons/pen-line"
+    },
+    {
+      "id": 22688,
+      "name": "Icons/pen"
+    },
+    {
+      "id": 22690,
+      "name": "Icons/pc-case"
+    },
+    {
+      "id": 22692,
+      "name": "Icons/paw-print"
+    },
+    {
+      "id": 22694,
+      "name": "Icons/pause"
+    },
+    {
+      "id": 22696,
+      "name": "Icons/party-popper"
+    },
+    {
+      "id": 22698,
+      "name": "Icons/parking-meter"
+    },
+    {
+      "id": 22700,
+      "name": "Icons/parentheses"
+    },
+    {
+      "id": 22702,
+      "name": "Icons/paperclip"
+    },
+    {
+      "id": 22704,
+      "name": "Icons/panels-top-left"
+    },
+    {
+      "id": 22706,
+      "name": "Icons/panels-right-bottom"
+    },
+    {
+      "id": 22708,
+      "name": "Icons/panels-left-bottom"
+    },
+    {
+      "id": 22710,
+      "name": "Icons/panel-top-open"
+    },
+    {
+      "id": 22712,
+      "name": "Icons/panel-top-dashed"
+    },
+    {
+      "id": 22714,
+      "name": "Icons/panel-top-close"
+    },
+    {
+      "id": 22716,
+      "name": "Icons/panel-top"
+    },
+    {
+      "id": 22718,
+      "name": "Icons/panel-right-open"
+    },
+    {
+      "id": 22720,
+      "name": "Icons/panel-right-dashed"
+    },
+    {
+      "id": 22722,
+      "name": "Icons/panel-right-close"
+    },
+    {
+      "id": 22724,
+      "name": "Icons/panel-right"
+    },
+    {
+      "id": 22726,
+      "name": "Icons/panel-left-open"
+    },
+    {
+      "id": 22728,
+      "name": "Icons/panel-left-dashed"
+    },
+    {
+      "id": 22730,
+      "name": "Icons/panel-left-close"
+    },
+    {
+      "id": 22732,
+      "name": "Icons/panel-left"
+    },
+    {
+      "id": 22734,
+      "name": "Icons/panel-bottom-open"
+    },
+    {
+      "id": 22736,
+      "name": "Icons/panel-bottom-dashed"
+    },
+    {
+      "id": 22738,
+      "name": "Icons/panel-bottom-close"
+    },
+    {
+      "id": 22740,
+      "name": "Icons/panel-bottom"
+    },
+    {
+      "id": 22742,
+      "name": "Icons/palette"
+    },
+    {
+      "id": 22744,
+      "name": "Icons/paintbrush-vertical"
+    },
+    {
+      "id": 22746,
+      "name": "Icons/paintbrush"
+    },
+    {
+      "id": 22748,
+      "name": "Icons/paint-roller"
+    },
+    {
+      "id": 22750,
+      "name": "Icons/paint-bucket"
+    },
+    {
+      "id": 22752,
+      "name": "Icons/package-x"
+    },
+    {
+      "id": 22754,
+      "name": "Icons/package-search"
+    },
+    {
+      "id": 22756,
+      "name": "Icons/package-plus"
+    },
+    {
+      "id": 22758,
+      "name": "Icons/package-open"
+    },
+    {
+      "id": 22760,
+      "name": "Icons/package-minus"
+    },
+    {
+      "id": 22762,
+      "name": "Icons/package-check"
+    },
+    {
+      "id": 22764,
+      "name": "Icons/package-2"
+    },
+    {
+      "id": 22766,
+      "name": "Icons/package"
+    },
+    {
+      "id": 22768,
+      "name": "Icons/origami"
+    },
+    {
+      "id": 22770,
+      "name": "Icons/orbit"
+    },
+    {
+      "id": 22772,
+      "name": "Icons/option"
+    },
+    {
+      "id": 22774,
+      "name": "Icons/omega"
+    },
+    {
+      "id": 22776,
+      "name": "Icons/octagon-x"
+    },
+    {
+      "id": 22778,
+      "name": "Icons/octagon-pause"
+    },
+    {
+      "id": 22780,
+      "name": "Icons/octagon-minus"
+    },
+    {
+      "id": 22782,
+      "name": "Icons/octagon-alert"
+    },
+    {
+      "id": 22784,
+      "name": "Icons/octagon"
+    },
+    {
+      "id": 22786,
+      "name": "Icons/nut-off"
+    },
+    {
+      "id": 22788,
+      "name": "Icons/nut"
+    },
+    {
+      "id": 22790,
+      "name": "Icons/notepad-text-dashed"
+    },
+    {
+      "id": 22792,
+      "name": "Icons/notepad-text"
+    },
+    {
+      "id": 22794,
+      "name": "Icons/notebook-text"
+    },
+    {
+      "id": 22796,
+      "name": "Icons/notebook-tabs"
+    },
+    {
+      "id": 22798,
+      "name": "Icons/notebook-pen"
+    },
+    {
+      "id": 22800,
+      "name": "Icons/notebook"
+    },
+    {
+      "id": 22802,
+      "name": "Icons/nfc"
+    },
+    {
+      "id": 22804,
+      "name": "Icons/newspaper"
+    },
+    {
+      "id": 22806,
+      "name": "Icons/network"
+    },
+    {
+      "id": 22808,
+      "name": "Icons/navigation-off"
+    },
+    {
+      "id": 22810,
+      "name": "Icons/navigation-2-off"
+    },
+    {
+      "id": 22812,
+      "name": "Icons/navigation-2"
+    },
+    {
+      "id": 22814,
+      "name": "Icons/navigation"
+    },
+    {
+      "id": 22816,
+      "name": "Icons/music-4"
+    },
+    {
+      "id": 22818,
+      "name": "Icons/music-3"
+    },
+    {
+      "id": 22820,
+      "name": "Icons/music-2"
+    },
+    {
+      "id": 22822,
+      "name": "Icons/music"
+    },
+    {
+      "id": 22824,
+      "name": "Icons/move-vertical"
+    },
+    {
+      "id": 22826,
+      "name": "Icons/move-up-right"
+    },
+    {
+      "id": 22828,
+      "name": "Icons/move-up-left"
+    },
+    {
+      "id": 22830,
+      "name": "Icons/move-up"
+    },
+    {
+      "id": 22832,
+      "name": "Icons/move-right"
+    },
+    {
+      "id": 22834,
+      "name": "Icons/move-left"
+    },
+    {
+      "id": 22836,
+      "name": "Icons/move-horizontal"
+    },
+    {
+      "id": 22838,
+      "name": "Icons/move-down-right"
+    },
+    {
+      "id": 22840,
+      "name": "Icons/move-down-left"
+    },
+    {
+      "id": 22842,
+      "name": "Icons/move-down"
+    },
+    {
+      "id": 22844,
+      "name": "Icons/move-diagonal-2"
+    },
+    {
+      "id": 22846,
+      "name": "Icons/move-diagonal"
+    },
+    {
+      "id": 22848,
+      "name": "Icons/move-3d"
+    },
+    {
+      "id": 22850,
+      "name": "Icons/move"
+    },
+    {
+      "id": 22852,
+      "name": "Icons/mouse-pointer-click"
+    },
+    {
+      "id": 22854,
+      "name": "Icons/mouse-pointer-ban"
+    },
+    {
+      "id": 22856,
+      "name": "Icons/mouse-pointer-2"
+    },
+    {
+      "id": 22858,
+      "name": "Icons/mouse-pointer"
+    },
+    {
+      "id": 22860,
+      "name": "Icons/mouse-off"
+    },
+    {
+      "id": 22862,
+      "name": "Icons/mouse"
+    },
+    {
+      "id": 22864,
+      "name": "Icons/mountain-snow"
+    },
+    {
+      "id": 22866,
+      "name": "Icons/mountain"
+    },
+    {
+      "id": 22868,
+      "name": "Icons/moon-star"
+    },
+    {
+      "id": 22870,
+      "name": "Icons/moon"
+    },
+    {
+      "id": 22872,
+      "name": "Icons/monitor-x"
+    },
+    {
+      "id": 22874,
+      "name": "Icons/monitor-up"
+    },
+    {
+      "id": 22876,
+      "name": "Icons/monitor-stop"
+    },
+    {
+      "id": 22878,
+      "name": "Icons/monitor-speaker"
+    },
+    {
+      "id": 22880,
+      "name": "Icons/monitor-smartphone"
+    },
+    {
+      "id": 22882,
+      "name": "Icons/monitor-play"
+    },
+    {
+      "id": 22884,
+      "name": "Icons/monitor-pause"
+    },
+    {
+      "id": 22886,
+      "name": "Icons/monitor-off"
+    },
+    {
+      "id": 22888,
+      "name": "Icons/monitor-down"
+    },
+    {
+      "id": 22890,
+      "name": "Icons/monitor-dot"
+    },
+    {
+      "id": 22892,
+      "name": "Icons/monitor-cog"
+    },
+    {
+      "id": 22894,
+      "name": "Icons/monitor-check"
+    },
+    {
+      "id": 22896,
+      "name": "Icons/monitor"
+    },
+    {
+      "id": 22898,
+      "name": "Icons/minus"
+    },
+    {
+      "id": 22900,
+      "name": "Icons/minimize-2"
+    },
+    {
+      "id": 22902,
+      "name": "Icons/minimize"
+    },
+    {
+      "id": 22904,
+      "name": "Icons/milk-off"
+    },
+    {
+      "id": 22906,
+      "name": "Icons/milk"
+    },
+    {
+      "id": 22908,
+      "name": "Icons/milestone"
+    },
+    {
+      "id": 22910,
+      "name": "Icons/microwave"
+    },
+    {
+      "id": 22912,
+      "name": "Icons/microscope"
+    },
+    {
+      "id": 22914,
+      "name": "Icons/microchip"
+    },
+    {
+      "id": 22916,
+      "name": "Icons/mic-vocal"
+    },
+    {
+      "id": 22918,
+      "name": "Icons/mic-off"
+    },
+    {
+      "id": 22920,
+      "name": "Icons/mic"
+    },
+    {
+      "id": 22922,
+      "name": "Icons/messages-square"
+    },
+    {
+      "id": 22924,
+      "name": "Icons/message-square-x"
+    },
+    {
+      "id": 22926,
+      "name": "Icons/message-square-warning"
+    },
+    {
+      "id": 22928,
+      "name": "Icons/message-square-text"
+    },
+    {
+      "id": 22930,
+      "name": "Icons/message-square-share"
+    },
+    {
+      "id": 22932,
+      "name": "Icons/message-square-reply"
+    },
+    {
+      "id": 22934,
+      "name": "Icons/message-square-quote"
+    },
+    {
+      "id": 22936,
+      "name": "Icons/message-square-plus"
+    },
+    {
+      "id": 22938,
+      "name": "Icons/message-square-off"
+    },
+    {
+      "id": 22940,
+      "name": "Icons/message-square-more"
+    },
+    {
+      "id": 22942,
+      "name": "Icons/message-square-lock"
+    },
+    {
+      "id": 22944,
+      "name": "Icons/message-square-heart"
+    },
+    {
+      "id": 22946,
+      "name": "Icons/message-square-dot"
+    },
+    {
+      "id": 22948,
+      "name": "Icons/message-square-diff"
+    },
+    {
+      "id": 22950,
+      "name": "Icons/message-square-dashed"
+    },
+    {
+      "id": 22952,
+      "name": "Icons/message-square-code"
+    },
+    {
+      "id": 22954,
+      "name": "Icons/message-square"
+    },
+    {
+      "id": 22956,
+      "name": "Icons/message-circle-x"
+    },
+    {
+      "id": 22958,
+      "name": "Icons/message-circle-warning"
+    },
+    {
+      "id": 22960,
+      "name": "Icons/message-circle-reply"
+    },
+    {
+      "id": 22962,
+      "name": "Icons/message-circle-question"
+    },
+    {
+      "id": 22964,
+      "name": "Icons/message-circle-plus"
+    },
+    {
+      "id": 22966,
+      "name": "Icons/message-circle-off"
+    },
+    {
+      "id": 22968,
+      "name": "Icons/message-circle-more"
+    },
+    {
+      "id": 22970,
+      "name": "Icons/message-circle-heart"
+    },
+    {
+      "id": 22972,
+      "name": "Icons/message-circle-dashed"
+    },
+    {
+      "id": 22974,
+      "name": "Icons/message-circle-code"
+    },
+    {
+      "id": 22976,
+      "name": "Icons/message-circle"
+    },
+    {
+      "id": 22978,
+      "name": "Icons/merge"
+    },
+    {
+      "id": 22980,
+      "name": "Icons/menu"
+    },
+    {
+      "id": 22982,
+      "name": "Icons/memory-stick"
+    },
+    {
+      "id": 22984,
+      "name": "Icons/meh"
+    },
+    {
+      "id": 22986,
+      "name": "Icons/megaphone-off"
+    },
+    {
+      "id": 22988,
+      "name": "Icons/megaphone"
+    },
+    {
+      "id": 22990,
+      "name": "Icons/medal"
+    },
+    {
+      "id": 22992,
+      "name": "Icons/maximize-2"
+    },
+    {
+      "id": 22994,
+      "name": "Icons/maximize"
+    },
+    {
+      "id": 22996,
+      "name": "Icons/martini"
+    },
+    {
+      "id": 22998,
+      "name": "Icons/map-pinned"
+    },
+    {
+      "id": 23000,
+      "name": "Icons/map-pin-x-inside"
+    },
+    {
+      "id": 23002,
+      "name": "Icons/map-pin-x"
+    },
+    {
+      "id": 23004,
+      "name": "Icons/map-pin-plus-inside"
+    },
+    {
+      "id": 23006,
+      "name": "Icons/map-pin-plus"
+    },
+    {
+      "id": 23008,
+      "name": "Icons/map-pin-off"
+    },
+    {
+      "id": 23010,
+      "name": "Icons/map-pin-minus-inside"
+    },
+    {
+      "id": 23012,
+      "name": "Icons/map-pin-minus"
+    },
+    {
+      "id": 23014,
+      "name": "Icons/map-pin-house"
+    },
+    {
+      "id": 23016,
+      "name": "Icons/map-pin-check-inside"
+    },
+    {
+      "id": 23018,
+      "name": "Icons/map-pin-check"
+    },
+    {
+      "id": 23020,
+      "name": "Icons/map-pin"
+    },
+    {
+      "id": 23022,
+      "name": "Icons/map"
+    },
+    {
+      "id": 23024,
+      "name": "Icons/mails"
+    },
+    {
+      "id": 23026,
+      "name": "Icons/mailbox"
+    },
+    {
+      "id": 23028,
+      "name": "Icons/mail-x"
+    },
+    {
+      "id": 23030,
+      "name": "Icons/mail-warning"
+    },
+    {
+      "id": 23032,
+      "name": "Icons/mail-search"
+    },
+    {
+      "id": 23034,
+      "name": "Icons/mail-question"
+    },
+    {
+      "id": 23036,
+      "name": "Icons/mail-plus"
+    },
+    {
+      "id": 23038,
+      "name": "Icons/mail-open"
+    },
+    {
+      "id": 23040,
+      "name": "Icons/mail-minus"
+    },
+    {
+      "id": 23042,
+      "name": "Icons/mail-check"
+    },
+    {
+      "id": 23044,
+      "name": "Icons/mail"
+    },
+    {
+      "id": 23046,
+      "name": "Icons/magnet"
+    },
+    {
+      "id": 23048,
+      "name": "Icons/luggage"
+    },
+    {
+      "id": 23050,
+      "name": "Icons/lollipop"
+    },
+    {
+      "id": 23052,
+      "name": "Icons/logs"
+    },
+    {
+      "id": 23054,
+      "name": "Icons/log-out"
+    },
+    {
+      "id": 23056,
+      "name": "Icons/log-in"
+    },
+    {
+      "id": 23058,
+      "name": "Icons/lock-open"
+    },
+    {
+      "id": 23060,
+      "name": "Icons/lock-keyhole-open"
+    },
+    {
+      "id": 23062,
+      "name": "Icons/lock-keyhole"
+    },
+    {
+      "id": 23064,
+      "name": "Icons/lock"
+    },
+    {
+      "id": 23066,
+      "name": "Icons/locate-off"
+    },
+    {
+      "id": 23068,
+      "name": "Icons/locate-fixed"
+    },
+    {
+      "id": 23070,
+      "name": "Icons/locate"
+    },
+    {
+      "id": 23072,
+      "name": "Icons/loader-pinwheel"
+    },
+    {
+      "id": 23074,
+      "name": "Icons/loader-circle"
+    },
+    {
+      "id": 23076,
+      "name": "Icons/loader"
+    },
+    {
+      "id": 23078,
+      "name": "Icons/list-x"
+    },
+    {
+      "id": 23080,
+      "name": "Icons/list-video"
+    },
+    {
+      "id": 23082,
+      "name": "Icons/list-tree"
+    },
+    {
+      "id": 23084,
+      "name": "Icons/list-todo"
+    },
+    {
+      "id": 23086,
+      "name": "Icons/list-start"
+    },
+    {
+      "id": 23088,
+      "name": "Icons/list-restart"
+    },
+    {
+      "id": 23090,
+      "name": "Icons/list-plus"
+    },
+    {
+      "id": 23092,
+      "name": "Icons/list-ordered"
+    },
+    {
+      "id": 23094,
+      "name": "Icons/list-music"
+    },
+    {
+      "id": 23096,
+      "name": "Icons/list-minus"
+    },
+    {
+      "id": 23098,
+      "name": "Icons/list-filter"
+    },
+    {
+      "id": 23100,
+      "name": "Icons/list-end"
+    },
+    {
+      "id": 23102,
+      "name": "Icons/list-collapse"
+    },
+    {
+      "id": 23104,
+      "name": "Icons/list-checks"
+    },
+    {
+      "id": 23106,
+      "name": "Icons/list-check"
+    },
+    {
+      "id": 23108,
+      "name": "Icons/list"
+    },
+    {
+      "id": 23110,
+      "name": "Icons/linkedin"
+    },
+    {
+      "id": 23112,
+      "name": "Icons/link-2-off"
+    },
+    {
+      "id": 23114,
+      "name": "Icons/link-2"
+    },
+    {
+      "id": 23116,
+      "name": "Icons/link"
+    },
+    {
+      "id": 23118,
+      "name": "Icons/lightbulb-off"
+    },
+    {
+      "id": 23120,
+      "name": "Icons/lightbulb"
+    },
+    {
+      "id": 23122,
+      "name": "Icons/ligature"
+    },
+    {
+      "id": 23124,
+      "name": "Icons/life-buoy"
+    },
+    {
+      "id": 23126,
+      "name": "Icons/library-big"
+    },
+    {
+      "id": 23128,
+      "name": "Icons/library"
+    },
+    {
+      "id": 23130,
+      "name": "Icons/letter-text"
+    },
+    {
+      "id": 23132,
+      "name": "Icons/lectern"
+    },
+    {
+      "id": 23134,
+      "name": "Icons/leafy-green"
+    },
+    {
+      "id": 23136,
+      "name": "Icons/leaf"
+    },
+    {
+      "id": 23138,
+      "name": "Icons/layout-template"
+    },
+    {
+      "id": 23140,
+      "name": "Icons/layout-panel-top"
+    },
+    {
+      "id": 23142,
+      "name": "Icons/layout-panel-left"
+    },
+    {
+      "id": 23144,
+      "name": "Icons/layout-list"
+    },
+    {
+      "id": 23146,
+      "name": "Icons/layout-grid"
+    },
+    {
+      "id": 23148,
+      "name": "Icons/layout-dashboard"
+    },
+    {
+      "id": 23150,
+      "name": "Icons/layers-3"
+    },
+    {
+      "id": 23152,
+      "name": "Icons/layers-2"
+    },
+    {
+      "id": 23154,
+      "name": "Icons/layers"
+    },
+    {
+      "id": 23156,
+      "name": "Icons/laugh"
+    },
+    {
+      "id": 23158,
+      "name": "Icons/lasso-select"
+    },
+    {
+      "id": 23160,
+      "name": "Icons/lasso"
+    },
+    {
+      "id": 23162,
+      "name": "Icons/laptop-minimal"
+    },
+    {
+      "id": 23164,
+      "name": "Icons/laptop"
+    },
+    {
+      "id": 23166,
+      "name": "Icons/languages"
+    },
+    {
+      "id": 23168,
+      "name": "Icons/landmark"
+    },
+    {
+      "id": 23170,
+      "name": "Icons/land-plot"
+    },
+    {
+      "id": 23172,
+      "name": "Icons/lamp-wall-up"
+    },
+    {
+      "id": 23174,
+      "name": "Icons/lamp-wall-down"
+    },
+    {
+      "id": 23176,
+      "name": "Icons/lamp-floor"
+    },
+    {
+      "id": 23178,
+      "name": "Icons/lamp-desk"
+    },
+    {
+      "id": 23180,
+      "name": "Icons/lamp-ceiling"
+    },
+    {
+      "id": 23182,
+      "name": "Icons/lamp"
+    },
+    {
+      "id": 23184,
+      "name": "Icons/keyboard-off"
+    },
+    {
+      "id": 23186,
+      "name": "Icons/keyboard-music"
+    },
+    {
+      "id": 23188,
+      "name": "Icons/keyboard"
+    },
+    {
+      "id": 23190,
+      "name": "Icons/key-square"
+    },
+    {
+      "id": 23192,
+      "name": "Icons/key-round"
+    },
+    {
+      "id": 23194,
+      "name": "Icons/key"
+    },
+    {
+      "id": 23196,
+      "name": "Icons/kanban"
+    },
+    {
+      "id": 23198,
+      "name": "Icons/joystick"
+    },
+    {
+      "id": 23200,
+      "name": "Icons/japanese-yen"
+    },
+    {
+      "id": 23202,
+      "name": "Icons/iteration-cw"
+    },
+    {
+      "id": 23204,
+      "name": "Icons/iteration-ccw"
+    },
+    {
+      "id": 23206,
+      "name": "Icons/italic"
+    },
+    {
+      "id": 23208,
+      "name": "Icons/instagram"
+    },
+    {
+      "id": 23210,
+      "name": "Icons/inspection-panel"
+    },
+    {
+      "id": 23212,
+      "name": "Icons/info"
+    },
+    {
+      "id": 23214,
+      "name": "Icons/infinity"
+    },
+    {
+      "id": 23216,
+      "name": "Icons/indian-rupee"
+    },
+    {
+      "id": 23218,
+      "name": "Icons/indent-increase"
+    },
+    {
+      "id": 23220,
+      "name": "Icons/indent-decrease"
+    },
+    {
+      "id": 23222,
+      "name": "Icons/inbox"
+    },
+    {
+      "id": 23224,
+      "name": "Icons/import"
+    },
+    {
+      "id": 23226,
+      "name": "Icons/images"
+    },
+    {
+      "id": 23228,
+      "name": "Icons/image-up"
+    },
+    {
+      "id": 23230,
+      "name": "Icons/image-plus"
+    },
+    {
+      "id": 23232,
+      "name": "Icons/image-play"
+    },
+    {
+      "id": 23234,
+      "name": "Icons/image-off"
+    },
+    {
+      "id": 23236,
+      "name": "Icons/image-minus"
+    },
+    {
+      "id": 23238,
+      "name": "Icons/image-down"
+    },
+    {
+      "id": 23240,
+      "name": "Icons/image"
+    },
+    {
+      "id": 23242,
+      "name": "Icons/id-card"
+    },
+    {
+      "id": 23244,
+      "name": "Icons/ice-cream-cone"
+    },
+    {
+      "id": 23246,
+      "name": "Icons/ice-cream-bowl"
+    },
+    {
+      "id": 23248,
+      "name": "Icons/house-plus"
+    },
+    {
+      "id": 23250,
+      "name": "Icons/house-plug"
+    },
+    {
+      "id": 23252,
+      "name": "Icons/house"
+    },
+    {
+      "id": 23254,
+      "name": "Icons/hourglass"
+    },
+    {
+      "id": 23256,
+      "name": "Icons/hotel"
+    },
+    {
+      "id": 23258,
+      "name": "Icons/hospital"
+    },
+    {
+      "id": 23260,
+      "name": "Icons/hop-off"
+    },
+    {
+      "id": 23262,
+      "name": "Icons/hop"
+    },
+    {
+      "id": 23264,
+      "name": "Icons/history"
+    },
+    {
+      "id": 23266,
+      "name": "Icons/highlighter"
+    },
+    {
+      "id": 23268,
+      "name": "Icons/hexagon"
+    },
+    {
+      "id": 23270,
+      "name": "Icons/heater"
+    },
+    {
+      "id": 23272,
+      "name": "Icons/heart-pulse"
+    },
+    {
+      "id": 23274,
+      "name": "Icons/heart-off"
+    },
+    {
+      "id": 23276,
+      "name": "Icons/heart-handshake"
+    },
+    {
+      "id": 23278,
+      "name": "Icons/heart-crack"
+    },
+    {
+      "id": 23280,
+      "name": "Icons/heart"
+    },
+    {
+      "id": 23282,
+      "name": "Icons/headset"
+    },
+    {
+      "id": 23284,
+      "name": "Icons/headphones"
+    },
+    {
+      "id": 23286,
+      "name": "Icons/headphone-off"
+    },
+    {
+      "id": 23288,
+      "name": "Icons/heading-6"
+    },
+    {
+      "id": 23290,
+      "name": "Icons/heading-5"
+    },
+    {
+      "id": 23292,
+      "name": "Icons/heading-4"
+    },
+    {
+      "id": 23294,
+      "name": "Icons/heading-3"
+    },
+    {
+      "id": 23296,
+      "name": "Icons/heading-2"
+    },
+    {
+      "id": 23298,
+      "name": "Icons/heading-1"
+    },
+    {
+      "id": 23300,
+      "name": "Icons/heading"
+    },
+    {
+      "id": 23302,
+      "name": "Icons/hdmi-port"
+    },
+    {
+      "id": 23304,
+      "name": "Icons/haze"
+    },
+    {
+      "id": 23306,
+      "name": "Icons/hash"
+    },
+    {
+      "id": 23308,
+      "name": "Icons/hard-hat"
+    },
+    {
+      "id": 23310,
+      "name": "Icons/hard-drive-upload"
+    },
+    {
+      "id": 23312,
+      "name": "Icons/hard-drive-download"
+    },
+    {
+      "id": 23314,
+      "name": "Icons/hard-drive"
+    },
+    {
+      "id": 23316,
+      "name": "Icons/handshake"
+    },
+    {
+      "id": 23318,
+      "name": "Icons/hand-platter"
+    },
+    {
+      "id": 23320,
+      "name": "Icons/hand-metal"
+    },
+    {
+      "id": 23322,
+      "name": "Icons/hand-helping"
+    },
+    {
+      "id": 23324,
+      "name": "Icons/hand-heart"
+    },
+    {
+      "id": 23326,
+      "name": "Icons/hand-coins"
+    },
+    {
+      "id": 23328,
+      "name": "Icons/hand"
+    },
+    {
+      "id": 23330,
+      "name": "Icons/hammer"
+    },
+    {
+      "id": 23332,
+      "name": "Icons/ham"
+    },
+    {
+      "id": 23334,
+      "name": "Icons/guitar"
+    },
+    {
+      "id": 23336,
+      "name": "Icons/group"
+    },
+    {
+      "id": 23338,
+      "name": "Icons/grip-vertical"
+    },
+    {
+      "id": 23340,
+      "name": "Icons/grip-horizontal"
+    },
+    {
+      "id": 23342,
+      "name": "Icons/grip"
+    },
+    {
+      "id": 23344,
+      "name": "Icons/grid-3x3"
+    },
+    {
+      "id": 23346,
+      "name": "Icons/grid-2x2-x"
+    },
+    {
+      "id": 23348,
+      "name": "Icons/grid-2x2-plus"
+    },
+    {
+      "id": 23350,
+      "name": "Icons/grid-2x2-check"
+    },
+    {
+      "id": 23352,
+      "name": "Icons/grid-2x2"
+    },
+    {
+      "id": 23354,
+      "name": "Icons/grape"
+    },
+    {
+      "id": 23356,
+      "name": "Icons/graduation-cap"
+    },
+    {
+      "id": 23358,
+      "name": "Icons/grab"
+    },
+    {
+      "id": 23360,
+      "name": "Icons/goal"
+    },
+    {
+      "id": 23362,
+      "name": "Icons/globe-lock"
+    },
+    {
+      "id": 23364,
+      "name": "Icons/globe"
+    },
+    {
+      "id": 23366,
+      "name": "Icons/glasses"
+    },
+    {
+      "id": 23368,
+      "name": "Icons/glass-water"
+    },
+    {
+      "id": 23370,
+      "name": "Icons/gitlab"
+    },
+    {
+      "id": 23372,
+      "name": "Icons/github"
+    },
+    {
+      "id": 23374,
+      "name": "Icons/git-pull-request-draft"
+    },
+    {
+      "id": 23376,
+      "name": "Icons/git-pull-request-create-arrow"
+    },
+    {
+      "id": 23378,
+      "name": "Icons/git-pull-request-create"
+    },
+    {
+      "id": 23380,
+      "name": "Icons/git-pull-request-closed"
+    },
+    {
+      "id": 23382,
+      "name": "Icons/git-pull-request-arrow"
+    },
+    {
+      "id": 23384,
+      "name": "Icons/git-pull-request"
+    },
+    {
+      "id": 23386,
+      "name": "Icons/git-merge"
+    },
+    {
+      "id": 23388,
+      "name": "Icons/git-graph"
+    },
+    {
+      "id": 23390,
+      "name": "Icons/git-fork"
+    },
+    {
+      "id": 23392,
+      "name": "Icons/git-compare-arrows"
+    },
+    {
+      "id": 23394,
+      "name": "Icons/git-compare"
+    },
+    {
+      "id": 23396,
+      "name": "Icons/git-commit-vertical"
+    },
+    {
+      "id": 23398,
+      "name": "Icons/git-commit-horizontal"
+    },
+    {
+      "id": 23400,
+      "name": "Icons/git-branch-plus"
+    },
+    {
+      "id": 23402,
+      "name": "Icons/git-branch"
+    },
+    {
+      "id": 23404,
+      "name": "Icons/gift"
+    },
+    {
+      "id": 23406,
+      "name": "Icons/ghost"
+    },
+    {
+      "id": 23408,
+      "name": "Icons/gem"
+    },
+    {
+      "id": 23410,
+      "name": "Icons/gavel"
+    },
+    {
+      "id": 23412,
+      "name": "Icons/gauge"
+    },
+    {
+      "id": 23414,
+      "name": "Icons/gamepad-2"
+    },
+    {
+      "id": 23416,
+      "name": "Icons/gamepad"
+    },
+    {
+      "id": 23418,
+      "name": "Icons/gallery-vertical-end"
+    },
+    {
+      "id": 23420,
+      "name": "Icons/gallery-vertical"
+    },
+    {
+      "id": 23422,
+      "name": "Icons/gallery-thumbnails"
+    },
+    {
+      "id": 23424,
+      "name": "Icons/gallery-horizontal-end"
+    },
+    {
+      "id": 23426,
+      "name": "Icons/gallery-horizontal"
+    },
+    {
+      "id": 23428,
+      "name": "Icons/fullscreen"
+    },
+    {
+      "id": 23430,
+      "name": "Icons/fuel"
+    },
+    {
+      "id": 23432,
+      "name": "Icons/frown"
+    },
+    {
+      "id": 23434,
+      "name": "Icons/framer"
+    },
+    {
+      "id": 23436,
+      "name": "Icons/frame"
+    },
+    {
+      "id": 23438,
+      "name": "Icons/forward"
+    },
+    {
+      "id": 23440,
+      "name": "Icons/forklift"
+    },
+    {
+      "id": 23442,
+      "name": "Icons/footprints"
+    },
+    {
+      "id": 23444,
+      "name": "Icons/folders"
+    },
+    {
+      "id": 23446,
+      "name": "Icons/folder-x"
+    },
+    {
+      "id": 23448,
+      "name": "Icons/folder-up"
+    },
+    {
+      "id": 23450,
+      "name": "Icons/folder-tree"
+    },
+    {
+      "id": 23452,
+      "name": "Icons/folder-sync"
+    },
+    {
+      "id": 23454,
+      "name": "Icons/folder-symlink"
+    },
+    {
+      "id": 23456,
+      "name": "Icons/folder-search-2"
+    },
+    {
+      "id": 23458,
+      "name": "Icons/folder-search"
+    },
+    {
+      "id": 23460,
+      "name": "Icons/folder-root"
+    },
+    {
+      "id": 23462,
+      "name": "Icons/folder-plus"
+    },
+    {
+      "id": 23464,
+      "name": "Icons/folder-pen"
+    },
+    {
+      "id": 23466,
+      "name": "Icons/folder-output"
+    },
+    {
+      "id": 23468,
+      "name": "Icons/folder-open-dot"
+    },
+    {
+      "id": 23470,
+      "name": "Icons/folder-open"
+    },
+    {
+      "id": 23472,
+      "name": "Icons/folder-minus"
+    },
+    {
+      "id": 23474,
+      "name": "Icons/folder-lock"
+    },
+    {
+      "id": 23476,
+      "name": "Icons/folder-key"
+    },
+    {
+      "id": 23478,
+      "name": "Icons/folder-kanban"
+    },
+    {
+      "id": 23480,
+      "name": "Icons/folder-input"
+    },
+    {
+      "id": 23482,
+      "name": "Icons/folder-heart"
+    },
+    {
+      "id": 23484,
+      "name": "Icons/folder-git-2"
+    },
+    {
+      "id": 23486,
+      "name": "Icons/folder-git"
+    },
+    {
+      "id": 23488,
+      "name": "Icons/folder-down"
+    },
+    {
+      "id": 23490,
+      "name": "Icons/folder-dot"
+    },
+    {
+      "id": 23492,
+      "name": "Icons/folder-cog"
+    },
+    {
+      "id": 23494,
+      "name": "Icons/folder-code"
+    },
+    {
+      "id": 23496,
+      "name": "Icons/folder-closed"
+    },
+    {
+      "id": 23498,
+      "name": "Icons/folder-clock"
+    },
+    {
+      "id": 23500,
+      "name": "Icons/folder-check"
+    },
+    {
+      "id": 23502,
+      "name": "Icons/folder-archive"
+    },
+    {
+      "id": 23504,
+      "name": "Icons/folder"
+    },
+    {
+      "id": 23506,
+      "name": "Icons/fold-vertical"
+    },
+    {
+      "id": 23508,
+      "name": "Icons/fold-horizontal"
+    },
+    {
+      "id": 23510,
+      "name": "Icons/focus"
+    },
+    {
+      "id": 23512,
+      "name": "Icons/flower-2"
+    },
+    {
+      "id": 23514,
+      "name": "Icons/flower"
+    },
+    {
+      "id": 23516,
+      "name": "Icons/flip-vertical-2"
+    },
+    {
+      "id": 23518,
+      "name": "Icons/flip-vertical"
+    },
+    {
+      "id": 23520,
+      "name": "Icons/flip-horizontal-2"
+    },
+    {
+      "id": 23522,
+      "name": "Icons/flip-horizontal"
+    },
+    {
+      "id": 23524,
+      "name": "Icons/flask-round"
+    },
+    {
+      "id": 23526,
+      "name": "Icons/flask-conical-off"
+    },
+    {
+      "id": 23528,
+      "name": "Icons/flask-conical"
+    },
+    {
+      "id": 23530,
+      "name": "Icons/flashlight-off"
+    },
+    {
+      "id": 23532,
+      "name": "Icons/flashlight"
+    },
+    {
+      "id": 23534,
+      "name": "Icons/flame-kindling"
+    },
+    {
+      "id": 23536,
+      "name": "Icons/flame"
+    },
+    {
+      "id": 23538,
+      "name": "Icons/flag-triangle-right"
+    },
+    {
+      "id": 23540,
+      "name": "Icons/flag-triangle-left"
+    },
+    {
+      "id": 23542,
+      "name": "Icons/flag-off"
+    },
+    {
+      "id": 23544,
+      "name": "Icons/flag"
+    },
+    {
+      "id": 23546,
+      "name": "Icons/fish-symbol"
+    },
+    {
+      "id": 23548,
+      "name": "Icons/fish-off"
+    },
+    {
+      "id": 23550,
+      "name": "Icons/fish"
+    },
+    {
+      "id": 23552,
+      "name": "Icons/fire-extinguisher"
+    },
+    {
+      "id": 23554,
+      "name": "Icons/fingerprint"
+    },
+    {
+      "id": 23556,
+      "name": "Icons/filter-x"
+    },
+    {
+      "id": 23558,
+      "name": "Icons/filter"
+    },
+    {
+      "id": 23560,
+      "name": "Icons/film"
+    },
+    {
+      "id": 23562,
+      "name": "Icons/files"
+    },
+    {
+      "id": 23564,
+      "name": "Icons/file-x-2"
+    },
+    {
+      "id": 23566,
+      "name": "Icons/file-x"
+    },
+    {
+      "id": 23568,
+      "name": "Icons/file-warning"
+    },
+    {
+      "id": 23570,
+      "name": "Icons/file-volume-2"
+    },
+    {
+      "id": 23572,
+      "name": "Icons/file-volume"
+    },
+    {
+      "id": 23574,
+      "name": "Icons/file-video-2"
+    },
+    {
+      "id": 23576,
+      "name": "Icons/file-video"
+    },
+    {
+      "id": 23578,
+      "name": "Icons/file-user"
+    },
+    {
+      "id": 23580,
+      "name": "Icons/file-up"
+    },
+    {
+      "id": 23582,
+      "name": "Icons/file-type-2"
+    },
+    {
+      "id": 23584,
+      "name": "Icons/file-type"
+    },
+    {
+      "id": 23586,
+      "name": "Icons/file-text"
+    },
+    {
+      "id": 23588,
+      "name": "Icons/file-terminal"
+    },
+    {
+      "id": 23590,
+      "name": "Icons/file-symlink"
+    },
+    {
+      "id": 23592,
+      "name": "Icons/file-stack"
+    },
+    {
+      "id": 23594,
+      "name": "Icons/file-spreadsheet"
+    },
+    {
+      "id": 23596,
+      "name": "Icons/file-sliders"
+    },
+    {
+      "id": 23598,
+      "name": "Icons/file-search-2"
+    },
+    {
+      "id": 23600,
+      "name": "Icons/file-search"
+    },
+    {
+      "id": 23602,
+      "name": "Icons/file-scan"
+    },
+    {
+      "id": 23604,
+      "name": "Icons/file-question"
+    },
+    {
+      "id": 23606,
+      "name": "Icons/file-plus-2"
+    },
+    {
+      "id": 23608,
+      "name": "Icons/file-plus"
+    },
+    {
+      "id": 23610,
+      "name": "Icons/file-pen-line"
+    },
+    {
+      "id": 23612,
+      "name": "Icons/file-pen"
+    },
+    {
+      "id": 23614,
+      "name": "Icons/file-output"
+    },
+    {
+      "id": 23616,
+      "name": "Icons/file-music"
+    },
+    {
+      "id": 23618,
+      "name": "Icons/file-minus-2"
+    },
+    {
+      "id": 23620,
+      "name": "Icons/file-minus"
+    },
+    {
+      "id": 23622,
+      "name": "Icons/file-lock-2"
+    },
+    {
+      "id": 23624,
+      "name": "Icons/file-lock"
+    },
+    {
+      "id": 23626,
+      "name": "Icons/file-key-2"
+    },
+    {
+      "id": 23628,
+      "name": "Icons/file-key"
+    },
+    {
+      "id": 23630,
+      "name": "Icons/file-json-2"
+    },
+    {
+      "id": 23632,
+      "name": "Icons/file-json"
+    },
+    {
+      "id": 23634,
+      "name": "Icons/file-input"
+    },
+    {
+      "id": 23636,
+      "name": "Icons/file-image"
+    },
+    {
+      "id": 23638,
+      "name": "Icons/file-heart"
+    },
+    {
+      "id": 23640,
+      "name": "Icons/file-down"
+    },
+    {
+      "id": 23642,
+      "name": "Icons/file-digit"
+    },
+    {
+      "id": 23644,
+      "name": "Icons/file-diff"
+    },
+    {
+      "id": 23646,
+      "name": "Icons/file-cog"
+    },
+    {
+      "id": 23648,
+      "name": "Icons/file-code-2"
+    },
+    {
+      "id": 23650,
+      "name": "Icons/file-code"
+    },
+    {
+      "id": 23652,
+      "name": "Icons/file-clock"
+    },
+    {
+      "id": 23654,
+      "name": "Icons/file-check-2"
+    },
+    {
+      "id": 23656,
+      "name": "Icons/file-check"
+    },
+    {
+      "id": 23658,
+      "name": "Icons/file-chart-pie"
+    },
+    {
+      "id": 23660,
+      "name": "Icons/file-chart-line"
+    },
+    {
+      "id": 23662,
+      "name": "Icons/file-chart-column-increasing"
+    },
+    {
+      "id": 23664,
+      "name": "Icons/file-chart-column"
+    },
+    {
+      "id": 23666,
+      "name": "Icons/file-box"
+    },
+    {
+      "id": 23668,
+      "name": "Icons/file-badge-2"
+    },
+    {
+      "id": 23670,
+      "name": "Icons/file-badge"
+    },
+    {
+      "id": 23672,
+      "name": "Icons/file-axis-3d"
+    },
+    {
+      "id": 23674,
+      "name": "Icons/file-audio-2"
+    },
+    {
+      "id": 23676,
+      "name": "Icons/file-audio"
+    },
+    {
+      "id": 23678,
+      "name": "Icons/file-archive"
+    },
+    {
+      "id": 23680,
+      "name": "Icons/file"
+    },
+    {
+      "id": 23682,
+      "name": "Icons/figma"
+    },
+    {
+      "id": 23684,
+      "name": "Icons/ferris-wheel"
+    },
+    {
+      "id": 23686,
+      "name": "Icons/fence"
+    },
+    {
+      "id": 23688,
+      "name": "Icons/feather"
+    },
+    {
+      "id": 23690,
+      "name": "Icons/fast-forward"
+    },
+    {
+      "id": 23692,
+      "name": "Icons/fan"
+    },
+    {
+      "id": 23694,
+      "name": "Icons/factory"
+    },
+    {
+      "id": 23696,
+      "name": "Icons/facebook"
+    },
+    {
+      "id": 23698,
+      "name": "Icons/eye-off"
+    },
+    {
+      "id": 23700,
+      "name": "Icons/eye-closed"
+    },
+    {
+      "id": 23702,
+      "name": "Icons/eye"
+    },
+    {
+      "id": 23704,
+      "name": "Icons/external-link"
+    },
+    {
+      "id": 23706,
+      "name": "Icons/expand"
+    },
+    {
+      "id": 23708,
+      "name": "Icons/euro"
+    },
+    {
+      "id": 23710,
+      "name": "Icons/ethernet-port"
+    },
+    {
+      "id": 23712,
+      "name": "Icons/eraser"
+    },
+    {
+      "id": 23714,
+      "name": "Icons/equal-not"
+    },
+    {
+      "id": 23716,
+      "name": "Icons/equal"
+    },
+    {
+      "id": 23718,
+      "name": "Icons/ellipsis-vertical"
+    },
+    {
+      "id": 23720,
+      "name": "Icons/ellipsis"
+    },
+    {
+      "id": 23722,
+      "name": "Icons/egg-off"
+    },
+    {
+      "id": 23724,
+      "name": "Icons/egg-fried"
+    },
+    {
+      "id": 23726,
+      "name": "Icons/egg"
+    },
+    {
+      "id": 23728,
+      "name": "Icons/eclipse"
+    },
+    {
+      "id": 23730,
+      "name": "Icons/earth-lock"
+    },
+    {
+      "id": 23732,
+      "name": "Icons/earth"
+    },
+    {
+      "id": 23734,
+      "name": "Icons/ear-off"
+    },
+    {
+      "id": 23736,
+      "name": "Icons/ear"
+    },
+    {
+      "id": 23738,
+      "name": "Icons/dumbbell"
+    },
+    {
+      "id": 23740,
+      "name": "Icons/drumstick"
+    },
+    {
+      "id": 23742,
+      "name": "Icons/drum"
+    },
+    {
+      "id": 23744,
+      "name": "Icons/droplets"
+    },
+    {
+      "id": 23746,
+      "name": "Icons/droplet"
+    },
+    {
+      "id": 23748,
+      "name": "Icons/drill"
+    },
+    {
+      "id": 23750,
+      "name": "Icons/dribbble"
+    },
+    {
+      "id": 23752,
+      "name": "Icons/drama"
+    },
+    {
+      "id": 23754,
+      "name": "Icons/drafting-compass"
+    },
+    {
+      "id": 23756,
+      "name": "Icons/download"
+    },
+    {
+      "id": 23758,
+      "name": "Icons/dot"
+    },
+    {
+      "id": 23760,
+      "name": "Icons/door-open"
+    },
+    {
+      "id": 23762,
+      "name": "Icons/door-closed"
+    },
+    {
+      "id": 23764,
+      "name": "Icons/donut"
+    },
+    {
+      "id": 23766,
+      "name": "Icons/dollar-sign"
+    },
+    {
+      "id": 23768,
+      "name": "Icons/dog"
+    },
+    {
+      "id": 23770,
+      "name": "Icons/dock"
+    },
+    {
+      "id": 23772,
+      "name": "Icons/dna-off"
+    },
+    {
+      "id": 23774,
+      "name": "Icons/dna"
+    },
+    {
+      "id": 23776,
+      "name": "Icons/divide"
+    },
+    {
+      "id": 23778,
+      "name": "Icons/disc-album"
+    },
+    {
+      "id": 23780,
+      "name": "Icons/disc-3"
+    },
+    {
+      "id": 23782,
+      "name": "Icons/disc-2"
+    },
+    {
+      "id": 23784,
+      "name": "Icons/disc"
+    },
+    {
+      "id": 23786,
+      "name": "Icons/diff"
+    },
+    {
+      "id": 23788,
+      "name": "Icons/dices"
+    },
+    {
+      "id": 23790,
+      "name": "Icons/dice-6"
+    },
+    {
+      "id": 23792,
+      "name": "Icons/dice-5"
+    },
+    {
+      "id": 23794,
+      "name": "Icons/dice-4"
+    },
+    {
+      "id": 23796,
+      "name": "Icons/dice-3"
+    },
+    {
+      "id": 23798,
+      "name": "Icons/dice-2"
+    },
+    {
+      "id": 23800,
+      "name": "Icons/dice-1"
+    },
+    {
+      "id": 23802,
+      "name": "Icons/diamond-plus"
+    },
+    {
+      "id": 23804,
+      "name": "Icons/diamond-percent"
+    },
+    {
+      "id": 23806,
+      "name": "Icons/diamond-minus"
+    },
+    {
+      "id": 23808,
+      "name": "Icons/diamond"
+    },
+    {
+      "id": 23810,
+      "name": "Icons/diameter"
+    },
+    {
+      "id": 23812,
+      "name": "Icons/dessert"
+    },
+    {
+      "id": 23814,
+      "name": "Icons/delete"
+    },
+    {
+      "id": 23816,
+      "name": "Icons/database-zap"
+    },
+    {
+      "id": 23818,
+      "name": "Icons/database-backup"
+    },
+    {
+      "id": 23820,
+      "name": "Icons/database"
+    },
+    {
+      "id": 23822,
+      "name": "Icons/dam"
+    },
+    {
+      "id": 23824,
+      "name": "Icons/cylinder"
+    },
+    {
+      "id": 23826,
+      "name": "Icons/currency"
+    },
+    {
+      "id": 23828,
+      "name": "Icons/cup-soda"
+    },
+    {
+      "id": 23830,
+      "name": "Icons/cuboid"
+    },
+    {
+      "id": 23832,
+      "name": "Icons/crown"
+    },
+    {
+      "id": 23834,
+      "name": "Icons/crosshair"
+    },
+    {
+      "id": 23836,
+      "name": "Icons/cross"
+    },
+    {
+      "id": 23838,
+      "name": "Icons/crop"
+    },
+    {
+      "id": 23840,
+      "name": "Icons/croissant"
+    },
+    {
+      "id": 23842,
+      "name": "Icons/credit-card"
+    },
+    {
+      "id": 23844,
+      "name": "Icons/creative-commons"
+    },
+    {
+      "id": 23846,
+      "name": "Icons/cpu"
+    },
+    {
+      "id": 23848,
+      "name": "Icons/corner-up-right"
+    },
+    {
+      "id": 23850,
+      "name": "Icons/corner-up-left"
+    },
+    {
+      "id": 23852,
+      "name": "Icons/corner-right-up"
+    },
+    {
+      "id": 23854,
+      "name": "Icons/corner-right-down"
+    },
+    {
+      "id": 23856,
+      "name": "Icons/corner-left-up"
+    },
+    {
+      "id": 23858,
+      "name": "Icons/corner-left-down"
+    },
+    {
+      "id": 23860,
+      "name": "Icons/corner-down-right"
+    },
+    {
+      "id": 23862,
+      "name": "Icons/corner-down-left"
+    },
+    {
+      "id": 23864,
+      "name": "Icons/copyright"
+    },
+    {
+      "id": 23866,
+      "name": "Icons/copyleft"
+    },
+    {
+      "id": 23868,
+      "name": "Icons/copy-x"
+    },
+    {
+      "id": 23870,
+      "name": "Icons/copy-slash"
+    },
+    {
+      "id": 23872,
+      "name": "Icons/copy-plus"
+    },
+    {
+      "id": 23874,
+      "name": "Icons/copy-minus"
+    },
+    {
+      "id": 23876,
+      "name": "Icons/copy-check"
+    },
+    {
+      "id": 23878,
+      "name": "Icons/copy"
+    },
+    {
+      "id": 23880,
+      "name": "Icons/cooking-pot"
+    },
+    {
+      "id": 23882,
+      "name": "Icons/cookie"
+    },
+    {
+      "id": 23884,
+      "name": "Icons/contrast"
+    },
+    {
+      "id": 23886,
+      "name": "Icons/container"
+    },
+    {
+      "id": 23888,
+      "name": "Icons/contact-round"
+    },
+    {
+      "id": 23890,
+      "name": "Icons/contact"
+    },
+    {
+      "id": 23892,
+      "name": "Icons/construction"
+    },
+    {
+      "id": 23894,
+      "name": "Icons/cone"
+    },
+    {
+      "id": 23896,
+      "name": "Icons/concierge-bell"
+    },
+    {
+      "id": 23898,
+      "name": "Icons/computer"
+    },
+    {
+      "id": 23900,
+      "name": "Icons/component"
+    },
+    {
+      "id": 23902,
+      "name": "Icons/compass"
+    },
+    {
+      "id": 23904,
+      "name": "Icons/command"
+    },
+    {
+      "id": 23906,
+      "name": "Icons/combine"
+    },
+    {
+      "id": 23908,
+      "name": "Icons/columns-4"
+    },
+    {
+      "id": 23910,
+      "name": "Icons/columns-3"
+    },
+    {
+      "id": 23912,
+      "name": "Icons/columns-2"
+    },
+    {
+      "id": 23914,
+      "name": "Icons/coins"
+    },
+    {
+      "id": 23916,
+      "name": "Icons/cog"
+    },
+    {
+      "id": 23918,
+      "name": "Icons/coffee"
+    },
+    {
+      "id": 23920,
+      "name": "Icons/codesandbox"
+    },
+    {
+      "id": 23922,
+      "name": "Icons/codepen"
+    },
+    {
+      "id": 23924,
+      "name": "Icons/code-xml"
+    },
+    {
+      "id": 23926,
+      "name": "Icons/code"
+    },
+    {
+      "id": 23928,
+      "name": "Icons/club"
+    },
+    {
+      "id": 23930,
+      "name": "Icons/clover"
+    },
+    {
+      "id": 23932,
+      "name": "Icons/cloudy"
+    },
+    {
+      "id": 23934,
+      "name": "Icons/cloud-upload"
+    },
+    {
+      "id": 23936,
+      "name": "Icons/cloud-sun-rain"
+    },
+    {
+      "id": 23938,
+      "name": "Icons/cloud-sun"
+    },
+    {
+      "id": 23940,
+      "name": "Icons/cloud-snow"
+    },
+    {
+      "id": 23942,
+      "name": "Icons/cloud-rain-wind"
+    },
+    {
+      "id": 23944,
+      "name": "Icons/cloud-rain"
+    },
+    {
+      "id": 23946,
+      "name": "Icons/cloud-off"
+    },
+    {
+      "id": 23948,
+      "name": "Icons/cloud-moon-rain"
+    },
+    {
+      "id": 23950,
+      "name": "Icons/cloud-moon"
+    },
+    {
+      "id": 23952,
+      "name": "Icons/cloud-lightning"
+    },
+    {
+      "id": 23954,
+      "name": "Icons/cloud-hail"
+    },
+    {
+      "id": 23956,
+      "name": "Icons/cloud-fog"
+    },
+    {
+      "id": 23958,
+      "name": "Icons/cloud-drizzle"
+    },
+    {
+      "id": 23960,
+      "name": "Icons/cloud-download"
+    },
+    {
+      "id": 23962,
+      "name": "Icons/cloud-cog"
+    },
+    {
+      "id": 23964,
+      "name": "Icons/cloud"
+    },
+    {
+      "id": 23966,
+      "name": "Icons/clock-arrow-up"
+    },
+    {
+      "id": 23968,
+      "name": "Icons/clock-arrow-down"
+    },
+    {
+      "id": 23970,
+      "name": "Icons/clock-alert"
+    },
+    {
+      "id": 23972,
+      "name": "Icons/clock-12"
+    },
+    {
+      "id": 23974,
+      "name": "Icons/clock-11"
+    },
+    {
+      "id": 23976,
+      "name": "Icons/clock-10"
+    },
+    {
+      "id": 23978,
+      "name": "Icons/clock-9"
+    },
+    {
+      "id": 23980,
+      "name": "Icons/clock-8"
+    },
+    {
+      "id": 23982,
+      "name": "Icons/clock-7"
+    },
+    {
+      "id": 23984,
+      "name": "Icons/clock-6"
+    },
+    {
+      "id": 23986,
+      "name": "Icons/clock-5"
+    },
+    {
+      "id": 23988,
+      "name": "Icons/clock-4"
+    },
+    {
+      "id": 23990,
+      "name": "Icons/clock-3"
+    },
+    {
+      "id": 23992,
+      "name": "Icons/clock-2"
+    },
+    {
+      "id": 23994,
+      "name": "Icons/clock-1"
+    },
+    {
+      "id": 23996,
+      "name": "Icons/clock"
+    },
+    {
+      "id": 23998,
+      "name": "Icons/clipboard-x"
+    },
+    {
+      "id": 24000,
+      "name": "Icons/clipboard-type"
+    },
+    {
+      "id": 24002,
+      "name": "Icons/clipboard-plus"
+    },
+    {
+      "id": 24004,
+      "name": "Icons/clipboard-pen-line"
+    },
+    {
+      "id": 24006,
+      "name": "Icons/clipboard-pen"
+    },
+    {
+      "id": 24008,
+      "name": "Icons/clipboard-paste"
+    },
+    {
+      "id": 24010,
+      "name": "Icons/clipboard-minus"
+    },
+    {
+      "id": 24012,
+      "name": "Icons/clipboard-list"
+    },
+    {
+      "id": 24014,
+      "name": "Icons/clipboard-copy"
+    },
+    {
+      "id": 24016,
+      "name": "Icons/clipboard-check"
+    },
+    {
+      "id": 24018,
+      "name": "Icons/clipboard"
+    },
+    {
+      "id": 24020,
+      "name": "Icons/clapperboard"
+    },
+    {
+      "id": 24022,
+      "name": "Icons/citrus"
+    },
+    {
+      "id": 24024,
+      "name": "Icons/circuit-board"
+    },
+    {
+      "id": 24026,
+      "name": "Icons/circle-x"
+    },
+    {
+      "id": 24028,
+      "name": "Icons/circle-user-round"
+    },
+    {
+      "id": 24030,
+      "name": "Icons/circle-user"
+    },
+    {
+      "id": 24032,
+      "name": "Icons/circle-stop"
+    },
+    {
+      "id": 24034,
+      "name": "Icons/circle-slash-2"
+    },
+    {
+      "id": 24036,
+      "name": "Icons/circle-slash"
+    },
+    {
+      "id": 24038,
+      "name": "Icons/circle-power"
+    },
+    {
+      "id": 24040,
+      "name": "Icons/circle-plus"
+    },
+    {
+      "id": 24042,
+      "name": "Icons/circle-play"
+    },
+    {
+      "id": 24044,
+      "name": "Icons/circle-percent"
+    },
+    {
+      "id": 24046,
+      "name": "Icons/circle-pause"
+    },
+    {
+      "id": 24048,
+      "name": "Icons/circle-parking-off"
+    },
+    {
+      "id": 24050,
+      "name": "Icons/circle-parking"
+    },
+    {
+      "id": 24052,
+      "name": "Icons/circle-off"
+    },
+    {
+      "id": 24054,
+      "name": "Icons/circle-minus"
+    },
+    {
+      "id": 24056,
+      "name": "Icons/circle-help"
+    },
+    {
+      "id": 24058,
+      "name": "Icons/circle-gauge"
+    },
+    {
+      "id": 24060,
+      "name": "Icons/circle-fading-plus"
+    },
+    {
+      "id": 24062,
+      "name": "Icons/circle-fading-arrow-up"
+    },
+    {
+      "id": 24064,
+      "name": "Icons/circle-equal"
+    },
+    {
+      "id": 24066,
+      "name": "Icons/circle-ellipsis"
+    },
+    {
+      "id": 24068,
+      "name": "Icons/circle-dot-dashed"
+    },
+    {
+      "id": 24070,
+      "name": "Icons/circle-dot"
+    },
+    {
+      "id": 24072,
+      "name": "Icons/circle-dollar-sign"
+    },
+    {
+      "id": 24074,
+      "name": "Icons/circle-divide"
+    },
+    {
+      "id": 24076,
+      "name": "Icons/circle-dashed"
+    },
+    {
+      "id": 24078,
+      "name": "Icons/circle-chevron-up"
+    },
+    {
+      "id": 24080,
+      "name": "Icons/circle-chevron-right"
+    },
+    {
+      "id": 24082,
+      "name": "Icons/circle-chevron-left"
+    },
+    {
+      "id": 24084,
+      "name": "Icons/circle-chevron-down"
+    },
+    {
+      "id": 24086,
+      "name": "Icons/circle-check-big"
+    },
+    {
+      "id": 24088,
+      "name": "Icons/circle-check"
+    },
+    {
+      "id": 24090,
+      "name": "Icons/circle-arrow-up"
+    },
+    {
+      "id": 24092,
+      "name": "Icons/circle-arrow-right"
+    },
+    {
+      "id": 24094,
+      "name": "Icons/circle-arrow-out-up-right"
+    },
+    {
+      "id": 24096,
+      "name": "Icons/circle-arrow-out-up-left"
+    },
+    {
+      "id": 24098,
+      "name": "Icons/circle-arrow-out-down-right"
+    },
+    {
+      "id": 24100,
+      "name": "Icons/circle-arrow-out-down-left"
+    },
+    {
+      "id": 24102,
+      "name": "Icons/circle-arrow-left"
+    },
+    {
+      "id": 24104,
+      "name": "Icons/circle-arrow-down"
+    },
+    {
+      "id": 24106,
+      "name": "Icons/circle-alert"
+    },
+    {
+      "id": 24108,
+      "name": "Icons/circle"
+    },
+    {
+      "id": 24110,
+      "name": "Icons/cigarette-off"
+    },
+    {
+      "id": 24112,
+      "name": "Icons/cigarette"
+    },
+    {
+      "id": 24114,
+      "name": "Icons/church"
+    },
+    {
+      "id": 24116,
+      "name": "Icons/chrome"
+    },
+    {
+      "id": 24118,
+      "name": "Icons/chevrons-up-down"
+    },
+    {
+      "id": 24120,
+      "name": "Icons/chevrons-up"
+    },
+    {
+      "id": 24122,
+      "name": "Icons/chevrons-right-left"
+    },
+    {
+      "id": 24124,
+      "name": "Icons/chevrons-right"
+    },
+    {
+      "id": 24126,
+      "name": "Icons/chevrons-left-right-ellipsis"
+    },
+    {
+      "id": 24128,
+      "name": "Icons/chevrons-left-right"
+    },
+    {
+      "id": 24130,
+      "name": "Icons/chevrons-left"
+    },
+    {
+      "id": 24132,
+      "name": "Icons/chevrons-down-up"
+    },
+    {
+      "id": 24134,
+      "name": "Icons/chevrons-down"
+    },
+    {
+      "id": 24136,
+      "name": "Icons/chevron-up"
+    },
+    {
+      "id": 24138,
+      "name": "Icons/chevron-right"
+    },
+    {
+      "id": 24140,
+      "name": "Icons/chevron-left"
+    },
+    {
+      "id": 24142,
+      "name": "Icons/chevron-last"
+    },
+    {
+      "id": 24144,
+      "name": "Icons/chevron-first"
+    },
+    {
+      "id": 24146,
+      "name": "Icons/chevron-down"
+    },
+    {
+      "id": 24148,
+      "name": "Icons/cherry"
+    },
+    {
+      "id": 24150,
+      "name": "Icons/chef-hat"
+    },
+    {
+      "id": 24152,
+      "name": "Icons/check-check"
+    },
+    {
+      "id": 24154,
+      "name": "Icons/check"
+    },
+    {
+      "id": 24156,
+      "name": "Icons/chart-spline"
+    },
+    {
+      "id": 24158,
+      "name": "Icons/chart-scatter"
+    },
+    {
+      "id": 24160,
+      "name": "Icons/chart-pie"
+    },
+    {
+      "id": 24162,
+      "name": "Icons/chart-no-axes-gantt"
+    },
+    {
+      "id": 24164,
+      "name": "Icons/chart-no-axes-combined"
+    },
+    {
+      "id": 24166,
+      "name": "Icons/chart-no-axes-column-increasing"
+    },
+    {
+      "id": 24168,
+      "name": "Icons/chart-no-axes-column-decreasing"
+    },
+    {
+      "id": 24170,
+      "name": "Icons/chart-no-axes-column"
+    },
+    {
+      "id": 24172,
+      "name": "Icons/chart-network"
+    },
+    {
+      "id": 24174,
+      "name": "Icons/chart-line"
+    },
+    {
+      "id": 24176,
+      "name": "Icons/chart-gantt"
+    },
+    {
+      "id": 24178,
+      "name": "Icons/chart-column-stacked"
+    },
+    {
+      "id": 24180,
+      "name": "Icons/chart-column-increasing"
+    },
+    {
+      "id": 24182,
+      "name": "Icons/chart-column-decreasing"
+    },
+    {
+      "id": 24184,
+      "name": "Icons/chart-column-big"
+    },
+    {
+      "id": 24186,
+      "name": "Icons/chart-column"
+    },
+    {
+      "id": 24188,
+      "name": "Icons/chart-candlestick"
+    },
+    {
+      "id": 24190,
+      "name": "Icons/chart-bar-stacked"
+    },
+    {
+      "id": 24192,
+      "name": "Icons/chart-bar-increasing"
+    },
+    {
+      "id": 24194,
+      "name": "Icons/chart-bar-decreasing"
+    },
+    {
+      "id": 24196,
+      "name": "Icons/chart-bar-big"
+    },
+    {
+      "id": 24198,
+      "name": "Icons/chart-bar"
+    },
+    {
+      "id": 24200,
+      "name": "Icons/chart-area"
+    },
+    {
+      "id": 24202,
+      "name": "Icons/cctv"
+    },
+    {
+      "id": 24204,
+      "name": "Icons/cat"
+    },
+    {
+      "id": 24206,
+      "name": "Icons/castle"
+    },
+    {
+      "id": 24208,
+      "name": "Icons/cast"
+    },
+    {
+      "id": 24210,
+      "name": "Icons/cassette-tape"
+    },
+    {
+      "id": 24212,
+      "name": "Icons/case-upper"
+    },
+    {
+      "id": 24214,
+      "name": "Icons/case-sensitive"
+    },
+    {
+      "id": 24216,
+      "name": "Icons/case-lower"
+    },
+    {
+      "id": 24218,
+      "name": "Icons/carrot"
+    },
+    {
+      "id": 24220,
+      "name": "Icons/caravan"
+    },
+    {
+      "id": 24222,
+      "name": "Icons/car-taxi-front"
+    },
+    {
+      "id": 24224,
+      "name": "Icons/car-front"
+    },
+    {
+      "id": 24226,
+      "name": "Icons/car"
+    },
+    {
+      "id": 24228,
+      "name": "Icons/captions-off"
+    },
+    {
+      "id": 24230,
+      "name": "Icons/captions"
+    },
+    {
+      "id": 24232,
+      "name": "Icons/cannabis"
+    },
+    {
+      "id": 24234,
+      "name": "Icons/candy-off"
+    },
+    {
+      "id": 24236,
+      "name": "Icons/candy-cane"
+    },
+    {
+      "id": 24238,
+      "name": "Icons/candy"
+    },
+    {
+      "id": 24240,
+      "name": "Icons/camera-off"
+    },
+    {
+      "id": 24242,
+      "name": "Icons/camera"
+    },
+    {
+      "id": 24244,
+      "name": "Icons/calendar-x-2"
+    },
+    {
+      "id": 24246,
+      "name": "Icons/calendar-x"
+    },
+    {
+      "id": 24248,
+      "name": "Icons/calendar-search"
+    },
+    {
+      "id": 24250,
+      "name": "Icons/calendar-range"
+    },
+    {
+      "id": 24252,
+      "name": "Icons/calendar-plus-2"
+    },
+    {
+      "id": 24254,
+      "name": "Icons/calendar-plus"
+    },
+    {
+      "id": 24256,
+      "name": "Icons/calendar-off"
+    },
+    {
+      "id": 24258,
+      "name": "Icons/calendar-minus-2"
+    },
+    {
+      "id": 24260,
+      "name": "Icons/calendar-minus"
+    },
+    {
+      "id": 24262,
+      "name": "Icons/calendar-heart"
+    },
+    {
+      "id": 24264,
+      "name": "Icons/calendar-fold"
+    },
+    {
+      "id": 24266,
+      "name": "Icons/calendar-days"
+    },
+    {
+      "id": 24268,
+      "name": "Icons/calendar-cog"
+    },
+    {
+      "id": 24270,
+      "name": "Icons/calendar-clock"
+    },
+    {
+      "id": 24272,
+      "name": "Icons/calendar-check-2"
+    },
+    {
+      "id": 24274,
+      "name": "Icons/calendar-check"
+    },
+    {
+      "id": 24276,
+      "name": "Icons/calendar-arrow-up"
+    },
+    {
+      "id": 24278,
+      "name": "Icons/calendar-arrow-down"
+    },
+    {
+      "id": 24280,
+      "name": "Icons/calendar"
+    },
+    {
+      "id": 24282,
+      "name": "Icons/calculator"
+    },
+    {
+      "id": 24284,
+      "name": "Icons/cake-slice"
+    },
+    {
+      "id": 24286,
+      "name": "Icons/cake"
+    },
+    {
+      "id": 24288,
+      "name": "Icons/cable-car"
+    },
+    {
+      "id": 24290,
+      "name": "Icons/cable"
+    },
+    {
+      "id": 24292,
+      "name": "Icons/bus-front"
+    },
+    {
+      "id": 24294,
+      "name": "Icons/bus"
+    },
+    {
+      "id": 24296,
+      "name": "Icons/building-2"
+    },
+    {
+      "id": 24298,
+      "name": "Icons/building"
+    },
+    {
+      "id": 24300,
+      "name": "Icons/bug-play"
+    },
+    {
+      "id": 24302,
+      "name": "Icons/bug-off"
+    },
+    {
+      "id": 24304,
+      "name": "Icons/bug"
+    },
+    {
+      "id": 24306,
+      "name": "Icons/brush"
+    },
+    {
+      "id": 24308,
+      "name": "Icons/bring-to-front"
+    },
+    {
+      "id": 24310,
+      "name": "Icons/briefcase-medical"
+    },
+    {
+      "id": 24312,
+      "name": "Icons/briefcase-conveyor-belt"
+    },
+    {
+      "id": 24314,
+      "name": "Icons/briefcase-business"
+    },
+    {
+      "id": 24316,
+      "name": "Icons/briefcase"
+    },
+    {
+      "id": 24318,
+      "name": "Icons/brick-wall"
+    },
+    {
+      "id": 24320,
+      "name": "Icons/brain-cog"
+    },
+    {
+      "id": 24322,
+      "name": "Icons/brain-circuit"
+    },
+    {
+      "id": 24324,
+      "name": "Icons/brain"
+    },
+    {
+      "id": 24326,
+      "name": "Icons/brackets"
+    },
+    {
+      "id": 24328,
+      "name": "Icons/braces"
+    },
+    {
+      "id": 24330,
+      "name": "Icons/boxes"
+    },
+    {
+      "id": 24332,
+      "name": "Icons/box"
+    },
+    {
+      "id": 24334,
+      "name": "Icons/bot-off"
+    },
+    {
+      "id": 24336,
+      "name": "Icons/bot-message-square"
+    },
+    {
+      "id": 24338,
+      "name": "Icons/bot"
+    },
+    {
+      "id": 24340,
+      "name": "Icons/boom-box"
+    },
+    {
+      "id": 24342,
+      "name": "Icons/bookmark-x"
+    },
+    {
+      "id": 24344,
+      "name": "Icons/bookmark-plus"
+    },
+    {
+      "id": 24346,
+      "name": "Icons/bookmark-minus"
+    },
+    {
+      "id": 24348,
+      "name": "Icons/bookmark-check"
+    },
+    {
+      "id": 24350,
+      "name": "Icons/bookmark"
+    },
+    {
+      "id": 24352,
+      "name": "Icons/book-x"
+    },
+    {
+      "id": 24354,
+      "name": "Icons/book-user"
+    },
+    {
+      "id": 24356,
+      "name": "Icons/book-up-2"
+    },
+    {
+      "id": 24358,
+      "name": "Icons/book-up"
+    },
+    {
+      "id": 24360,
+      "name": "Icons/book-type"
+    },
+    {
+      "id": 24362,
+      "name": "Icons/book-text"
+    },
+    {
+      "id": 24364,
+      "name": "Icons/book-plus"
+    },
+    {
+      "id": 24366,
+      "name": "Icons/book-open-text"
+    },
+    {
+      "id": 24368,
+      "name": "Icons/book-open-check"
+    },
+    {
+      "id": 24370,
+      "name": "Icons/book-open"
+    },
+    {
+      "id": 24372,
+      "name": "Icons/book-minus"
+    },
+    {
+      "id": 24374,
+      "name": "Icons/book-marked"
+    },
+    {
+      "id": 24376,
+      "name": "Icons/book-lock"
+    },
+    {
+      "id": 24378,
+      "name": "Icons/book-key"
+    },
+    {
+      "id": 24380,
+      "name": "Icons/book-image"
+    },
+    {
+      "id": 24382,
+      "name": "Icons/book-heart"
+    },
+    {
+      "id": 24384,
+      "name": "Icons/book-headphones"
+    },
+    {
+      "id": 24386,
+      "name": "Icons/book-down"
+    },
+    {
+      "id": 24388,
+      "name": "Icons/book-dashed"
+    },
+    {
+      "id": 24390,
+      "name": "Icons/book-copy"
+    },
+    {
+      "id": 24392,
+      "name": "Icons/book-check"
+    },
+    {
+      "id": 24394,
+      "name": "Icons/book-audio"
+    },
+    {
+      "id": 24396,
+      "name": "Icons/book-a"
+    },
+    {
+      "id": 24398,
+      "name": "Icons/book"
+    },
+    {
+      "id": 24400,
+      "name": "Icons/bone"
+    },
+    {
+      "id": 24402,
+      "name": "Icons/bomb"
+    },
+    {
+      "id": 24404,
+      "name": "Icons/bolt"
+    },
+    {
+      "id": 24406,
+      "name": "Icons/bold"
+    },
+    {
+      "id": 24408,
+      "name": "Icons/bluetooth-searching"
+    },
+    {
+      "id": 24410,
+      "name": "Icons/bluetooth-off"
+    },
+    {
+      "id": 24412,
+      "name": "Icons/bluetooth-connected"
+    },
+    {
+      "id": 24414,
+      "name": "Icons/bluetooth"
+    },
+    {
+      "id": 24416,
+      "name": "Icons/blocks"
+    },
+    {
+      "id": 24418,
+      "name": "Icons/blinds"
+    },
+    {
+      "id": 24420,
+      "name": "Icons/blend"
+    },
+    {
+      "id": 24422,
+      "name": "Icons/bitcoin"
+    },
+    {
+      "id": 24424,
+      "name": "Icons/bird"
+    },
+    {
+      "id": 24426,
+      "name": "Icons/biohazard"
+    },
+    {
+      "id": 24428,
+      "name": "Icons/binoculars"
+    },
+    {
+      "id": 24430,
+      "name": "Icons/binary"
+    },
+    {
+      "id": 24432,
+      "name": "Icons/bike"
+    },
+    {
+      "id": 24434,
+      "name": "Icons/biceps-flexed"
+    },
+    {
+      "id": 24436,
+      "name": "Icons/between-vertical-start"
+    },
+    {
+      "id": 24438,
+      "name": "Icons/between-vertical-end"
+    },
+    {
+      "id": 24440,
+      "name": "Icons/between-horizontal-start"
+    },
+    {
+      "id": 24442,
+      "name": "Icons/between-horizontal-end"
+    },
+    {
+      "id": 24444,
+      "name": "Icons/bell-ring"
+    },
+    {
+      "id": 24446,
+      "name": "Icons/bell-plus"
+    },
+    {
+      "id": 24448,
+      "name": "Icons/bell-off"
+    },
+    {
+      "id": 24450,
+      "name": "Icons/bell-minus"
+    },
+    {
+      "id": 24452,
+      "name": "Icons/bell-electric"
+    },
+    {
+      "id": 24454,
+      "name": "Icons/bell-dot"
+    },
+    {
+      "id": 24456,
+      "name": "Icons/bell"
+    },
+    {
+      "id": 24458,
+      "name": "Icons/beer-off"
+    },
+    {
+      "id": 24460,
+      "name": "Icons/beer"
+    },
+    {
+      "id": 24462,
+      "name": "Icons/beef"
+    },
+    {
+      "id": 24464,
+      "name": "Icons/bed-single"
+    },
+    {
+      "id": 24466,
+      "name": "Icons/bed-double"
+    },
+    {
+      "id": 24468,
+      "name": "Icons/bed"
+    },
+    {
+      "id": 24470,
+      "name": "Icons/bean-off"
+    },
+    {
+      "id": 24472,
+      "name": "Icons/bean"
+    },
+    {
+      "id": 24474,
+      "name": "Icons/beaker"
+    },
+    {
+      "id": 24476,
+      "name": "Icons/battery-warning"
+    },
+    {
+      "id": 24478,
+      "name": "Icons/battery-medium"
+    },
+    {
+      "id": 24480,
+      "name": "Icons/battery-low"
+    },
+    {
+      "id": 24482,
+      "name": "Icons/battery-full"
+    },
+    {
+      "id": 24484,
+      "name": "Icons/battery-charging"
+    },
+    {
+      "id": 24486,
+      "name": "Icons/battery"
+    },
+    {
+      "id": 24488,
+      "name": "Icons/bath"
+    },
+    {
+      "id": 24490,
+      "name": "Icons/baseline"
+    },
+    {
+      "id": 24492,
+      "name": "Icons/barcode"
+    },
+    {
+      "id": 24494,
+      "name": "Icons/banknote"
+    },
+    {
+      "id": 24496,
+      "name": "Icons/bandage"
+    },
+    {
+      "id": 24498,
+      "name": "Icons/banana"
+    },
+    {
+      "id": 24500,
+      "name": "Icons/ban"
+    },
+    {
+      "id": 24502,
+      "name": "Icons/baggage-claim"
+    },
+    {
+      "id": 24504,
+      "name": "Icons/badge-x"
+    },
+    {
+      "id": 24506,
+      "name": "Icons/badge-swiss-franc"
+    },
+    {
+      "id": 24508,
+      "name": "Icons/badge-russian-ruble"
+    },
+    {
+      "id": 24510,
+      "name": "Icons/badge-pound-sterling"
+    },
+    {
+      "id": 24512,
+      "name": "Icons/badge-plus"
+    },
+    {
+      "id": 24514,
+      "name": "Icons/badge-percent"
+    },
+    {
+      "id": 24516,
+      "name": "Icons/badge-minus"
+    },
+    {
+      "id": 24518,
+      "name": "Icons/badge-japanese-yen"
+    },
+    {
+      "id": 24520,
+      "name": "Icons/badge-info"
+    },
+    {
+      "id": 24522,
+      "name": "Icons/badge-indian-rupee"
+    },
+    {
+      "id": 24524,
+      "name": "Icons/badge-help"
+    },
+    {
+      "id": 24526,
+      "name": "Icons/badge-euro"
+    },
+    {
+      "id": 24528,
+      "name": "Icons/badge-dollar-sign"
+    },
+    {
+      "id": 24530,
+      "name": "Icons/badge-check"
+    },
+    {
+      "id": 24532,
+      "name": "Icons/badge-cent"
+    },
+    {
+      "id": 24534,
+      "name": "Icons/badge-alert"
+    },
+    {
+      "id": 24536,
+      "name": "Icons/badge"
+    },
+    {
+      "id": 24538,
+      "name": "Icons/backpack"
+    },
+    {
+      "id": 24540,
+      "name": "Icons/baby"
+    },
+    {
+      "id": 24542,
+      "name": "Icons/axis-3d"
+    },
+    {
+      "id": 24544,
+      "name": "Icons/axe"
+    },
+    {
+      "id": 24546,
+      "name": "Icons/award"
+    },
+    {
+      "id": 24548,
+      "name": "Icons/audio-waveform"
+    },
+    {
+      "id": 24550,
+      "name": "Icons/audio-lines"
+    },
+    {
+      "id": 24552,
+      "name": "Icons/atom"
+    },
+    {
+      "id": 24554,
+      "name": "Icons/at-sign"
+    },
+    {
+      "id": 24556,
+      "name": "Icons/asterisk"
+    },
+    {
+      "id": 24558,
+      "name": "Icons/arrows-up-from-line"
+    },
+    {
+      "id": 24560,
+      "name": "Icons/arrow-up-z-a"
+    },
+    {
+      "id": 24562,
+      "name": "Icons/arrow-up-wide-narrow"
+    },
+    {
+      "id": 24564,
+      "name": "Icons/arrow-up-to-line"
+    },
+    {
+      "id": 24566,
+      "name": "Icons/arrow-up-right"
+    },
+    {
+      "id": 24568,
+      "name": "Icons/arrow-up-narrow-wide"
+    },
+    {
+      "id": 24570,
+      "name": "Icons/arrow-up-left"
+    },
+    {
+      "id": 24572,
+      "name": "Icons/arrow-up-from-line"
+    },
+    {
+      "id": 24574,
+      "name": "Icons/arrow-up-from-dot"
+    },
+    {
+      "id": 24576,
+      "name": "Icons/arrow-up-down"
+    },
+    {
+      "id": 24578,
+      "name": "Icons/arrow-up-a-z"
+    },
+    {
+      "id": 24580,
+      "name": "Icons/arrow-up-1-0"
+    },
+    {
+      "id": 24582,
+      "name": "Icons/arrow-up-0-1"
+    },
+    {
+      "id": 24584,
+      "name": "Icons/arrow-up"
+    },
+    {
+      "id": 24586,
+      "name": "Icons/arrow-right-to-line"
+    },
+    {
+      "id": 24588,
+      "name": "Icons/arrow-right-left"
+    },
+    {
+      "id": 24590,
+      "name": "Icons/arrow-right-from-line"
+    },
+    {
+      "id": 24592,
+      "name": "Icons/arrow-right"
+    },
+    {
+      "id": 24594,
+      "name": "Icons/arrow-left-to-line"
+    },
+    {
+      "id": 24596,
+      "name": "Icons/arrow-left-right"
+    },
+    {
+      "id": 24598,
+      "name": "Icons/arrow-left-from-line"
+    },
+    {
+      "id": 24600,
+      "name": "Icons/arrow-left"
+    },
+    {
+      "id": 24602,
+      "name": "Icons/arrow-down-z-a"
+    },
+    {
+      "id": 24604,
+      "name": "Icons/arrow-down-wide-narrow"
+    },
+    {
+      "id": 24606,
+      "name": "Icons/arrow-down-up"
+    },
+    {
+      "id": 24608,
+      "name": "Icons/arrow-down-to-line"
+    },
+    {
+      "id": 24610,
+      "name": "Icons/arrow-down-to-dot"
+    },
+    {
+      "id": 24612,
+      "name": "Icons/arrow-down-right"
+    },
+    {
+      "id": 24614,
+      "name": "Icons/arrow-down-narrow-wide"
+    },
+    {
+      "id": 24616,
+      "name": "Icons/arrow-down-left"
+    },
+    {
+      "id": 24618,
+      "name": "Icons/arrow-down-from-line"
+    },
+    {
+      "id": 24620,
+      "name": "Icons/arrow-down-a-z"
+    },
+    {
+      "id": 24622,
+      "name": "Icons/arrow-down-1-0"
+    },
+    {
+      "id": 24624,
+      "name": "Icons/arrow-down-0-1"
+    },
+    {
+      "id": 24626,
+      "name": "Icons/arrow-down"
+    },
+    {
+      "id": 24628,
+      "name": "Icons/arrow-big-up-dash"
+    },
+    {
+      "id": 24630,
+      "name": "Icons/arrow-big-up"
+    },
+    {
+      "id": 24632,
+      "name": "Icons/arrow-big-right-dash"
+    },
+    {
+      "id": 24634,
+      "name": "Icons/arrow-big-right"
+    },
+    {
+      "id": 24636,
+      "name": "Icons/arrow-big-left-dash"
+    },
+    {
+      "id": 24638,
+      "name": "Icons/arrow-big-left"
+    },
+    {
+      "id": 24640,
+      "name": "Icons/arrow-big-down-dash"
+    },
+    {
+      "id": 24642,
+      "name": "Icons/arrow-big-down"
+    },
+    {
+      "id": 24644,
+      "name": "Icons/armchair"
+    },
+    {
+      "id": 24646,
+      "name": "Icons/archive-x"
+    },
+    {
+      "id": 24648,
+      "name": "Icons/archive-restore"
+    },
+    {
+      "id": 24650,
+      "name": "Icons/archive"
+    },
+    {
+      "id": 24652,
+      "name": "Icons/apple"
+    },
+    {
+      "id": 24654,
+      "name": "Icons/app-window-mac"
+    },
+    {
+      "id": 24656,
+      "name": "Icons/app-window"
+    },
+    {
+      "id": 24658,
+      "name": "Icons/aperture"
+    },
+    {
+      "id": 24660,
+      "name": "Icons/anvil"
+    },
+    {
+      "id": 24662,
+      "name": "Icons/antenna"
+    },
+    {
+      "id": 24664,
+      "name": "Icons/annoyed"
+    },
+    {
+      "id": 24666,
+      "name": "Icons/angry"
+    },
+    {
+      "id": 24668,
+      "name": "Icons/anchor"
+    },
+    {
+      "id": 24670,
+      "name": "Icons/amphora"
+    },
+    {
+      "id": 24672,
+      "name": "Icons/ampersands"
+    },
+    {
+      "id": 24674,
+      "name": "Icons/ampersand"
+    },
+    {
+      "id": 24676,
+      "name": "Icons/ambulance"
+    },
+    {
+      "id": 24678,
+      "name": "Icons/align-vertical-space-between"
+    },
+    {
+      "id": 24680,
+      "name": "Icons/align-vertical-space-around"
+    },
+    {
+      "id": 24682,
+      "name": "Icons/align-vertical-justify-start"
+    },
+    {
+      "id": 24684,
+      "name": "Icons/align-vertical-justify-end"
+    },
+    {
+      "id": 24686,
+      "name": "Icons/align-vertical-justify-center"
+    },
+    {
+      "id": 24688,
+      "name": "Icons/align-vertical-distribute-start"
+    },
+    {
+      "id": 24690,
+      "name": "Icons/align-vertical-distribute-end"
+    },
+    {
+      "id": 24692,
+      "name": "Icons/align-vertical-distribute-center"
+    },
+    {
+      "id": 24694,
+      "name": "Icons/align-start-vertical"
+    },
+    {
+      "id": 24696,
+      "name": "Icons/align-start-horizontal"
+    },
+    {
+      "id": 24698,
+      "name": "Icons/align-right"
+    },
+    {
+      "id": 24700,
+      "name": "Icons/align-left"
+    },
+    {
+      "id": 24702,
+      "name": "Icons/align-justify"
+    },
+    {
+      "id": 24704,
+      "name": "Icons/align-horizontal-space-between"
+    },
+    {
+      "id": 24706,
+      "name": "Icons/align-horizontal-space-around"
+    },
+    {
+      "id": 24708,
+      "name": "Icons/align-horizontal-justify-start"
+    },
+    {
+      "id": 24710,
+      "name": "Icons/align-horizontal-justify-end"
+    },
+    {
+      "id": 24712,
+      "name": "Icons/align-horizontal-justify-center"
+    },
+    {
+      "id": 24714,
+      "name": "Icons/align-horizontal-distribute-start"
+    },
+    {
+      "id": 24716,
+      "name": "Icons/align-horizontal-distribute-end"
+    },
+    {
+      "id": 24718,
+      "name": "Icons/align-horizontal-distribute-center"
+    },
+    {
+      "id": 24720,
+      "name": "Icons/align-end-vertical"
+    },
+    {
+      "id": 24722,
+      "name": "Icons/align-end-horizontal"
+    },
+    {
+      "id": 24724,
+      "name": "Icons/align-center-vertical"
+    },
+    {
+      "id": 24726,
+      "name": "Icons/align-center-horizontal"
+    },
+    {
+      "id": 24728,
+      "name": "Icons/align-center"
+    },
+    {
+      "id": 24730,
+      "name": "Icons/album"
+    },
+    {
+      "id": 24732,
+      "name": "Icons/alarm-smoke"
+    },
+    {
+      "id": 24734,
+      "name": "Icons/alarm-clock-plus"
+    },
+    {
+      "id": 24736,
+      "name": "Icons/alarm-clock-off"
+    },
+    {
+      "id": 24738,
+      "name": "Icons/alarm-clock-minus"
+    },
+    {
+      "id": 24740,
+      "name": "Icons/alarm-clock-check"
+    },
+    {
+      "id": 24742,
+      "name": "Icons/alarm-clock"
+    },
+    {
+      "id": 24744,
+      "name": "Icons/airplay"
+    },
+    {
+      "id": 24746,
+      "name": "Icons/air-vent"
+    },
+    {
+      "id": 24748,
+      "name": "Icons/activity"
+    },
+    {
+      "id": 24750,
+      "name": "Icons/accessibility"
+    },
+    {
+      "id": 24752,
+      "name": "Icons/a-large-small"
+    },
+    {
+      "id": 24754,
+      "name": "Icons/a-arrow-up"
+    },
+    {
+      "id": 24756,
+      "name": "Icons/a-arrow-down"
+    },
+    {
+      "id": 24759,
+      "name": "Icons/simple-icons/x"
+    },
+    {
+      "id": 24761,
+      "name": "Icons/simple-icons/twitter"
+    },
+    {
+      "id": 24763,
+      "name": "Icons/simple-icons/linkedin"
+    },
+    {
+      "id": 24765,
+      "name": "Icons/simple-icons/github"
+    },
+    {
+      "id": 24767,
+      "name": "Icons/simple-icons/instagram"
+    },
+    {
+      "id": 24769,
+      "name": "Icons/simple-icons/discord"
+    },
+    {
+      "id": 24771,
+      "name": "Icons/simple-icons/nuxt"
+    },
+    {
+      "id": 24773,
+      "name": "Icons/simple-icons/vue"
+    },
+    {
+      "id": 24775,
+      "name": "Icons/simple-icons/chrome"
+    },
+    {
+      "id": 24777,
+      "name": "Icons/simple-icons/firefox"
+    },
+    {
+      "id": 24779,
+      "name": "Icons/simple-icons/edge"
+    },
+    {
+      "id": 24781,
+      "name": "Icons/simple-icons/vite"
+    },
+    {
+      "id": 24783,
+      "name": "Icons/simple-icons/youtube"
+    },
+    {
+      "id": 24785,
+      "name": "Icons/simple-icons/tailwind"
+    },
+    {
+      "id": 24787,
+      "name": "Icons/simple-icons/stackblitz"
+    },
+    {
+      "id": 24789,
+      "name": "Icons/simple-icons/amazonaws"
+    },
+    {
+      "id": 24791,
+      "name": "Icons/simple-icons/heroku"
+    },
+    {
+      "id": 24793,
+      "name": "Icons/simple-icons/netlify"
+    },
+    {
+      "id": 24795,
+      "name": "Icons/simple-icons/vercel"
+    },
+    {
+      "id": 24797,
+      "name": "Icons/simple-icons/cloudflare"
+    },
+    {
+      "id": 24799,
+      "name": "Icons/simple-icons/typescript"
+    },
+    {
+      "id": 24801,
+      "name": "Icons/simple-icons/markdown"
+    },
+    {
+      "id": 24803,
+      "name": "Icons/simple-icons/codesandbox"
+    },
+    {
+      "id": 24805,
+      "name": "Icons/simple-icons/google"
+    },
+    {
+      "id": 24807,
+      "name": "Icons/simple-icons/figma"
+    },
+    {
+      "id": 24809,
+      "name": "Icons/simple-icons:facebook"
+    },
+    {
+      "id": 24811,
+      "name": "Icons/simple-icons:linear"
+    },
+    {
+      "id": 24813,
+      "name": "Icons/simple-icons:raycast"
+    },
+    {
+      "id": 24816,
+      "name": "Icons/vscode-icons:file-type-eslint"
+    },
+    {
+      "id": 24819,
+      "name": "Icons/vscode-icons:file-type-yarn"
+    },
+    {
+      "id": 24821,
+      "name": "Icons/vscode-icons:file-type-npm"
+    },
+    {
+      "id": 24823,
+      "name": "Icons/vscode-icons:file-type-bun"
+    },
+    {
+      "id": 24832,
+      "name": "Icons/vscode-icons:file-type-node"
+    },
+    {
+      "id": 24835,
+      "name": "Icons/vscode-icons:file-type-pnpm"
+    },
+    {
+      "id": 24838,
+      "name": "Icons/vscode-icons:file-type-css"
+    },
+    {
+      "id": 24841,
+      "name": "Icons/vscode-icons:file-type-tsconfig"
+    },
+    {
+      "id": 24844,
+      "name": "Icons/vscode-icons:file-type-markdown"
+    },
+    {
+      "id": 24847,
+      "name": "Icons/vscode-icons:file-type-vue"
+    }
+  ],
+  "styles": [
+    {
+      "id": "1700:11568",
+      "name": "text-sm/regular"
+    },
+    {
+      "id": "1700:32415",
+      "name": "text-xs/medium"
+    },
+    {
+      "id": "1701:38807",
+      "name": "text-sm/medium"
+    },
+    {
+      "id": "1701:38808",
+      "name": "text-base/medium"
+    },
+    {
+      "id": "1701:38809",
+      "name": "text-lg/medium"
+    },
+    {
+      "id": "1701:38810",
+      "name": "text-xl/medium"
+    },
+    {
+      "id": "1701:38811",
+      "name": "text-2xl/medium"
+    },
+    {
+      "id": "1705:14478",
+      "name": "shadows/drop-shadow-lg"
+    },
+    {
+      "id": "1706:244",
+      "name": "text-xs/regular"
+    },
+    {
+      "id": "1706:245",
+      "name": "text-base/regular"
+    },
+    {
+      "id": "1706:43547",
+      "name": "text-xs/semibold"
+    },
+    {
+      "id": "1706:43548",
+      "name": "text-sm/semibold"
+    },
+    {
+      "id": "1714:41063",
+      "name": "focus/gray/light-mode"
+    },
+    {
+      "id": "1714:41066",
+      "name": "focus/gray/dark-mode"
+    },
+    {
+      "id": "1717:40333",
+      "name": "shadows/drop-shadow"
+    },
+    {
+      "id": "1815:29292",
+      "name": "drop-shadow"
+    },
+    {
+      "id": "1935:206694",
+      "name": "Slate/700"
+    },
+    {
+      "id": "367:13052",
+      "name": "neutral/white"
+    },
+    {
+      "id": "3825:35976",
+      "name": "text-sm/medium"
+    },
+    {
+      "id": "3876:33949",
+      "name": "text-xs/medium"
+    },
+    {
+      "id": "392:162152",
+      "name": "white"
+    },
+    {
+      "id": "4141:11126",
+      "name": "Green/50"
+    },
+    {
+      "id": "4141:11127",
+      "name": "Green/500"
+    },
+    {
+      "id": "4170:1247",
+      "name": "text-xs/regular"
+    },
+    {
+      "id": "4170:1292",
+      "name": "text-sm/regular"
+    },
+    {
+      "id": "4170:1296",
+      "name": "text-base/regular"
+    },
+    {
+      "id": "4170:15491",
+      "name": "shadows/drop-shadow-sm"
+    },
+    {
+      "id": "4170:15494",
+      "name": "text-sm/semibold"
+    },
+    {
+      "id": "4170:2305",
+      "name": "text-sm/medium"
+    },
+    {
+      "id": "4170:2306",
+      "name": "text-base/medium"
+    },
+    {
+      "id": "4170:2309",
+      "name": "text-lg/medium"
+    },
+    {
+      "id": "4170:2312",
+      "name": "text-xl/medium"
+    },
+    {
+      "id": "4170:2315",
+      "name": "text-2xl/medium"
+    },
+    {
+      "id": "4170:3828",
+      "name": "focus/neutral"
+    },
+    {
+      "id": "4170:3829",
+      "name": "focus/primary"
+    },
+    {
+      "id": "4209:83658",
+      "name": "text-sm/regular"
+    },
+    {
+      "id": "4332:12504",
+      "name": "focus/primary"
+    },
+    {
+      "id": "4332:26477",
+      "name": "focus/error"
+    },
+    {
+      "id": "4332:9351",
+      "name": "text-xs/medium"
+    },
+    {
+      "id": "4332:9422",
+      "name": "text-xs/regular"
+    },
+    {
+      "id": "4332:9588",
+      "name": "text-base/medium"
+    },
+    {
+      "id": "4332:9591",
+      "name": "text-lg/medium"
+    },
+    {
+      "id": "4332:9594",
+      "name": "text-xl/medium"
+    },
+    {
+      "id": "4332:9597",
+      "name": "text-2xl/medium"
+    },
+    {
+      "id": "941:2177",
+      "name": "Green/400"
+    },
+    {
+      "id": "9:1401",
+      "name": "gray/900"
+    },
+    {
+      "id": "9:3280",
+      "name": "gray/900"
+    },
+    {
+      "id": "1050:17255",
+      "name": "text-xs/regular"
+    },
+    {
+      "id": "1050:17256",
+      "name": "text-sm/regular"
+    },
+    {
+      "id": "1050:17257",
+      "name": "text-base/regular"
+    },
+    {
+      "id": "1050:17258",
+      "name": "text-lg/regular"
+    },
+    {
+      "id": "1050:17268",
+      "name": "text-xl/regular"
+    },
+    {
+      "id": "1050:17260",
+      "name": "text-2xl/regular"
+    },
+    {
+      "id": "1050:17261",
+      "name": "text-3xl/regular"
+    },
+    {
+      "id": "1050:17262",
+      "name": "text-4xl/regular"
+    },
+    {
+      "id": "1050:17263",
+      "name": "text-5xl/regular"
+    },
+    {
+      "id": "1050:17264",
+      "name": "text-6xl/regular"
+    },
+    {
+      "id": "1050:17265",
+      "name": "text-7xl/regular"
+    },
+    {
+      "id": "1050:17266",
+      "name": "text-8xl/regular"
+    },
+    {
+      "id": "1050:17267",
+      "name": "text-9xl/regular"
+    },
+    {
+      "id": "1050:17269",
+      "name": "text-xs/medium"
+    },
+    {
+      "id": "1050:17270",
+      "name": "text-sm/medium"
+    },
+    {
+      "id": "1050:17271",
+      "name": "text-base/medium"
+    },
+    {
+      "id": "1050:17272",
+      "name": "text-lg/medium"
+    },
+    {
+      "id": "1050:17273",
+      "name": "text-xl/medium"
+    },
+    {
+      "id": "1050:17274",
+      "name": "text-2xl/medium"
+    },
+    {
+      "id": "1050:17275",
+      "name": "text-3xl/medium"
+    },
+    {
+      "id": "1050:17276",
+      "name": "text-4xl/medium"
+    },
+    {
+      "id": "1050:17277",
+      "name": "text-5xl/medium"
+    },
+    {
+      "id": "1050:17278",
+      "name": "text-6xl/medium"
+    },
+    {
+      "id": "1050:17279",
+      "name": "text-7xl/medium"
+    },
+    {
+      "id": "1050:17280",
+      "name": "text-8xl/medium"
+    },
+    {
+      "id": "1050:17281",
+      "name": "text-9xl/medium"
+    },
+    {
+      "id": "1050:17282",
+      "name": "text-xs/semibold"
+    },
+    {
+      "id": "1050:17283",
+      "name": "text-sm/semibold"
+    },
+    {
+      "id": "1050:17284",
+      "name": "text-base/semibold"
+    },
+    {
+      "id": "1050:17285",
+      "name": "text-lg/semibold"
+    },
+    {
+      "id": "1050:17286",
+      "name": "text-xl/semibold"
+    },
+    {
+      "id": "1050:17287",
+      "name": "text-2xl/semibold"
+    },
+    {
+      "id": "1050:17288",
+      "name": "text-3xl/semibold"
+    },
+    {
+      "id": "1050:17289",
+      "name": "text-4xl/semibold"
+    },
+    {
+      "id": "1050:17290",
+      "name": "text-5xl/semibold"
+    },
+    {
+      "id": "1050:17291",
+      "name": "text-6xl/semibold"
+    },
+    {
+      "id": "1050:17292",
+      "name": "text-7xl/semibold"
+    },
+    {
+      "id": "1050:17293",
+      "name": "text-8xl/semibold"
+    },
+    {
+      "id": "1050:17294",
+      "name": "text-9xl/semibold"
+    },
+    {
+      "id": "1050:17295",
+      "name": "text-xs/bold"
+    },
+    {
+      "id": "1050:17296",
+      "name": "text-sm/bold"
+    },
+    {
+      "id": "1050:17297",
+      "name": "text-base/bold"
+    },
+    {
+      "id": "1050:17298",
+      "name": "text-lg/bold"
+    },
+    {
+      "id": "1050:17299",
+      "name": "text-xl/bold"
+    },
+    {
+      "id": "1050:17300",
+      "name": "text-2xl/bold"
+    },
+    {
+      "id": "1050:17301",
+      "name": "text-3xl/bold"
+    },
+    {
+      "id": "1050:17302",
+      "name": "text-4xl/bold"
+    },
+    {
+      "id": "1050:17303",
+      "name": "text-5xl/bold"
+    },
+    {
+      "id": "1050:17304",
+      "name": "text-6xl/bold"
+    },
+    {
+      "id": "1050:17305",
+      "name": "text-7xl/bold"
+    },
+    {
+      "id": "1050:17306",
+      "name": "text-8xl/bold"
+    },
+    {
+      "id": "1050:17307",
+      "name": "text-9xl/bold"
+    },
+    {
+      "id": "2109:16602",
+      "name": "line-through/xs"
+    },
+    {
+      "id": "2109:16603",
+      "name": "line-through/sm"
+    },
+    {
+      "id": "2109:16604",
+      "name": "line-through/base"
+    },
+    {
+      "id": "2109:16605",
+      "name": "line-through/lg"
+    },
+    {
+      "id": "2109:16606",
+      "name": "line-through/xl"
+    },
+    {
+      "id": "2109:16607",
+      "name": "line-through/2xl"
+    },
+    {
+      "id": "2109:16608",
+      "name": "line-through/3xl"
+    },
+    {
+      "id": "2109:16609",
+      "name": "line-through/4xl"
+    },
+    {
+      "id": "2109:16610",
+      "name": "line-through/5xl"
+    },
+    {
+      "id": "2109:16611",
+      "name": "line-through/6xl"
+    },
+    {
+      "id": "2109:16612",
+      "name": "line-through/7xl"
+    },
+    {
+      "id": "2109:16613",
+      "name": "line-through/8xl"
+    },
+    {
+      "id": "2109:16614",
+      "name": "line-through/9xl"
+    },
+    {
+      "id": "3502:574833",
+      "name": "text-xs/italic"
+    },
+    {
+      "id": "3502:574834",
+      "name": "text-sm/italic"
+    },
+    {
+      "id": "3502:574835",
+      "name": "text-base/italic"
+    },
+    {
+      "id": "3502:574836",
+      "name": "text-lg/italic"
+    },
+    {
+      "id": "3502:574837",
+      "name": "text-xl/italic"
+    },
+    {
+      "id": "3502:574838",
+      "name": "text-2xl/italic"
+    },
+    {
+      "id": "3502:574839",
+      "name": "text-3xl/italic"
+    },
+    {
+      "id": "811:24445",
+      "name": "shadows/drop-shadow-sm"
+    },
+    {
+      "id": "3502:574840",
+      "name": "text-4xl/italic"
+    },
+    {
+      "id": "3502:574841",
+      "name": "text-5xl/italic"
+    },
+    {
+      "id": "3502:574842",
+      "name": "text-6xl/italic"
+    },
+    {
+      "id": "3502:574843",
+      "name": "text-7xl/italic"
+    },
+    {
+      "id": "3502:574844",
+      "name": "text-8xl/italic"
+    },
+    {
+      "id": "3502:574845",
+      "name": "text-9xl/italic"
+    },
+    {
+      "id": "811:24446",
+      "name": "shadows/drop-shadow"
+    },
+    {
+      "id": "811:24447",
+      "name": "shadows/drop-shadow-md"
+    },
+    {
+      "id": "811:24448",
+      "name": "shadows/drop-shadow-lg"
+    },
+    {
+      "id": "811:24449",
+      "name": "shadows/drop-shadow-xl"
+    },
+    {
+      "id": "811:24450",
+      "name": "shadows/drop-shadow-2xl"
+    },
+    {
+      "id": "1702:33523",
+      "name": "focus/neutral"
+    },
+    {
+      "id": "1702:33525",
+      "name": "focus/primary"
+    },
+    {
+      "id": "1868:18380",
+      "name": "focus/secondary"
+    },
+    {
+      "id": "1868:18381",
+      "name": "focus/info"
+    },
+    {
+      "id": "1868:18382",
+      "name": "focus/warning"
+    },
+    {
+      "id": "1868:18383",
+      "name": "focus/success"
+    },
+    {
+      "id": "1705:14252",
+      "name": "focus/error"
+    }
+  ],
+  "collections": [
+    {
+      "name": "Tailwind colors",
+      "id": "74:16441",
+      "modes": [
+        "Color"
+      ]
+    },
+    {
+      "name": "Rounded",
+      "id": "815:127638",
+      "modes": [
+        "Value"
+      ]
+    },
+    {
+      "name": "Spacing",
+      "id": "1700:33953",
+      "modes": [
+        "Mode 1"
+      ]
+    },
+    {
+      "name": "Font",
+      "id": "1845:361",
+      "modes": [
+        "Inter",
+        "DM_Sans",
+        "Public_Sans"
+      ]
+    },
+    {
+      "name": "Tokens",
+      "id": "1858:375",
+      "modes": [
+        "Light",
+        "Dark"
+      ]
+    },
+    {
+      "name": "ui.colors.neutral",
+      "id": "1864:375",
+      "modes": [
+        "Slate",
+        "Gray",
+        "Zinc",
+        "Neutral",
+        "Red",
+        "Orange",
+        "Amber",
+        "Yellow",
+        "Lime",
+        "Green",
+        "Emerald",
+        "Teal",
+        "Cyan",
+        "Sky",
+        "Blue",
+        "Indigo",
+        "Violet",
+        "Purple",
+        "Fuchsia",
+        "Pink",
+        "Rose",
+        "Stone",
+        "Mauve",
+        "Olive",
+        "Mist",
+        "Taupe"
+      ]
+    },
+    {
+      "name": "ui.colors.primary",
+      "id": "1864:68989",
+      "modes": [
+        "Green",
+        "Sky",
+        "Orange",
+        "Teal",
+        "Red",
+        "Amber",
+        "Yellow",
+        "Lime",
+        "Emerald",
+        "Cyan",
+        "Blue",
+        "Indigo",
+        "Violet",
+        "Purple",
+        "Fuchsia",
+        "Pink",
+        "Rose",
+        "Slate",
+        "Gray",
+        "Zinc",
+        "Neutral",
+        "Stone",
+        "Mauve",
+        "Olive",
+        "Mist",
+        "Taupe"
+      ]
+    },
+    {
+      "name": "ui.colors.secondary",
+      "id": "1865:69008",
+      "modes": [
+        "Blue",
+        "Pink",
+        "Indigo",
+        "Fuchsia",
+        "Red",
+        "Orange",
+        "Amber",
+        "Yellow",
+        "Lime",
+        "Green",
+        "Emerald",
+        "Teal",
+        "Cyan",
+        "Sky",
+        "Violet",
+        "Purple",
+        "Rose",
+        "Slate",
+        "Gray",
+        "Zinc",
+        "Neutral",
+        "Stone",
+        "Mauve",
+        "Olive",
+        "Mist",
+        "Taupe"
+      ]
+    },
+    {
+      "name": "ui.colors.success",
+      "id": "1865:69027",
+      "modes": [
+        "Green",
+        "Red",
+        "Orange",
+        "Amber",
+        "Yellow",
+        "Lime",
+        "Emerald",
+        "Teal",
+        "Cyan",
+        "Sky",
+        "Blue",
+        "Indigo",
+        "Violet",
+        "Purple",
+        "Fuchsia",
+        "Pink",
+        "Rose",
+        "Slate",
+        "Gray",
+        "Zinc",
+        "Neutral",
+        "Stone",
+        "Mauve",
+        "Olive",
+        "Mist",
+        "Taupe"
+      ]
+    },
+    {
+      "name": "ui.colors.info",
+      "id": "1865:69043",
+      "modes": [
+        "Blue",
+        "Red",
+        "Orange",
+        "Amber",
+        "Yellow",
+        "Lime",
+        "Green",
+        "Emerald",
+        "Teal",
+        "Cyan",
+        "Sky",
+        "Indigo",
+        "Violet",
+        "Purple",
+        "Fuchsia",
+        "Pink",
+        "Rose",
+        "Slate",
+        "Gray",
+        "Zinc",
+        "Neutral",
+        "Stone",
+        "Mauve",
+        "Olive",
+        "Mist",
+        "Taupe"
+      ]
+    },
+    {
+      "name": "ui.colors.warning",
+      "id": "1865:69059",
+      "modes": [
+        "Yellow",
+        "Red",
+        "Orange",
+        "Amber",
+        "Lime",
+        "Green",
+        "Emerald",
+        "Teal",
+        "Cyan",
+        "Sky",
+        "Blue",
+        "Indigo",
+        "Violet",
+        "Purple",
+        "Fuchsia",
+        "Pink",
+        "Rose",
+        "Slate",
+        "Gray",
+        "Zinc",
+        "Neutral",
+        "Stone",
+        "Mauve",
+        "Olive",
+        "Mist",
+        "Taupe"
+      ]
+    },
+    {
+      "name": "ui.colors.error",
+      "id": "1865:69075",
+      "modes": [
+        "Red",
+        "Orange",
+        "Amber",
+        "Yellow",
+        "Lime",
+        "Green",
+        "Emerald",
+        "Teal",
+        "Cyan",
+        "Sky",
+        "Blue",
+        "Indigo",
+        "Violet",
+        "Purple",
+        "Fuchsia",
+        "Pink",
+        "Rose",
+        "Slate",
+        "Gray",
+        "Zinc",
+        "Neutral",
+        "Stone",
+        "Mauve",
+        "Olive",
+        "Mist",
+        "Taupe"
+      ]
+    },
+    {
+      "name": "Radius",
+      "id": "2048:76474",
+      "modes": [
+        "0.25rem (4px)",
+        "0.125rem (2px)",
+        "0.375rem (6px)",
+        "0.5rem (8px)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nuxt UI for FigCraft",
+  "version": "0.1.0",
+  "libraryId": "91bf75a6a57be401",
+  "publication": 1,
+  "ui": "4.13.3",
+  "sourceRevision": "6dbeb88b239b36225e3f1cb4e1eea1e1f3452024",
+  "tailwind": "4.3.5",
+  "figcraft": "0.21.0",
+  "publisher": "Sandro Circi",
+  "maintainer": "@sandros94",
+  "status": "Community maintained",
+  "designLicense": "CC-BY-4.0",
+  "source": "https://www.figma.com/community/file/1544369209862884086/nuxt-ui-v4"
+}

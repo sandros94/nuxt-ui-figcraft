@@ -1,0 +1,36 @@
+{
+  "plugins": [
+    "unicorn",
+    "typescript",
+    "oxc",
+    "import",
+    "vitest"
+  ],
+  "rules": {
+    "no-unused-vars": [
+      "error",
+      {
+        "varsIgnorePattern": "^$",
+        "argsIgnorePattern": "^_",
+        "destructuredArrayIgnorePattern": "^_$",
+        "ignoreRestSiblings": true
+      }
+    ],
+    "no-use-before-define": [
+      "error",
+      {
+        "functions": false,
+        "classes": true,
+        "variables": true
+      }
+    ],
+    "import/no-cycle": "error",
+    "unicorn/filename-case": [
+      "error",
+      {
+        "case": "kebabCase"
+      }
+    ],
+    "vitest/require-top-level-describe": "error"
+  }
+}

@@ -1,0 +1,1211 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "component": "UAccordion",
+      "language": "vue",
+      "name": "UAccordion",
+      "importPath": "",
+      "source": "src/runtime/components/Accordion.vue",
+      "template": "<UAccordion />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/accordion.md"
+    },
+    {
+      "component": "UAlert",
+      "language": "vue",
+      "name": "UAlert",
+      "importPath": "",
+      "source": "src/runtime/components/Alert.vue",
+      "template": "<UAlert color=\"{color}\" variant=\"{variant}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/alert.md"
+    },
+    {
+      "component": "UApp",
+      "language": "vue",
+      "name": "UApp",
+      "importPath": "",
+      "source": "src/runtime/components/App.vue",
+      "template": "<UApp />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/app.md"
+    },
+    {
+      "component": "UAuthForm",
+      "language": "vue",
+      "name": "UAuthForm",
+      "importPath": "",
+      "source": "src/runtime/components/AuthForm.vue",
+      "template": "<UAuthForm />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/auth-form.md"
+    },
+    {
+      "component": "UAvatar",
+      "language": "vue",
+      "name": "UAvatar",
+      "importPath": "",
+      "source": "src/runtime/components/Avatar.vue",
+      "template": "<UAvatar size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/avatar.md"
+    },
+    {
+      "component": "UAvatarGroup",
+      "language": "vue",
+      "name": "UAvatarGroup",
+      "importPath": "",
+      "source": "src/runtime/components/AvatarGroup.vue",
+      "template": "<UAvatarGroup size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/avatar-group.md"
+    },
+    {
+      "component": "UBadge",
+      "language": "vue",
+      "name": "UBadge",
+      "importPath": "",
+      "source": "src/runtime/components/Badge.vue",
+      "template": "<UBadge color=\"{color}\" variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/badge.md"
+    },
+    {
+      "component": "UBanner",
+      "language": "vue",
+      "name": "UBanner",
+      "importPath": "",
+      "source": "src/runtime/components/Banner.vue",
+      "template": "<UBanner color=\"{color}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/banner.md"
+    },
+    {
+      "component": "UBlogPost",
+      "language": "vue",
+      "name": "UBlogPost",
+      "importPath": "",
+      "source": "src/runtime/components/BlogPost.vue",
+      "template": "<UBlogPost variant=\"{variant}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/blog-post.md"
+    },
+    {
+      "component": "UBlogPosts",
+      "language": "vue",
+      "name": "UBlogPosts",
+      "importPath": "",
+      "source": "src/runtime/components/BlogPosts.vue",
+      "template": "<UBlogPosts />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/blog-posts.md"
+    },
+    {
+      "component": "UBreadcrumb",
+      "language": "vue",
+      "name": "UBreadcrumb",
+      "importPath": "",
+      "source": "src/runtime/components/Breadcrumb.vue",
+      "template": "<UBreadcrumb />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/breadcrumb.md"
+    },
+    {
+      "component": "UButton",
+      "language": "vue",
+      "name": "UButton",
+      "importPath": "",
+      "source": "src/runtime/components/Button.vue",
+      "template": "<UButton color=\"{color}\" variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/button.md"
+    },
+    {
+      "component": "UCalendar",
+      "language": "vue",
+      "name": "UCalendar",
+      "importPath": "",
+      "source": "src/runtime/components/Calendar.vue",
+      "template": "<UCalendar color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/calendar.md"
+    },
+    {
+      "component": "UCard",
+      "language": "vue",
+      "name": "UCard",
+      "importPath": "",
+      "source": "src/runtime/components/Card.vue",
+      "template": "<UCard />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/card.md"
+    },
+    {
+      "component": "UCarousel",
+      "language": "vue",
+      "name": "UCarousel",
+      "importPath": "",
+      "source": "src/runtime/components/Carousel.vue",
+      "template": "<UCarousel />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/carousel.md"
+    },
+    {
+      "component": "UChangelogVersion",
+      "language": "vue",
+      "name": "UChangelogVersion",
+      "importPath": "",
+      "source": "src/runtime/components/ChangelogVersion.vue",
+      "template": "<UChangelogVersion />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/changelog-version.md"
+    },
+    {
+      "component": "UChangelogVersions",
+      "language": "vue",
+      "name": "UChangelogVersions",
+      "importPath": "",
+      "source": "src/runtime/components/ChangelogVersions.vue",
+      "template": "<UChangelogVersions />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/changelog-versions.md"
+    },
+    {
+      "component": "UChart",
+      "language": "vue",
+      "name": "UChart",
+      "importPath": "",
+      "source": "src/runtime/components/Chart.vue",
+      "template": "<UChart />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chart.md"
+    },
+    {
+      "component": "UChatAttachment",
+      "language": "vue",
+      "name": "UChatAttachment",
+      "importPath": "",
+      "source": "src/runtime/components/ChatAttachment.vue",
+      "template": "<UChatAttachment />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-attachment.md"
+    },
+    {
+      "component": "UChatMessage",
+      "language": "vue",
+      "name": "UChatMessage",
+      "importPath": "",
+      "source": "src/runtime/components/ChatMessage.vue",
+      "template": "<UChatMessage variant=\"{variant}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-message.md"
+    },
+    {
+      "component": "UChatMessages",
+      "language": "vue",
+      "name": "UChatMessages",
+      "importPath": "",
+      "source": "src/runtime/components/ChatMessages.vue",
+      "template": "<UChatMessages />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-messages.md"
+    },
+    {
+      "component": "UChatPalette",
+      "language": "vue",
+      "name": "UChatPalette",
+      "importPath": "",
+      "source": "src/runtime/components/ChatPalette.vue",
+      "template": "<UChatPalette />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-palette.md"
+    },
+    {
+      "component": "UChatPrompt",
+      "language": "vue",
+      "name": "UChatPrompt",
+      "importPath": "",
+      "source": "src/runtime/components/ChatPrompt.vue",
+      "template": "<UChatPrompt variant=\"{variant}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-prompt.md"
+    },
+    {
+      "component": "UChatPromptSubmit",
+      "language": "vue",
+      "name": "UChatPromptSubmit",
+      "importPath": "",
+      "source": "src/runtime/components/ChatPromptSubmit.vue",
+      "template": "<UChatPromptSubmit status=\"{status}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-prompt-submit.md"
+    },
+    {
+      "component": "UChatReasoning",
+      "language": "vue",
+      "name": "UChatReasoning",
+      "importPath": "",
+      "source": "src/runtime/components/ChatReasoning.vue",
+      "template": "<UChatReasoning />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-reasoning.md"
+    },
+    {
+      "component": "UChatShimmer",
+      "language": "vue",
+      "name": "UChatShimmer",
+      "importPath": "",
+      "source": "src/runtime/components/ChatShimmer.vue",
+      "template": "<UChatShimmer />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-shimmer.md"
+    },
+    {
+      "component": "UChatTool",
+      "language": "vue",
+      "name": "UChatTool",
+      "importPath": "",
+      "source": "src/runtime/components/ChatTool.vue",
+      "template": "<UChatTool />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chat-tool.md"
+    },
+    {
+      "component": "UCheckbox",
+      "language": "vue",
+      "name": "UCheckbox",
+      "importPath": "",
+      "source": "src/runtime/components/Checkbox.vue",
+      "template": "<UCheckbox color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/checkbox.md"
+    },
+    {
+      "component": "UCheckboxGroup",
+      "language": "vue",
+      "name": "UCheckboxGroup",
+      "importPath": "",
+      "source": "src/runtime/components/CheckboxGroup.vue",
+      "template": "<UCheckboxGroup />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/checkbox-group.md"
+    },
+    {
+      "component": "UChip",
+      "language": "vue",
+      "name": "UChip",
+      "importPath": "",
+      "source": "src/runtime/components/Chip.vue",
+      "template": "<UChip color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/chip.md"
+    },
+    {
+      "component": "UCollapsible",
+      "language": "vue",
+      "name": "UCollapsible",
+      "importPath": "",
+      "source": "src/runtime/components/Collapsible.vue",
+      "template": "<UCollapsible />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/collapsible.md"
+    },
+    {
+      "component": "UColorModeAvatar",
+      "language": "vue",
+      "name": "UColorModeAvatar",
+      "importPath": "",
+      "source": "src/runtime/components/color-mode/ColorModeAvatar.vue",
+      "template": "<UColorModeAvatar />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/color-mode-avatar.md"
+    },
+    {
+      "component": "UColorModeButton",
+      "language": "vue",
+      "name": "UColorModeButton",
+      "importPath": "",
+      "source": "src/runtime/components/color-mode/ColorModeButton.vue",
+      "template": "<UColorModeButton />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/color-mode-button.md"
+    },
+    {
+      "component": "UColorModeImage",
+      "language": "vue",
+      "name": "UColorModeImage",
+      "importPath": "",
+      "source": "src/runtime/components/color-mode/ColorModeImage.vue",
+      "template": "<UColorModeImage />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/color-mode-image.md"
+    },
+    {
+      "component": "UColorModeSelect",
+      "language": "vue",
+      "name": "UColorModeSelect",
+      "importPath": "",
+      "source": "src/runtime/components/color-mode/ColorModeSelect.vue",
+      "template": "<UColorModeSelect />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/color-mode-select.md"
+    },
+    {
+      "component": "UColorModeSwitch",
+      "language": "vue",
+      "name": "UColorModeSwitch",
+      "importPath": "",
+      "source": "src/runtime/components/color-mode/ColorModeSwitch.vue",
+      "template": "<UColorModeSwitch />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/color-mode-switch.md"
+    },
+    {
+      "component": "UColorPicker",
+      "language": "vue",
+      "name": "UColorPicker",
+      "importPath": "",
+      "source": "src/runtime/components/ColorPicker.vue",
+      "template": "<UColorPicker size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/color-picker.md"
+    },
+    {
+      "component": "UCommandPalette",
+      "language": "vue",
+      "name": "UCommandPalette",
+      "importPath": "",
+      "source": "src/runtime/components/CommandPalette.vue",
+      "template": "<UCommandPalette />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/command-palette.md"
+    },
+    {
+      "component": "UContainer",
+      "language": "vue",
+      "name": "UContainer",
+      "importPath": "",
+      "source": "src/runtime/components/Container.vue",
+      "template": "<UContainer />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/container.md"
+    },
+    {
+      "component": "UContentNavigation",
+      "language": "vue",
+      "name": "UContentNavigation",
+      "importPath": "",
+      "source": "src/runtime/components/content/ContentNavigation.vue",
+      "template": "<UContentNavigation />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/content-navigation.md"
+    },
+    {
+      "component": "UContentSearch",
+      "language": "vue",
+      "name": "UContentSearch",
+      "importPath": "",
+      "source": "src/runtime/components/content/ContentSearch.vue",
+      "template": "<UContentSearch />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/content-search.md"
+    },
+    {
+      "component": "UContentSearchButton",
+      "language": "vue",
+      "name": "UContentSearchButton",
+      "importPath": "",
+      "source": "src/runtime/components/content/ContentSearchButton.vue",
+      "template": "<UContentSearchButton />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/content-search-button.md"
+    },
+    {
+      "component": "UContentSurround",
+      "language": "vue",
+      "name": "UContentSurround",
+      "importPath": "",
+      "source": "src/runtime/components/content/ContentSurround.vue",
+      "template": "<UContentSurround />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/content-surround.md"
+    },
+    {
+      "component": "UContentToc",
+      "language": "vue",
+      "name": "UContentToc",
+      "importPath": "",
+      "source": "src/runtime/components/content/ContentToc.vue",
+      "template": "<UContentToc />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/content-toc.md"
+    },
+    {
+      "component": "UContextMenu",
+      "language": "vue",
+      "name": "UContextMenu",
+      "importPath": "",
+      "source": "src/runtime/components/ContextMenu.vue",
+      "template": "<UContextMenu />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/context-menu.md"
+    },
+    {
+      "component": "UDashboardGroup",
+      "language": "vue",
+      "name": "UDashboardGroup",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardGroup.vue",
+      "template": "<UDashboardGroup />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-group.md"
+    },
+    {
+      "component": "UDashboardNavbar",
+      "language": "vue",
+      "name": "UDashboardNavbar",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardNavbar.vue",
+      "template": "<UDashboardNavbar />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-navbar.md"
+    },
+    {
+      "component": "UDashboardPanel",
+      "language": "vue",
+      "name": "UDashboardPanel",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardPanel.vue",
+      "template": "<UDashboardPanel />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-panel.md"
+    },
+    {
+      "component": "UDashboardResizeHandle",
+      "language": "vue",
+      "name": "UDashboardResizeHandle",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardResizeHandle.vue",
+      "template": "<UDashboardResizeHandle />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-resize-handle.md"
+    },
+    {
+      "component": "UDashboardSearch",
+      "language": "vue",
+      "name": "UDashboardSearch",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardSearch.vue",
+      "template": "<UDashboardSearch />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-search.md"
+    },
+    {
+      "component": "UDashboardSearchButton",
+      "language": "vue",
+      "name": "UDashboardSearchButton",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardSearchButton.vue",
+      "template": "<UDashboardSearchButton />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-search-button.md"
+    },
+    {
+      "component": "UDashboardSidebar",
+      "language": "vue",
+      "name": "UDashboardSidebar",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardSidebar.vue",
+      "template": "<UDashboardSidebar />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-sidebar.md"
+    },
+    {
+      "component": "UDashboardSidebarCollapse",
+      "language": "vue",
+      "name": "UDashboardSidebarCollapse",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardSidebarCollapse.vue",
+      "template": "<UDashboardSidebarCollapse />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-sidebar-collapse.md"
+    },
+    {
+      "component": "UDashboardSidebarToggle",
+      "language": "vue",
+      "name": "UDashboardSidebarToggle",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardSidebarToggle.vue",
+      "template": "<UDashboardSidebarToggle />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-sidebar-toggle.md"
+    },
+    {
+      "component": "UDashboardToolbar",
+      "language": "vue",
+      "name": "UDashboardToolbar",
+      "importPath": "",
+      "source": "src/runtime/components/DashboardToolbar.vue",
+      "template": "<UDashboardToolbar />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dashboard-toolbar.md"
+    },
+    {
+      "component": "UDrawer",
+      "language": "vue",
+      "name": "UDrawer",
+      "importPath": "",
+      "source": "src/runtime/components/Drawer.vue",
+      "template": "<UDrawer />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/drawer.md"
+    },
+    {
+      "component": "UDropdownMenu",
+      "language": "vue",
+      "name": "UDropdownMenu",
+      "importPath": "",
+      "source": "src/runtime/components/DropdownMenu.vue",
+      "template": "<UDropdownMenu size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/dropdown-menu.md"
+    },
+    {
+      "component": "UEditor",
+      "language": "vue",
+      "name": "UEditor",
+      "importPath": "",
+      "source": "src/runtime/components/Editor.vue",
+      "template": "<UEditor />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/editor.md"
+    },
+    {
+      "component": "UEditorDragHandle",
+      "language": "vue",
+      "name": "UEditorDragHandle",
+      "importPath": "",
+      "source": "src/runtime/components/EditorDragHandle.vue",
+      "template": "<UEditorDragHandle />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/editor-drag-handle.md"
+    },
+    {
+      "component": "UEditorEmojiMenu",
+      "language": "vue",
+      "name": "UEditorEmojiMenu",
+      "importPath": "",
+      "source": "src/runtime/components/EditorEmojiMenu.vue",
+      "template": "<UEditorEmojiMenu />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/editor-emoji-menu.md"
+    },
+    {
+      "component": "UEditorMentionMenu",
+      "language": "vue",
+      "name": "UEditorMentionMenu",
+      "importPath": "",
+      "source": "src/runtime/components/EditorMentionMenu.vue",
+      "template": "<UEditorMentionMenu />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/editor-mention-menu.md"
+    },
+    {
+      "component": "UEditorSuggestionMenu",
+      "language": "vue",
+      "name": "UEditorSuggestionMenu",
+      "importPath": "",
+      "source": "src/runtime/components/EditorSuggestionMenu.vue",
+      "template": "<UEditorSuggestionMenu />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/editor-suggestion-menu.md"
+    },
+    {
+      "component": "UEditorToolbar",
+      "language": "vue",
+      "name": "UEditorToolbar",
+      "importPath": "",
+      "source": "src/runtime/components/EditorToolbar.vue",
+      "template": "<UEditorToolbar />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/editor-toolbar.md"
+    },
+    {
+      "component": "UEmpty",
+      "language": "vue",
+      "name": "UEmpty",
+      "importPath": "",
+      "source": "src/runtime/components/Empty.vue",
+      "template": "<UEmpty />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/empty.md"
+    },
+    {
+      "component": "UError",
+      "language": "vue",
+      "name": "UError",
+      "importPath": "",
+      "source": "src/runtime/components/Error.vue",
+      "template": "<UError />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/error.md"
+    },
+    {
+      "component": "UFieldGroup",
+      "language": "vue",
+      "name": "UFieldGroup",
+      "importPath": "",
+      "source": "src/runtime/components/FieldGroup.vue",
+      "template": "<UFieldGroup size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/field-group.md"
+    },
+    {
+      "component": "UFileUpload",
+      "language": "vue",
+      "name": "UFileUpload",
+      "importPath": "",
+      "source": "src/runtime/components/FileUpload.vue",
+      "template": "<UFileUpload variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/file-upload.md"
+    },
+    {
+      "component": "UFooter",
+      "language": "vue",
+      "name": "UFooter",
+      "importPath": "",
+      "source": "src/runtime/components/Footer.vue",
+      "template": "<UFooter />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/footer.md"
+    },
+    {
+      "component": "UFooterColumns",
+      "language": "vue",
+      "name": "UFooterColumns",
+      "importPath": "",
+      "source": "src/runtime/components/FooterColumns.vue",
+      "template": "<UFooterColumns />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/footer-columns.md"
+    },
+    {
+      "component": "UForm",
+      "language": "vue",
+      "name": "UForm",
+      "importPath": "",
+      "source": "src/runtime/components/Form.vue",
+      "template": "<UForm />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/form.md"
+    },
+    {
+      "component": "UFormField",
+      "language": "vue",
+      "name": "UFormField",
+      "importPath": "",
+      "source": "src/runtime/components/FormField.vue",
+      "template": "<UFormField size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/form-field.md"
+    },
+    {
+      "component": "UHeader",
+      "language": "vue",
+      "name": "UHeader",
+      "importPath": "",
+      "source": "src/runtime/components/Header.vue",
+      "template": "<UHeader />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/header.md"
+    },
+    {
+      "component": "UIcon",
+      "language": "vue",
+      "name": "UIcon",
+      "importPath": "",
+      "source": "src/runtime/components/Icon.vue",
+      "template": "<UIcon />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/icon.md"
+    },
+    {
+      "component": "UInput",
+      "language": "vue",
+      "name": "UInput",
+      "importPath": "",
+      "source": "src/runtime/components/Input.vue",
+      "template": "<UInput color=\"{color}\" variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/input.md"
+    },
+    {
+      "component": "UInputDate",
+      "language": "vue",
+      "name": "UInputDate",
+      "importPath": "",
+      "source": "src/runtime/components/InputDate.vue",
+      "template": "<UInputDate />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/input-date.md"
+    },
+    {
+      "component": "UInputMenu",
+      "language": "vue",
+      "name": "UInputMenu",
+      "importPath": "",
+      "source": "src/runtime/components/InputMenu.vue",
+      "template": "<UInputMenu size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/input-menu.md"
+    },
+    {
+      "component": "UInputNumber",
+      "language": "vue",
+      "name": "UInputNumber",
+      "importPath": "",
+      "source": "src/runtime/components/InputNumber.vue",
+      "template": "<UInputNumber color=\"{color}\" variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/input-number.md"
+    },
+    {
+      "component": "UInputRating",
+      "language": "vue",
+      "name": "UInputRating",
+      "importPath": "",
+      "source": "src/runtime/components/InputRating.vue",
+      "template": "<UInputRating />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/input-rating.md"
+    },
+    {
+      "component": "UInputTags",
+      "language": "vue",
+      "name": "UInputTags",
+      "importPath": "",
+      "source": "src/runtime/components/InputTags.vue",
+      "template": "<UInputTags variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/input-tags.md"
+    },
+    {
+      "component": "UInputTime",
+      "language": "vue",
+      "name": "UInputTime",
+      "importPath": "",
+      "source": "src/runtime/components/InputTime.vue",
+      "template": "<UInputTime />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/input-time.md"
+    },
+    {
+      "component": "UKbd",
+      "language": "vue",
+      "name": "UKbd",
+      "importPath": "",
+      "source": "src/runtime/components/Kbd.vue",
+      "template": "<UKbd variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/kbd.md"
+    },
+    {
+      "component": "ULink",
+      "language": "vue",
+      "name": "ULink",
+      "importPath": "",
+      "source": "src/runtime/components/Link.vue",
+      "template": "<ULink />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/link.md"
+    },
+    {
+      "component": "UListbox",
+      "language": "vue",
+      "name": "UListbox",
+      "importPath": "",
+      "source": "src/runtime/components/Listbox.vue",
+      "template": "<UListbox />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/listbox.md"
+    },
+    {
+      "component": "ULocaleSelect",
+      "language": "vue",
+      "name": "ULocaleSelect",
+      "importPath": "",
+      "source": "src/runtime/components/locale/LocaleSelect.vue",
+      "template": "<ULocaleSelect />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/locale-select.md"
+    },
+    {
+      "component": "UMain",
+      "language": "vue",
+      "name": "UMain",
+      "importPath": "",
+      "source": "src/runtime/components/Main.vue",
+      "template": "<UMain />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/main.md"
+    },
+    {
+      "component": "UMarquee",
+      "language": "vue",
+      "name": "UMarquee",
+      "importPath": "",
+      "source": "src/runtime/components/Marquee.vue",
+      "template": "<UMarquee />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/marquee.md"
+    },
+    {
+      "component": "UModal",
+      "language": "vue",
+      "name": "UModal",
+      "importPath": "",
+      "source": "src/runtime/components/Modal.vue",
+      "template": "<UModal />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/modal.md"
+    },
+    {
+      "component": "UNavigationMenu",
+      "language": "vue",
+      "name": "UNavigationMenu",
+      "importPath": "",
+      "source": "src/runtime/components/NavigationMenu.vue",
+      "template": "<UNavigationMenu />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/navigation-menu.md"
+    },
+    {
+      "component": "UPage",
+      "language": "vue",
+      "name": "UPage",
+      "importPath": "",
+      "source": "src/runtime/components/Page.vue",
+      "template": "<UPage />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page.md"
+    },
+    {
+      "component": "UPageAnchors",
+      "language": "vue",
+      "name": "UPageAnchors",
+      "importPath": "",
+      "source": "src/runtime/components/PageAnchors.vue",
+      "template": "<UPageAnchors />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-anchors.md"
+    },
+    {
+      "component": "UPageAside",
+      "language": "vue",
+      "name": "UPageAside",
+      "importPath": "",
+      "source": "src/runtime/components/PageAside.vue",
+      "template": "<UPageAside />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-aside.md"
+    },
+    {
+      "component": "UPageBody",
+      "language": "vue",
+      "name": "UPageBody",
+      "importPath": "",
+      "source": "src/runtime/components/PageBody.vue",
+      "template": "<UPageBody />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-body.md"
+    },
+    {
+      "component": "UPageCard",
+      "language": "vue",
+      "name": "UPageCard",
+      "importPath": "",
+      "source": "src/runtime/components/PageCard.vue",
+      "template": "<UPageCard variant=\"{variant}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-card.md"
+    },
+    {
+      "component": "UPageColumns",
+      "language": "vue",
+      "name": "UPageColumns",
+      "importPath": "",
+      "source": "src/runtime/components/PageColumns.vue",
+      "template": "<UPageColumns />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-columns.md"
+    },
+    {
+      "component": "UPageCTA",
+      "language": "vue",
+      "name": "UPageCTA",
+      "importPath": "",
+      "source": "src/runtime/components/PageCTA.vue",
+      "template": "<UPageCTA variant=\"{variant}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-cta.md"
+    },
+    {
+      "component": "UPageFeature",
+      "language": "vue",
+      "name": "UPageFeature",
+      "importPath": "",
+      "source": "src/runtime/components/PageFeature.vue",
+      "template": "<UPageFeature />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-feature.md"
+    },
+    {
+      "component": "UPageGrid",
+      "language": "vue",
+      "name": "UPageGrid",
+      "importPath": "",
+      "source": "src/runtime/components/PageGrid.vue",
+      "template": "<UPageGrid />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-grid.md"
+    },
+    {
+      "component": "UPageHeader",
+      "language": "vue",
+      "name": "UPageHeader",
+      "importPath": "",
+      "source": "src/runtime/components/PageHeader.vue",
+      "template": "<UPageHeader />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-header.md"
+    },
+    {
+      "component": "UPageHero",
+      "language": "vue",
+      "name": "UPageHero",
+      "importPath": "",
+      "source": "src/runtime/components/PageHero.vue",
+      "template": "<UPageHero />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-hero.md"
+    },
+    {
+      "component": "UPageLinks",
+      "language": "vue",
+      "name": "UPageLinks",
+      "importPath": "",
+      "source": "src/runtime/components/PageLinks.vue",
+      "template": "<UPageLinks />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-links.md"
+    },
+    {
+      "component": "UPageList",
+      "language": "vue",
+      "name": "UPageList",
+      "importPath": "",
+      "source": "src/runtime/components/PageList.vue",
+      "template": "<UPageList />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-list.md"
+    },
+    {
+      "component": "UPageLogos",
+      "language": "vue",
+      "name": "UPageLogos",
+      "importPath": "",
+      "source": "src/runtime/components/PageLogos.vue",
+      "template": "<UPageLogos />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-logos.md"
+    },
+    {
+      "component": "UPageSection",
+      "language": "vue",
+      "name": "UPageSection",
+      "importPath": "",
+      "source": "src/runtime/components/PageSection.vue",
+      "template": "<UPageSection />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/page-section.md"
+    },
+    {
+      "component": "UPagination",
+      "language": "vue",
+      "name": "UPagination",
+      "importPath": "",
+      "source": "src/runtime/components/Pagination.vue",
+      "template": "<UPagination />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/pagination.md"
+    },
+    {
+      "component": "UPinInput",
+      "language": "vue",
+      "name": "UPinInput",
+      "importPath": "",
+      "source": "src/runtime/components/PinInput.vue",
+      "template": "<UPinInput size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/pin-input.md"
+    },
+    {
+      "component": "UPopover",
+      "language": "vue",
+      "name": "UPopover",
+      "importPath": "",
+      "source": "src/runtime/components/Popover.vue",
+      "template": "<UPopover />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/popover.md"
+    },
+    {
+      "component": "UPricingPlan",
+      "language": "vue",
+      "name": "UPricingPlan",
+      "importPath": "",
+      "source": "src/runtime/components/PricingPlan.vue",
+      "template": "<UPricingPlan variant=\"{variant}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/pricing-plan.md"
+    },
+    {
+      "component": "UPricingPlans",
+      "language": "vue",
+      "name": "UPricingPlans",
+      "importPath": "",
+      "source": "src/runtime/components/PricingPlans.vue",
+      "template": "<UPricingPlans />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/pricing-plans.md"
+    },
+    {
+      "component": "UPricingTable",
+      "language": "vue",
+      "name": "UPricingTable",
+      "importPath": "",
+      "source": "src/runtime/components/PricingTable.vue",
+      "template": "<UPricingTable />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/pricing-table.md"
+    },
+    {
+      "component": "UProgress",
+      "language": "vue",
+      "name": "UProgress",
+      "importPath": "",
+      "source": "src/runtime/components/Progress.vue",
+      "template": "<UProgress color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/progress.md"
+    },
+    {
+      "component": "UProgressGroup",
+      "language": "vue",
+      "name": "UProgressGroup",
+      "importPath": "",
+      "source": "src/runtime/components/ProgressGroup.vue",
+      "template": "<UProgressGroup />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/progress-group.md"
+    },
+    {
+      "component": "URadioGroup",
+      "language": "vue",
+      "name": "URadioGroup",
+      "importPath": "",
+      "source": "src/runtime/components/RadioGroup.vue",
+      "template": "<URadioGroup size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/radio-group.md"
+    },
+    {
+      "component": "UScrollArea",
+      "language": "vue",
+      "name": "UScrollArea",
+      "importPath": "",
+      "source": "src/runtime/components/ScrollArea.vue",
+      "template": "<UScrollArea />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/scroll-area.md"
+    },
+    {
+      "component": "USelect",
+      "language": "vue",
+      "name": "USelect",
+      "importPath": "",
+      "source": "src/runtime/components/Select.vue",
+      "template": "<USelect color=\"{color}\" variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/select.md"
+    },
+    {
+      "component": "USelectMenu",
+      "language": "vue",
+      "name": "USelectMenu",
+      "importPath": "",
+      "source": "src/runtime/components/SelectMenu.vue",
+      "template": "<USelectMenu />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/select-menu.md"
+    },
+    {
+      "component": "USeparator",
+      "language": "vue",
+      "name": "USeparator",
+      "importPath": "",
+      "source": "src/runtime/components/Separator.vue",
+      "template": "<USeparator color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/separator.md"
+    },
+    {
+      "component": "USidebar",
+      "language": "vue",
+      "name": "USidebar",
+      "importPath": "",
+      "source": "src/runtime/components/Sidebar.vue",
+      "template": "<USidebar />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/sidebar.md"
+    },
+    {
+      "component": "USkeleton",
+      "language": "vue",
+      "name": "USkeleton",
+      "importPath": "",
+      "source": "src/runtime/components/Skeleton.vue",
+      "template": "<USkeleton />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/skeleton.md"
+    },
+    {
+      "component": "USlideover",
+      "language": "vue",
+      "name": "USlideover",
+      "importPath": "",
+      "source": "src/runtime/components/Slideover.vue",
+      "template": "<USlideover />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/slideover.md"
+    },
+    {
+      "component": "USlider",
+      "language": "vue",
+      "name": "USlider",
+      "importPath": "",
+      "source": "src/runtime/components/Slider.vue",
+      "template": "<USlider color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/slider.md"
+    },
+    {
+      "component": "USplitter",
+      "language": "vue",
+      "name": "USplitter",
+      "importPath": "",
+      "source": "src/runtime/components/Splitter.vue",
+      "template": "<USplitter />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/splitter.md"
+    },
+    {
+      "component": "UStepper",
+      "language": "vue",
+      "name": "UStepper",
+      "importPath": "",
+      "source": "src/runtime/components/Stepper.vue",
+      "template": "<UStepper color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/stepper.md"
+    },
+    {
+      "component": "USwitch",
+      "language": "vue",
+      "name": "USwitch",
+      "importPath": "",
+      "source": "src/runtime/components/Switch.vue",
+      "template": "<USwitch color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/switch.md"
+    },
+    {
+      "component": "UTable",
+      "language": "vue",
+      "name": "UTable",
+      "importPath": "",
+      "source": "src/runtime/components/Table.vue",
+      "template": "<UTable />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/table.md"
+    },
+    {
+      "component": "UTabs",
+      "language": "vue",
+      "name": "UTabs",
+      "importPath": "",
+      "source": "src/runtime/components/Tabs.vue",
+      "template": "<UTabs color=\"{color}\" variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/tabs.md"
+    },
+    {
+      "component": "UTextarea",
+      "language": "vue",
+      "name": "UTextarea",
+      "importPath": "",
+      "source": "src/runtime/components/Textarea.vue",
+      "template": "<UTextarea color=\"{color}\" variant=\"{variant}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/textarea.md"
+    },
+    {
+      "component": "UTheme",
+      "language": "vue",
+      "name": "UTheme",
+      "importPath": "",
+      "source": "src/runtime/components/Theme.vue",
+      "template": "<UTheme />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/theme.md"
+    },
+    {
+      "component": "UTimeline",
+      "language": "vue",
+      "name": "UTimeline",
+      "importPath": "",
+      "source": "src/runtime/components/Timeline.vue",
+      "template": "<UTimeline color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/timeline.md"
+    },
+    {
+      "component": "UToast",
+      "language": "vue",
+      "name": "UToast",
+      "importPath": "",
+      "source": "src/runtime/components/Toast.vue",
+      "template": "<UToast color=\"{color}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/toast.md"
+    },
+    {
+      "component": "UToggle",
+      "language": "vue",
+      "name": "UToggle",
+      "importPath": "",
+      "source": "src/runtime/components/Toggle.vue",
+      "template": "<UToggle />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/toggle.md"
+    },
+    {
+      "component": "UToggleGroup",
+      "language": "vue",
+      "name": "UToggleGroup",
+      "importPath": "",
+      "source": "src/runtime/components/ToggleGroup.vue",
+      "template": "<UToggleGroup />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/toggle-group.md"
+    },
+    {
+      "component": "UTooltip",
+      "language": "vue",
+      "name": "UTooltip",
+      "importPath": "",
+      "source": "src/runtime/components/Tooltip.vue",
+      "template": "<UTooltip />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/tooltip.md"
+    },
+    {
+      "component": "UTree",
+      "language": "vue",
+      "name": "UTree",
+      "importPath": "",
+      "source": "src/runtime/components/Tree.vue",
+      "template": "<UTree color=\"{color}\" size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/tree.md"
+    },
+    {
+      "component": "UUser",
+      "language": "vue",
+      "name": "UUser",
+      "importPath": "",
+      "source": "src/runtime/components/User.vue",
+      "template": "<UUser size=\"{size}\" />",
+      "notes": "Nuxt auto-import. https://ui.nuxt.com/raw/docs/components/user.md"
+    }
+  ]
+}

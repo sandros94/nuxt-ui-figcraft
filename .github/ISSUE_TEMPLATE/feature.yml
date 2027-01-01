@@ -1,0 +1,14 @@
+name: Suggest an improvement
+description: Propose a component, theme or workflow change.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to accomplish?
+      description: Describe the workflow and any workaround. Use only public examples.
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Relevant Nuxt UI component or upstream documentation

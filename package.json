@@ -1,0 +1,29 @@
+{
+  "name": "nuxt-ui-figcraft",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.28.11",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "lint": "oxlint scripts tests && oxfmt --check scripts tests",
+    "format": "oxfmt scripts tests",
+    "test": "node --test tests/*.test.mjs",
+    "test:unit": "node --test tests/served-markdown.test.mjs tests/release.test.mjs tests/planning.test.mjs",
+    "build:plugin": "node scripts/build-plugin.mjs",
+    "docs:check": "node scripts/check-docs.mjs",
+    "docs:sync": "node scripts/sync.mjs",
+    "docs:embed": "node scripts/embed.mjs",
+    "pack:library": "node scripts/pack.mjs library",
+    "pack:plugin": "node scripts/pack.mjs plugin",
+    "preview:library": "node scripts/pack.mjs library --preview && node scripts/verify.mjs library --preview",
+    "verify:library": "node scripts/verify.mjs library",
+    "verify:plugin": "node scripts/verify.mjs plugin"
+  },
+  "devDependencies": {
+    "fflate": "0.8.4",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0"
+  }
+}

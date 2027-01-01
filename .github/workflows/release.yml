@@ -1,0 +1,35 @@
+name: Releases
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      initial:
+        description: Publish the first release or refresh draft PRs
+        required: true
+        type: choice
+        options: [refresh, library, plugin]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/ci.yml
+
+  product:
+    needs: check
+    if: needs.check.outputs.full == 'true'
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [library, plugin]
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    uses: ./.github/workflows/product.yml
+    with:
+      product: ${{ matrix.product }}
+      initial: ${{ inputs.initial || 'refresh' }}

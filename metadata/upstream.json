@@ -1,0 +1,1255 @@
+[
+  {
+    "name": "UAccordion",
+    "source": "src/runtime/components/Accordion.vue",
+    "category": "data",
+    "slug": "accordion",
+    "theme": "src/theme/accordion.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UAlert",
+    "source": "src/runtime/components/Alert.vue",
+    "category": "element",
+    "slug": "alert",
+    "theme": "src/theme/alert.ts",
+    "defaults": {
+      "color": "primary",
+      "variant": "solid"
+    }
+  },
+  {
+    "name": "UApp",
+    "source": "src/runtime/components/App.vue",
+    "category": "layout",
+    "slug": "app",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UAuthForm",
+    "source": "src/runtime/components/AuthForm.vue",
+    "category": "page",
+    "slug": "auth-form",
+    "theme": "src/theme/auth-form.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UAvatar",
+    "source": "src/runtime/components/Avatar.vue",
+    "category": "element",
+    "slug": "avatar",
+    "theme": "src/theme/avatar.ts",
+    "defaults": {
+      "size": "md",
+      "color": "neutral"
+    }
+  },
+  {
+    "name": "UAvatarGroup",
+    "source": "src/runtime/components/AvatarGroup.vue",
+    "category": "element",
+    "slug": "avatar-group",
+    "theme": "src/theme/avatar-group.ts",
+    "defaults": {
+      "size": "md",
+      "color": "neutral"
+    }
+  },
+  {
+    "name": "UBadge",
+    "source": "src/runtime/components/Badge.vue",
+    "category": "element",
+    "slug": "badge",
+    "theme": "src/theme/badge.ts",
+    "defaults": {
+      "color": "primary",
+      "variant": "solid",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UBanner",
+    "source": "src/runtime/components/Banner.vue",
+    "category": "element",
+    "slug": "banner",
+    "theme": "src/theme/banner.ts",
+    "defaults": {
+      "color": "primary"
+    }
+  },
+  {
+    "name": "UBlogPost",
+    "source": "src/runtime/components/BlogPost.vue",
+    "category": "page",
+    "slug": "blog-post",
+    "theme": "src/theme/blog-post.ts",
+    "defaults": {
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UBlogPosts",
+    "source": "src/runtime/components/BlogPosts.vue",
+    "category": "page",
+    "slug": "blog-posts",
+    "theme": "src/theme/blog-posts.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UBreadcrumb",
+    "source": "src/runtime/components/Breadcrumb.vue",
+    "category": "navigation",
+    "slug": "breadcrumb",
+    "theme": "src/theme/breadcrumb.ts",
+    "defaults": {
+      "color": "primary"
+    }
+  },
+  {
+    "name": "UButton",
+    "source": "src/runtime/components/Button.vue",
+    "category": "element",
+    "slug": "button",
+    "theme": "src/theme/button.ts",
+    "defaults": {
+      "color": "primary",
+      "variant": "solid",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UCalendar",
+    "source": "src/runtime/components/Calendar.vue",
+    "category": "element",
+    "slug": "calendar",
+    "theme": "src/theme/calendar.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "solid",
+      "view": "day"
+    }
+  },
+  {
+    "name": "UCard",
+    "source": "src/runtime/components/Card.vue",
+    "category": "element",
+    "slug": "card",
+    "theme": "src/theme/card.ts",
+    "defaults": {
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UCarousel",
+    "source": "src/runtime/components/Carousel.vue",
+    "category": "data",
+    "slug": "carousel",
+    "theme": "src/theme/carousel.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChangelogVersion",
+    "source": "src/runtime/components/ChangelogVersion.vue",
+    "category": "page",
+    "slug": "changelog-version",
+    "theme": "src/theme/changelog-version.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChangelogVersions",
+    "source": "src/runtime/components/ChangelogVersions.vue",
+    "category": "page",
+    "slug": "changelog-versions",
+    "theme": "src/theme/changelog-versions.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChart",
+    "source": "src/runtime/components/Chart.vue",
+    "category": "data",
+    "slug": "chart",
+    "theme": "src/theme/chart.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChatAttachment",
+    "source": "src/runtime/components/ChatAttachment.vue",
+    "category": "chat",
+    "slug": "chat-attachment",
+    "theme": "src/theme/chat-attachment.ts",
+    "defaults": {
+      "size": "md",
+      "orientation": "horizontal",
+      "status": "idle",
+      "variant": "card"
+    }
+  },
+  {
+    "name": "UChatMessage",
+    "source": "src/runtime/components/ChatMessage.vue",
+    "category": "chat",
+    "slug": "chat-message",
+    "theme": "src/theme/chat-message.ts",
+    "defaults": {
+      "side": "left",
+      "variant": "naked",
+      "color": "neutral"
+    }
+  },
+  {
+    "name": "UChatMessages",
+    "source": "src/runtime/components/ChatMessages.vue",
+    "category": "chat",
+    "slug": "chat-messages",
+    "theme": "src/theme/chat-messages.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChatPalette",
+    "source": "src/runtime/components/ChatPalette.vue",
+    "category": "chat",
+    "slug": "chat-palette",
+    "theme": "src/theme/chat-palette.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChatPrompt",
+    "source": "src/runtime/components/ChatPrompt.vue",
+    "category": "chat",
+    "slug": "chat-prompt",
+    "theme": "src/theme/chat-prompt.ts",
+    "defaults": {
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UChatPromptSubmit",
+    "source": "src/runtime/components/ChatPromptSubmit.vue",
+    "category": "chat",
+    "slug": "chat-prompt-submit",
+    "theme": "src/theme/chat-prompt-submit.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChatReasoning",
+    "source": "src/runtime/components/ChatReasoning.vue",
+    "category": "chat",
+    "slug": "chat-reasoning",
+    "theme": "src/theme/chat-reasoning.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChatShimmer",
+    "source": "src/runtime/components/ChatShimmer.vue",
+    "category": "chat",
+    "slug": "chat-shimmer",
+    "theme": "src/theme/chat-shimmer.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UChatTool",
+    "source": "src/runtime/components/ChatTool.vue",
+    "category": "chat",
+    "slug": "chat-tool",
+    "theme": "src/theme/chat-tool.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UCheckbox",
+    "source": "src/runtime/components/Checkbox.vue",
+    "category": "form",
+    "slug": "checkbox",
+    "theme": "src/theme/checkbox.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "list",
+      "indicator": "start"
+    }
+  },
+  {
+    "name": "UCheckboxGroup",
+    "source": "src/runtime/components/CheckboxGroup.vue",
+    "category": "form",
+    "slug": "checkbox-group",
+    "theme": "src/theme/checkbox-group.ts",
+    "defaults": {
+      "size": "md",
+      "variant": "list",
+      "color": "primary"
+    }
+  },
+  {
+    "name": "UChip",
+    "source": "src/runtime/components/Chip.vue",
+    "category": "element",
+    "slug": "chip",
+    "theme": "src/theme/chip.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "position": "top-right"
+    }
+  },
+  {
+    "name": "UCollapsible",
+    "source": "src/runtime/components/Collapsible.vue",
+    "category": "element",
+    "slug": "collapsible",
+    "theme": "src/theme/collapsible.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UColorPicker",
+    "source": "src/runtime/components/ColorPicker.vue",
+    "category": "form",
+    "slug": "color-picker",
+    "theme": "src/theme/color-picker.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UCommandPalette",
+    "source": "src/runtime/components/CommandPalette.vue",
+    "category": "navigation",
+    "slug": "command-palette",
+    "theme": "src/theme/command-palette.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UContainer",
+    "source": "src/runtime/components/Container.vue",
+    "category": "layout",
+    "slug": "container",
+    "theme": "src/theme/container.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UContextMenu",
+    "source": "src/runtime/components/ContextMenu.vue",
+    "category": "overlay",
+    "slug": "context-menu",
+    "theme": "src/theme/context-menu.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UDashboardGroup",
+    "source": "src/runtime/components/DashboardGroup.vue",
+    "category": "dashboard",
+    "slug": "dashboard-group",
+    "theme": "src/theme/dashboard-group.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardNavbar",
+    "source": "src/runtime/components/DashboardNavbar.vue",
+    "category": "dashboard",
+    "slug": "dashboard-navbar",
+    "theme": "src/theme/dashboard-navbar.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardPanel",
+    "source": "src/runtime/components/DashboardPanel.vue",
+    "category": "dashboard",
+    "slug": "dashboard-panel",
+    "theme": "src/theme/dashboard-panel.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardResizeHandle",
+    "source": "src/runtime/components/DashboardResizeHandle.vue",
+    "category": "dashboard",
+    "slug": "dashboard-resize-handle",
+    "theme": "src/theme/dashboard-resize-handle.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardSearch",
+    "source": "src/runtime/components/DashboardSearch.vue",
+    "category": "dashboard",
+    "slug": "dashboard-search",
+    "theme": "src/theme/dashboard-search.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UDashboardSearchButton",
+    "source": "src/runtime/components/DashboardSearchButton.vue",
+    "category": "dashboard",
+    "slug": "dashboard-search-button",
+    "theme": "src/theme/dashboard-search-button.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardSidebar",
+    "source": "src/runtime/components/DashboardSidebar.vue",
+    "category": "dashboard",
+    "slug": "dashboard-sidebar",
+    "theme": "src/theme/dashboard-sidebar.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardSidebarCollapse",
+    "source": "src/runtime/components/DashboardSidebarCollapse.vue",
+    "category": "dashboard",
+    "slug": "dashboard-sidebar-collapse",
+    "theme": "src/theme/dashboard-sidebar-collapse.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardSidebarToggle",
+    "source": "src/runtime/components/DashboardSidebarToggle.vue",
+    "category": "dashboard",
+    "slug": "dashboard-sidebar-toggle",
+    "theme": "src/theme/dashboard-sidebar-toggle.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDashboardToolbar",
+    "source": "src/runtime/components/DashboardToolbar.vue",
+    "category": "dashboard",
+    "slug": "dashboard-toolbar",
+    "theme": "src/theme/dashboard-toolbar.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDrawer",
+    "source": "src/runtime/components/Drawer.vue",
+    "category": "overlay",
+    "slug": "drawer",
+    "theme": "src/theme/drawer.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UDropdownMenu",
+    "source": "src/runtime/components/DropdownMenu.vue",
+    "category": "overlay",
+    "slug": "dropdown-menu",
+    "theme": "src/theme/dropdown-menu.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UEditor",
+    "source": "src/runtime/components/Editor.vue",
+    "category": "editor",
+    "slug": "editor",
+    "theme": "src/theme/editor.ts",
+    "defaults": {
+      "placeholderMode": "everyLine"
+    }
+  },
+  {
+    "name": "UEditorDragHandle",
+    "source": "src/runtime/components/EditorDragHandle.vue",
+    "category": "editor",
+    "slug": "editor-drag-handle",
+    "theme": "src/theme/editor-drag-handle.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UEditorEmojiMenu",
+    "source": "src/runtime/components/EditorEmojiMenu.vue",
+    "category": "editor",
+    "slug": "editor-emoji-menu",
+    "theme": "src/theme/editor-emoji-menu.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UEditorMentionMenu",
+    "source": "src/runtime/components/EditorMentionMenu.vue",
+    "category": "editor",
+    "slug": "editor-mention-menu",
+    "theme": "src/theme/editor-mention-menu.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UEditorSuggestionMenu",
+    "source": "src/runtime/components/EditorSuggestionMenu.vue",
+    "category": "editor",
+    "slug": "editor-suggestion-menu",
+    "theme": "src/theme/editor-suggestion-menu.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UEditorToolbar",
+    "source": "src/runtime/components/EditorToolbar.vue",
+    "category": "editor",
+    "slug": "editor-toolbar",
+    "theme": "src/theme/editor-toolbar.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UEmpty",
+    "source": "src/runtime/components/Empty.vue",
+    "category": "data",
+    "slug": "empty",
+    "theme": "src/theme/empty.ts",
+    "defaults": {
+      "variant": "outline",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UError",
+    "source": "src/runtime/components/Error.vue",
+    "category": "layout",
+    "slug": "error",
+    "theme": "src/theme/error.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UFieldGroup",
+    "source": "src/runtime/components/FieldGroup.vue",
+    "category": "element",
+    "slug": "field-group",
+    "theme": "src/theme/field-group.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UFileUpload",
+    "source": "src/runtime/components/FileUpload.vue",
+    "category": "form",
+    "slug": "file-upload",
+    "theme": "src/theme/file-upload.ts",
+    "defaults": {
+      "color": "primary",
+      "variant": "area",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UFooter",
+    "source": "src/runtime/components/Footer.vue",
+    "category": "layout",
+    "slug": "footer",
+    "theme": "src/theme/footer.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UFooterColumns",
+    "source": "src/runtime/components/FooterColumns.vue",
+    "category": "navigation",
+    "slug": "footer-columns",
+    "theme": "src/theme/footer-columns.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UForm",
+    "source": "src/runtime/components/Form.vue",
+    "category": "form",
+    "slug": "form",
+    "theme": "src/theme/form.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UFormField",
+    "source": "src/runtime/components/FormField.vue",
+    "category": "form",
+    "slug": "form-field",
+    "theme": "src/theme/form-field.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UHeader",
+    "source": "src/runtime/components/Header.vue",
+    "category": "layout",
+    "slug": "header",
+    "theme": "src/theme/header.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UIcon",
+    "source": "src/runtime/components/Icon.vue",
+    "category": "element",
+    "slug": "icon",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UInput",
+    "source": "src/runtime/components/Input.vue",
+    "category": "form",
+    "slug": "input",
+    "theme": "src/theme/input.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UInputDate",
+    "source": "src/runtime/components/InputDate.vue",
+    "category": "form",
+    "slug": "input-date",
+    "theme": "src/theme/input-date.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UInputMenu",
+    "source": "src/runtime/components/InputMenu.vue",
+    "category": "form",
+    "slug": "input-menu",
+    "theme": "src/theme/input-menu.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UInputNumber",
+    "source": "src/runtime/components/InputNumber.vue",
+    "category": "form",
+    "slug": "input-number",
+    "theme": "src/theme/input-number.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UInputRating",
+    "source": "src/runtime/components/InputRating.vue",
+    "category": "form",
+    "slug": "input-rating",
+    "theme": "src/theme/input-rating.ts",
+    "defaults": {
+      "color": "primary",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UInputTags",
+    "source": "src/runtime/components/InputTags.vue",
+    "category": "form",
+    "slug": "input-tags",
+    "theme": "src/theme/input-tags.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UInputTime",
+    "source": "src/runtime/components/InputTime.vue",
+    "category": "form",
+    "slug": "input-time",
+    "theme": "src/theme/input-time.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UKbd",
+    "source": "src/runtime/components/Kbd.vue",
+    "category": "element",
+    "slug": "kbd",
+    "theme": "src/theme/kbd.ts",
+    "defaults": {
+      "variant": "outline",
+      "color": "neutral",
+      "size": "md"
+    }
+  },
+  {
+    "name": "ULink",
+    "source": "src/runtime/components/Link.vue",
+    "category": "navigation",
+    "slug": "link",
+    "theme": "src/theme/link.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UListbox",
+    "source": "src/runtime/components/Listbox.vue",
+    "category": "form",
+    "slug": "listbox",
+    "theme": "src/theme/listbox.ts",
+    "defaults": {
+      "color": "primary",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UMain",
+    "source": "src/runtime/components/Main.vue",
+    "category": "layout",
+    "slug": "main",
+    "theme": "src/theme/main.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UMarquee",
+    "source": "src/runtime/components/Marquee.vue",
+    "category": "data",
+    "slug": "marquee",
+    "theme": "src/theme/marquee.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UModal",
+    "source": "src/runtime/components/Modal.vue",
+    "category": "overlay",
+    "slug": "modal",
+    "theme": "src/theme/modal.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UNavigationMenu",
+    "source": "src/runtime/components/NavigationMenu.vue",
+    "category": "navigation",
+    "slug": "navigation-menu",
+    "theme": "src/theme/navigation-menu.ts",
+    "defaults": {
+      "color": "primary",
+      "highlightColor": "primary",
+      "variant": "pill"
+    }
+  },
+  {
+    "name": "UPage",
+    "source": "src/runtime/components/Page.vue",
+    "category": "page",
+    "slug": "page",
+    "theme": "src/theme/page.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageAnchors",
+    "source": "src/runtime/components/PageAnchors.vue",
+    "category": "page",
+    "slug": "page-anchors",
+    "theme": "src/theme/page-anchors.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageAside",
+    "source": "src/runtime/components/PageAside.vue",
+    "category": "page",
+    "slug": "page-aside",
+    "theme": "src/theme/page-aside.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageBody",
+    "source": "src/runtime/components/PageBody.vue",
+    "category": "page",
+    "slug": "page-body",
+    "theme": "src/theme/page-body.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageCTA",
+    "source": "src/runtime/components/PageCTA.vue",
+    "category": "page",
+    "slug": "page-cta",
+    "theme": "src/theme/page-cta.ts",
+    "defaults": {
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UPageCard",
+    "source": "src/runtime/components/PageCard.vue",
+    "category": "page",
+    "slug": "page-card",
+    "theme": "src/theme/page-card.ts",
+    "defaults": {
+      "variant": "outline",
+      "highlightColor": "primary",
+      "spotlightColor": "primary"
+    }
+  },
+  {
+    "name": "UPageColumns",
+    "source": "src/runtime/components/PageColumns.vue",
+    "category": "page",
+    "slug": "page-columns",
+    "theme": "src/theme/page-columns.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageFeature",
+    "source": "src/runtime/components/PageFeature.vue",
+    "category": "page",
+    "slug": "page-feature",
+    "theme": "src/theme/page-feature.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageGrid",
+    "source": "src/runtime/components/PageGrid.vue",
+    "category": "page",
+    "slug": "page-grid",
+    "theme": "src/theme/page-grid.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageHeader",
+    "source": "src/runtime/components/PageHeader.vue",
+    "category": "page",
+    "slug": "page-header",
+    "theme": "src/theme/page-header.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageHero",
+    "source": "src/runtime/components/PageHero.vue",
+    "category": "page",
+    "slug": "page-hero",
+    "theme": "src/theme/page-hero.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageLinks",
+    "source": "src/runtime/components/PageLinks.vue",
+    "category": "page",
+    "slug": "page-links",
+    "theme": "src/theme/page-links.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageList",
+    "source": "src/runtime/components/PageList.vue",
+    "category": "page",
+    "slug": "page-list",
+    "theme": "src/theme/page-list.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageLogos",
+    "source": "src/runtime/components/PageLogos.vue",
+    "category": "page",
+    "slug": "page-logos",
+    "theme": "src/theme/page-logos.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPageSection",
+    "source": "src/runtime/components/PageSection.vue",
+    "category": "page",
+    "slug": "page-section",
+    "theme": "src/theme/page-section.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPagination",
+    "source": "src/runtime/components/Pagination.vue",
+    "category": "navigation",
+    "slug": "pagination",
+    "theme": "src/theme/pagination.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPinInput",
+    "source": "src/runtime/components/PinInput.vue",
+    "category": "form",
+    "slug": "pin-input",
+    "theme": "src/theme/pin-input.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UPopover",
+    "source": "src/runtime/components/Popover.vue",
+    "category": "overlay",
+    "slug": "popover",
+    "theme": "src/theme/popover.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPricingPlan",
+    "source": "src/runtime/components/PricingPlan.vue",
+    "category": "page",
+    "slug": "pricing-plan",
+    "theme": "src/theme/pricing-plan.ts",
+    "defaults": {
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UPricingPlans",
+    "source": "src/runtime/components/PricingPlans.vue",
+    "category": "page",
+    "slug": "pricing-plans",
+    "theme": "src/theme/pricing-plans.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UPricingTable",
+    "source": "src/runtime/components/PricingTable.vue",
+    "category": "page",
+    "slug": "pricing-table",
+    "theme": "src/theme/pricing-table.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UProgress",
+    "source": "src/runtime/components/Progress.vue",
+    "category": "element",
+    "slug": "progress",
+    "theme": "src/theme/progress.ts",
+    "defaults": {
+      "animation": "carousel",
+      "color": "primary",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UProgressGroup",
+    "source": "src/runtime/components/ProgressGroup.vue",
+    "category": "element",
+    "slug": "progress-group",
+    "theme": "src/theme/progress-group.ts",
+    "defaults": {
+      "color": "primary",
+      "size": "md"
+    }
+  },
+  {
+    "name": "URadioGroup",
+    "source": "src/runtime/components/RadioGroup.vue",
+    "category": "form",
+    "slug": "radio-group",
+    "theme": "src/theme/radio-group.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "list",
+      "indicator": "start"
+    }
+  },
+  {
+    "name": "UScrollArea",
+    "source": "src/runtime/components/ScrollArea.vue",
+    "category": "data",
+    "slug": "scroll-area",
+    "theme": "src/theme/scroll-area.ts",
+    "defaults": {}
+  },
+  {
+    "name": "USelect",
+    "source": "src/runtime/components/Select.vue",
+    "category": "form",
+    "slug": "select",
+    "theme": "src/theme/select.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline",
+      "position": "popper"
+    }
+  },
+  {
+    "name": "USelectMenu",
+    "source": "src/runtime/components/SelectMenu.vue",
+    "category": "form",
+    "slug": "select-menu",
+    "theme": "src/theme/select-menu.ts",
+    "defaults": {}
+  },
+  {
+    "name": "USeparator",
+    "source": "src/runtime/components/Separator.vue",
+    "category": "element",
+    "slug": "separator",
+    "theme": "src/theme/separator.ts",
+    "defaults": {
+      "color": "neutral",
+      "size": "xs",
+      "type": "solid"
+    }
+  },
+  {
+    "name": "USidebar",
+    "source": "src/runtime/components/Sidebar.vue",
+    "category": "layout",
+    "slug": "sidebar",
+    "theme": "src/theme/sidebar.ts",
+    "defaults": {}
+  },
+  {
+    "name": "USkeleton",
+    "source": "src/runtime/components/Skeleton.vue",
+    "category": "element",
+    "slug": "skeleton",
+    "theme": "src/theme/skeleton.ts",
+    "defaults": {}
+  },
+  {
+    "name": "USlideover",
+    "source": "src/runtime/components/Slideover.vue",
+    "category": "overlay",
+    "slug": "slideover",
+    "theme": "src/theme/slideover.ts",
+    "defaults": {}
+  },
+  {
+    "name": "USlider",
+    "source": "src/runtime/components/Slider.vue",
+    "category": "form",
+    "slug": "slider",
+    "theme": "src/theme/slider.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary"
+    }
+  },
+  {
+    "name": "USplitter",
+    "source": "src/runtime/components/Splitter.vue",
+    "category": "layout",
+    "slug": "splitter",
+    "theme": "src/theme/splitter.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UStepper",
+    "source": "src/runtime/components/Stepper.vue",
+    "category": "navigation",
+    "slug": "stepper",
+    "theme": "src/theme/stepper.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary"
+    }
+  },
+  {
+    "name": "USwitch",
+    "source": "src/runtime/components/Switch.vue",
+    "category": "form",
+    "slug": "switch",
+    "theme": "src/theme/switch.ts",
+    "defaults": {
+      "color": "primary",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UTable",
+    "source": "src/runtime/components/Table.vue",
+    "category": "data",
+    "slug": "table",
+    "theme": "src/theme/table.ts",
+    "defaults": {
+      "loadingColor": "primary",
+      "loadingAnimation": "carousel"
+    }
+  },
+  {
+    "name": "UTabs",
+    "source": "src/runtime/components/Tabs.vue",
+    "category": "navigation",
+    "slug": "tabs",
+    "theme": "src/theme/tabs.ts",
+    "defaults": {
+      "color": "primary",
+      "variant": "pill",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UTextarea",
+    "source": "src/runtime/components/Textarea.vue",
+    "category": "form",
+    "slug": "textarea",
+    "theme": "src/theme/textarea.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary",
+      "variant": "outline"
+    }
+  },
+  {
+    "name": "UTheme",
+    "source": "src/runtime/components/Theme.vue",
+    "category": "layout",
+    "slug": "theme",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UTimeline",
+    "source": "src/runtime/components/Timeline.vue",
+    "category": "data",
+    "slug": "timeline",
+    "theme": "src/theme/timeline.ts",
+    "defaults": {
+      "size": "md",
+      "color": "primary"
+    }
+  },
+  {
+    "name": "UToast",
+    "source": "src/runtime/components/Toast.vue",
+    "category": "overlay",
+    "slug": "toast",
+    "theme": "src/theme/toast.ts",
+    "defaults": {
+      "color": "primary"
+    }
+  },
+  {
+    "name": "UToggle",
+    "source": "src/runtime/components/Toggle.vue",
+    "category": "element",
+    "slug": "toggle",
+    "theme": "src/theme/toggle.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UToggleGroup",
+    "source": "src/runtime/components/ToggleGroup.vue",
+    "category": "element",
+    "slug": "toggle-group",
+    "theme": "src/theme/toggle-group.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UTooltip",
+    "source": "src/runtime/components/Tooltip.vue",
+    "category": "overlay",
+    "slug": "tooltip",
+    "theme": "src/theme/tooltip.ts",
+    "defaults": {}
+  },
+  {
+    "name": "UTree",
+    "source": "src/runtime/components/Tree.vue",
+    "category": "data",
+    "slug": "tree",
+    "theme": "src/theme/tree.ts",
+    "defaults": {
+      "color": "primary",
+      "size": "md"
+    }
+  },
+  {
+    "name": "UUser",
+    "source": "src/runtime/components/User.vue",
+    "category": "data",
+    "slug": "user",
+    "theme": "src/theme/user.ts",
+    "defaults": {
+      "size": "md"
+    }
+  },
+  {
+    "name": "UColorModeAvatar",
+    "source": "src/runtime/components/color-mode/ColorModeAvatar.vue",
+    "category": "color-mode",
+    "slug": "color-mode-avatar",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UColorModeButton",
+    "source": "src/runtime/components/color-mode/ColorModeButton.vue",
+    "category": "color-mode",
+    "slug": "color-mode-button",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UColorModeImage",
+    "source": "src/runtime/components/color-mode/ColorModeImage.vue",
+    "category": "color-mode",
+    "slug": "color-mode-image",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UColorModeSelect",
+    "source": "src/runtime/components/color-mode/ColorModeSelect.vue",
+    "category": "color-mode",
+    "slug": "color-mode-select",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UColorModeSwitch",
+    "source": "src/runtime/components/color-mode/ColorModeSwitch.vue",
+    "category": "color-mode",
+    "slug": "color-mode-switch",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UContentNavigation",
+    "source": "src/runtime/components/content/ContentNavigation.vue",
+    "category": "content",
+    "slug": "content-navigation",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UContentSearch",
+    "source": "src/runtime/components/content/ContentSearch.vue",
+    "category": "content",
+    "slug": "content-search",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UContentSearchButton",
+    "source": "src/runtime/components/content/ContentSearchButton.vue",
+    "category": "content",
+    "slug": "content-search-button",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UContentSurround",
+    "source": "src/runtime/components/content/ContentSurround.vue",
+    "category": "content",
+    "slug": "content-surround",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "UContentToc",
+    "source": "src/runtime/components/content/ContentToc.vue",
+    "category": "content",
+    "slug": "content-toc",
+    "theme": null,
+    "defaults": {}
+  },
+  {
+    "name": "ULocaleSelect",
+    "source": "src/runtime/components/locale/LocaleSelect.vue",
+    "category": "i18n",
+    "slug": "locale-select",
+    "theme": null,
+    "defaults": {}
+  }
+]

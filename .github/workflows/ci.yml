@@ -1,0 +1,66 @@
+name: Check
+on:
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+    outputs:
+      full:
+        description: Whether the design and plugin were verified
+        value: ${{ jobs.check.outputs.full }}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    outputs:
+      full: ${{ steps.scope.outputs.full }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: scope
+        name: Detect documentation-only changes
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          full=true
+          if [[ -n "$BEFORE" ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            git diff --name-only "$BEFORE" HEAD > "$RUNNER_TEMP/changes"
+            if ! grep -qvE '^(README\.md|SECURITY\.md|CONTRIBUTING\.md|docs/(releases\.md|components\.png)|\.github/(ISSUE_TEMPLATE/.*|pull_request_template\.md))$' "$RUNNER_TEMP/changes"; then
+              full=false
+            fi
+          fi
+          tag="library-v$(jq -r .version metadata/kit.json)"
+          if git show-ref --verify --quiet "refs/tags/$tag" && ! git diff --quiet "$tag" HEAD -- design guidelines metadata figcraft.connect.json; then
+            echo "preview=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "full=$full" >> "$GITHUB_OUTPUT"
+      - if: steps.scope.outputs.full == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          lfs: true
+          persist-credentials: false
+      - if: steps.scope.outputs.full == 'true'
+        run: bash .github/scripts/check-lfs.sh
+      - uses: ./.github/actions/setup
+        with:
+          figcraft: ${{ steps.scope.outputs.full }}
+      - run: pnpm lint && pnpm test:unit
+      - if: steps.scope.outputs.full == 'true'
+        working-directory: plugin
+        run: |
+          cargo fmt --check
+          cargo clippy --locked --all-targets -- -D warnings
+          cargo test --locked
+      - if: steps.scope.outputs.full == 'true'
+        run: |
+          if [[ "${{ steps.scope.outputs.preview }}" == true ]]; then
+            pnpm preview:library
+          else
+            pnpm pack:library && pnpm verify:library
+          fi
+          pnpm pack:plugin && pnpm verify:plugin
+          pnpm test
