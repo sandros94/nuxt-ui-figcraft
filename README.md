@@ -1,48 +1,31 @@
 # Nuxt UI for FigCraft
 
-A community-maintained design library for Nuxt UI v4 and Tailwind CSS v4.
+Design with Nuxt UI v4 components in FigCraft, switch between light and dark themes and inspect Vue snippets for your app. This community library uses Tailwind CSS v4 palettes, the plugin is optional for custom brand colors.
 
-```text
-Nuxt UI library → linked instances → Vue starter snippets
-                        ↑
-            optional Project brand plugin
-```
+[Download the library](https://github.com/sandros94/nuxt-ui-figcraft/releases/download/library-v0.1.0/nuxt-ui-figcraft-v0.1.0.zip) · [Release notes and earlier versions](https://github.com/sandros94/nuxt-ui-figcraft/releases)
 
 ![Linked Nuxt UI components in FigCraft with a calendar, accordion and form controls](docs/components.png)
 
-## Start a project
+## Add your first component
 
-Download the library ZIP below. The branding plugin is optional. For earlier versions and changelogs, see [GitHub Releases](https://github.com/sandros94/nuxt-ui-figcraft/releases).
+1. Extract the library ZIP to a folder you can keep. FigCraft uses the file path to find updates.
+2. Open your own document. In **Assets → Libraries**, add `design/nuxt-ui.figcraft` and enable it.
+3. Drag `UButton` from **Assets** onto a frame. Change the button's size or variant and switch the frame's **Tokens** mode between **Light** and **Dark**.
+4. Select the button and choose **Vue** in **Developer Mode**. Use the snippet as a starting point. Add slots, event handlers and data in your app.
 
-| Download | What you get |
-| --- | --- |
-| [Download library](https://github.com/sandros94/nuxt-ui-figcraft/releases/download/library-v0.1.0/nuxt-ui-figcraft-v0.1.0.zip) | 134 component mappings, 1,571 icons, themes, agent guidelines and a component index |
-| [Download plugin](https://github.com/sandros94/nuxt-ui-figcraft/releases/download/plugin-v0.1.0/nuxt-ui-brand-v0.1.0.zip) | Optional project palettes and automatic rebinding while the panel is open |
+See the [library guide](docs/library.md) to match your app's palette, update linked components or roll back a change.
 
-1. Extract the library to a stable location. In **your own document**, open **Assets → Libraries** and add `design/nuxt-ui.figcraft`.
-2. Place a linked `UButton`. Switch its variants, pick a palette and test Light and Dark modes. **All of this works without a plugin.**
-3. Open Developer Mode and select Vue. Use the snippet as a starting point. Implement slots, events, data and runtime behavior in your app.
+## Use custom brand colors
 
-For custom brand colors, follow the [Project brand guide](docs/brand.md). Saved colors and bindings survive closing the panel. Reopen it to follow new instances and variant changes.
+[Download the optional Project brand plugin](https://github.com/sandros94/nuxt-ui-figcraft/releases/download/plugin-v0.1.0/nuxt-ui-brand-v0.1.0.zip) to define a custom palette in your project. Keep the panel open to apply your colors to new instances and variant changes. Existing bindings still work after you close it.
 
-## Share your own library
+Follow the [Project brand guide](docs/brand.md) to install the plugin and set up your palette.
 
-For personal use, keep the library at a stable local path. To share a customized copy across a team, you can publish it on your own FigCraft server.
+## Reference
 
-1. Follow [FigCraft's server setup guide](https://git.aesthetiful.com/storytold/figcraft/src/commit/8484515ecdaaeb1da86e4a452cad52b4d9bd5857/docs/server.md?display=source#L19-L61). Keep the management key private.
-2. Open your copy of the library, choose **Assets → Libraries → Publish to server** and review the assets you want to share.
-3. Give consumers a **view link**. They can paste it into **Assets → Libraries** in their own documents. A saved project can pass this access on to anyone who receives it.
-4. To distribute changes, open the same server document with edit access and publish the library again. Consumers can review updates before accepting them.
-
-See [FigCraft's team library guide](https://git.aesthetiful.com/storytold/figcraft/src/commit/8484515ecdaaeb1da86e4a452cad52b4d9bd5857/docs/server.md?display=source#L340-L365) for permissions, update checks and offline behavior.
-
-## Explore
-
-- [Using and updating the library](docs/library.md)
-- [Agent guidelines](guidelines/guidelines.md), [component index](guidelines/components.md) and [Vue mappings](figcraft.connect.json)
+- [Guidelines for agents using the library](guidelines/guidelines.md), [component index](guidelines/components.md) and [Vue mappings](figcraft.connect.json)
+- [Tested versions](metadata/kit.json)
 - [Contributing](CONTRIBUTING.md) and [release process](docs/releases.md)
-
-See [kit metadata](metadata/kit.json) for the exact versions used to test this library.
 
 ## Credits
 
