@@ -1,6 +1,6 @@
 # Nuxt UI for FigCraft
 
-Design with Nuxt UI v4 components in FigCraft, switch between light and dark themes and inspect Vue snippets for your app. This community library uses Tailwind CSS v4 palettes, the plugin is optional for custom brand colors.
+Design with Nuxt UI v4 components in FigCraft, switch between light and dark themes and inspect Vue snippets for your app. This community library uses Tailwind CSS v4 palettes. The optional plugin lets you define custom brand colors.
 
 [Download the library](https://github.com/sandros94/nuxt-ui-figcraft/releases/download/library-v0.1.0/nuxt-ui-figcraft-v0.1.0.zip) · [Release notes and earlier versions](https://github.com/sandros94/nuxt-ui-figcraft/releases)
 
