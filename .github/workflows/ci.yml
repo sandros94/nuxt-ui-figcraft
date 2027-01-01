@@ -44,7 +44,9 @@ jobs:
           lfs: true
           persist-credentials: false
       - if: steps.scope.outputs.full == 'true'
-        run: bash .github/scripts/check-lfs.sh
+        run: |
+          git lfs checkout design/nuxt-ui.figcraft
+          bash .github/scripts/check-lfs.sh
       - uses: ./.github/actions/setup
         with:
           figcraft: ${{ steps.scope.outputs.full }}
